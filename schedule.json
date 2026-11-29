@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T04:30:11+00:00",
-  "scope": "near",
+  "generated_at": "2026-11-29T20:50:45+00:00",
+  "scope": "full",
   "group": "ІПЗ-26-3",
   "current_week": 12,
   "week_source": "site",
@@ -533,9 +533,9 @@
       "day": 1,
       "date": "2026-11-30",
       "count": 2,
-      "changed": false,
+      "changed": true,
       "error": null,
-      "fetched_at": "2026-11-29T04:30:11+00:00",
+      "fetched_at": "2026-11-29T20:50:35+00:00",
       "source_file": "schedule_cache/week_13/day_1.html",
       "lessons": [
         {
@@ -550,7 +550,12 @@
           "subgroup": 2,
           "groups": "ІПЗ-26-3 (підгр. 2)",
           "teacher": "Чижмотря Олексій Володимирович",
-          "links": []
+          "links": [
+            {
+              "label": "Освітній портал (Moodle) - лабораторна робота № 20",
+              "url": "https://learn.ztu.edu.ua/course/view.php?id=8112"
+            }
+          ]
         },
         {
           "id": 5602,
@@ -564,7 +569,12 @@
           "subgroup": 2,
           "groups": "ІПЗ-26-3 (підгр. 2)",
           "teacher": "Чижмотря Олексій Володимирович",
-          "links": []
+          "links": [
+            {
+              "label": "Освітній портал (Moodle) - лабораторна робота № 20",
+              "url": "https://learn.ztu.edu.ua/course/view.php?id=8112"
+            }
+          ]
         }
       ]
     },
@@ -573,9 +583,9 @@
       "day": 2,
       "date": "2026-12-01",
       "count": 8,
-      "changed": false,
+      "changed": true,
       "error": null,
-      "fetched_at": "2026-11-29T01:00:18+00:00",
+      "fetched_at": "2026-11-29T20:50:36+00:00",
       "source_file": "schedule_cache/week_13/day_2.html",
       "lessons": [
         {
@@ -660,7 +670,12 @@
           "subgroup": 2,
           "groups": "ІПЗ-26-3 (підгр. 2)",
           "teacher": "Чижмотря Олексій Володимирович",
-          "links": []
+          "links": [
+            {
+              "label": "Освітній портал (Moodle) - лабораторна робота № 21",
+              "url": "https://learn.ztu.edu.ua/course/view.php?id=8112"
+            }
+          ]
         },
         {
           "id": 2990,
@@ -688,7 +703,12 @@
           "subgroup": 2,
           "groups": "ІПЗ-26-3 (підгр. 2)",
           "teacher": "Чижмотря Олексій Володимирович",
-          "links": []
+          "links": [
+            {
+              "label": "Освітній портал (Moodle) - лабораторна робота № 21",
+              "url": "https://learn.ztu.edu.ua/course/view.php?id=8112"
+            }
+          ]
         }
       ]
     },
@@ -699,7 +719,7 @@
       "count": 1,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-11-29T01:00:19+00:00",
+      "fetched_at": "2026-11-29T20:50:37+00:00",
       "source_file": "schedule_cache/week_13/day_3.html",
       "lessons": [
         {
@@ -734,7 +754,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-11-29T01:00:20+00:00",
+      "fetched_at": "2026-11-29T20:50:38+00:00",
       "source_file": "schedule_cache/week_13/day_4.html",
       "lessons": [
         {
@@ -800,9 +820,9 @@
       "day": 5,
       "date": "2026-12-04",
       "count": 3,
-      "changed": false,
+      "changed": true,
       "error": null,
-      "fetched_at": "2026-11-29T01:00:21+00:00",
+      "fetched_at": "2026-11-29T20:50:39+00:00",
       "source_file": "schedule_cache/week_13/day_5.html",
       "lessons": [
         {
@@ -817,7 +837,12 @@
           "subgroup": null,
           "groups": "ІПЗ-26-3",
           "teacher": "Шпаківський Віталій Станіславович",
-          "links": []
+          "links": [
+            {
+              "label": "Moodle",
+              "url": "https://learn.ztu.edu.ua/pluginfile.php/502249/mod_resource/content/1/6-%D1%84%D1%83%D0%BD%D0%BA%D1%86%D1%96%D1%97%20%D0%B1%D0%B0%D0%B3%D0%B0%D1%82%D1%8C%D0%BE%D1%85%20%D0%B7%D0%BC%D1%96%D0%BD%D0%BD%D0%B8%D1%85.pdf"
+            }
+          ]
         },
         {
           "id": 3448,
@@ -831,7 +856,12 @@
           "subgroup": 1,
           "groups": "ІПЗ-26-3 (підгр. 1)",
           "teacher": "Чижмотря Олексій Володимирович",
-          "links": []
+          "links": [
+            {
+              "label": "Освітній портал (Moodle) - лабораторна робота № 20",
+              "url": "https://learn.ztu.edu.ua/course/view.php?id=8112"
+            }
+          ]
         },
         {
           "id": 3552,
@@ -845,7 +875,12 @@
           "subgroup": 1,
           "groups": "ІПЗ-26-3 (підгр. 1)",
           "teacher": "Чижмотря Олексій Володимирович",
-          "links": []
+          "links": [
+            {
+              "label": "Освітній портал (Moodle) - лабораторна робота № 21",
+              "url": "https://learn.ztu.edu.ua/course/view.php?id=8112"
+            }
+          ]
         }
       ]
     },
@@ -867,7 +902,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-11-29T01:00:22+00:00",
+      "fetched_at": "2026-11-29T20:50:40+00:00",
       "source_file": "schedule_cache/week_14/day_1.html",
       "lessons": [
         {
@@ -935,7 +970,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-11-29T01:00:23+00:00",
+      "fetched_at": "2026-11-29T20:50:41+00:00",
       "source_file": "schedule_cache/week_14/day_2.html",
       "lessons": [
         {
@@ -1003,7 +1038,7 @@
       "count": 3,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-11-29T01:00:23+00:00",
+      "fetched_at": "2026-11-29T20:50:42+00:00",
       "source_file": "schedule_cache/week_14/day_3.html",
       "lessons": [
         {
@@ -1055,9 +1090,9 @@
       "day": 4,
       "date": "2026-12-10",
       "count": 4,
-      "changed": false,
+      "changed": true,
       "error": null,
-      "fetched_at": "2026-11-29T01:00:25+00:00",
+      "fetched_at": "2026-11-29T20:50:43+00:00",
       "source_file": "schedule_cache/week_14/day_4.html",
       "lessons": [
         {
@@ -1100,7 +1135,12 @@
           "subgroup": null,
           "groups": "ІПЗ-26-3",
           "teacher": "Венгловська Юлія Володимирівна",
-          "links": []
+          "links": [
+            {
+              "label": "Google Meet",
+              "url": "https://meet.google.com/ifj-ogng-otd"
+            }
+          ]
         },
         {
           "id": 6706,
@@ -1123,9 +1163,9 @@
       "day": 5,
       "date": "2026-12-11",
       "count": 4,
-      "changed": false,
+      "changed": true,
       "error": null,
-      "fetched_at": "2026-11-29T01:00:26+00:00",
+      "fetched_at": "2026-11-29T20:50:44+00:00",
       "source_file": "schedule_cache/week_14/day_5.html",
       "lessons": [
         {
@@ -1182,7 +1222,12 @@
           "subgroup": null,
           "groups": "ІПЗ-26-3",
           "teacher": "Венгловська Юлія Володимирівна",
-          "links": []
+          "links": [
+            {
+              "label": "Google Meet",
+              "url": "https://meet.google.com/ifj-ogng-otd"
+            }
+          ]
         }
       ]
     },
