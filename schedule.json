@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T04:30:02+00:00",
-  "scope": "near",
+  "generated_at": "2026-11-30T12:55:07+00:00",
+  "scope": "today",
   "group": "ІПЗ-26-3",
   "current_week": 13,
   "week_source": "site",
@@ -12,7 +12,7 @@
       "count": 2,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-11-30T04:30:01+00:00",
+      "fetched_at": "2026-11-30T12:55:07+00:00",
       "source_file": "schedule_cache/week_13/day_1.html",
       "lessons": [
         {
@@ -1044,10 +1044,6 @@
     }
   ],
   "next_updates": [
-    {
-      "at": "2026-11-30T14:55",
-      "scope": "today"
-    },
     {
       "at": "2026-11-30T16:25",
       "scope": "today"
