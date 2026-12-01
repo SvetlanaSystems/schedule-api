@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T07:55:10+00:00",
+  "generated_at": "2026-12-01T09:35:13+00:00",
   "scope": "today",
   "group": "ІПЗ-26-3",
   "current_week": 13,
@@ -60,9 +60,9 @@
       "day": 2,
       "date": "2026-12-01",
       "count": 8,
-      "changed": false,
+      "changed": true,
       "error": null,
-      "fetched_at": "2026-12-01T07:55:09+00:00",
+      "fetched_at": "2026-12-01T09:35:13+00:00",
       "source_file": "schedule_cache/week_13/day_2.html",
       "lessons": [
         {
@@ -133,7 +133,12 @@
           "subgroup": 1,
           "groups": "ІПЗ-26-3 (підгр. 1)",
           "teacher": "Локтікова Тамара Миколаївна",
-          "links": []
+          "links": [
+            {
+              "label": "Google Meet",
+              "url": "https://meet.google.com/hdw-gosw-pht"
+            }
+          ]
         },
         {
           "id": 2176,
@@ -149,7 +154,11 @@
           "teacher": "Чижмотря Олексій Володимирович",
           "links": [
             {
-              "label": "Освітній портал (Moodle) - лабораторна робота № 21",
+              "label": "Google-meet",
+              "url": "https://meet.google.com/ujy-jjxg-foc"
+            },
+            {
+              "label": "======== Освітній портал (Moodle) - лабораторна робота № 21",
               "url": "https://learn.ztu.edu.ua/course/view.php?id=8112"
             }
           ]
@@ -166,7 +175,12 @@
           "subgroup": 1,
           "groups": "ІПЗ-26-3 (підгр. 1)",
           "teacher": "Локтікова Тамара Миколаївна",
-          "links": []
+          "links": [
+            {
+              "label": "Google Meet",
+              "url": "https://meet.google.com/hdw-gosw-pht"
+            }
+          ]
         },
         {
           "id": 2056,
@@ -182,7 +196,11 @@
           "teacher": "Чижмотря Олексій Володимирович",
           "links": [
             {
-              "label": "Освітній портал (Moodle) - лабораторна робота № 21",
+              "label": "Google-meet",
+              "url": "https://meet.google.com/ujy-jjxg-foc"
+            },
+            {
+              "label": "======== Освітній портал (Moodle) - лабораторна робота № 21",
               "url": "https://learn.ztu.edu.ua/course/view.php?id=8112"
             }
           ]
@@ -1044,10 +1062,6 @@
     }
   ],
   "next_updates": [
-    {
-      "at": "2026-12-01T11:35",
-      "scope": "today"
-    },
     {
       "at": "2026-12-01T13:25",
       "scope": "today"
