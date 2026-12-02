@@ -113,12 +113,6 @@ button{ font-family:inherit; }
   padding-top: calc(var(--safe-top) + 8px);
 }
 
-#glow{
-  position:fixed; inset:0; z-index:0; pointer-events:none;
-  background: radial-gradient(ellipse 60% 40% at 50% 0%, var(--glow-color, rgba(10,132,255,0.10)), transparent 60%);
-  transition: background 0.8s ease;
-}
-
 /* ============================================================
    ВЕРХНЯ ПАНЕЛЬ: статус оновлення + налаштування
    ============================================================ */
@@ -202,6 +196,8 @@ button{ font-family:inherit; }
 .btn.primary{ background:var(--accent); color:#fff; }
 .btn.ghost{ background:var(--surface-2); color:var(--text); border:1px solid var(--hairline); }
 .btn.danger{ background:rgba(255,69,58,0.15); color:var(--red); border:1px solid rgba(255,69,58,0.35); }
+a.btn{ display:block; text-align:center; text-decoration:none; }
+.cal-stack{ display:flex; flex-direction:column; gap:10px; margin:14px 0 6px; }
 .skeleton{ width:100%; max-width:460px; margin:0 auto; display:flex; flex-direction:column; gap:8px; }
 .skeleton i{ display:block; height:64px; border-radius:var(--radius-md); background:var(--surface); animation: pulseDot 1.3s ease-in-out infinite; }
 .foot{ max-width:460px; margin:18px auto 0; text-align:center; font-size:12px; color:var(--text-faint); line-height:1.5; }
@@ -528,7 +524,6 @@ input[type="date"].debug-time-input{ font-size:18px; }
 </head>
 <body>
 
-<div id="glow"></div>
 <div id="app">
   <div id="topbar">
     <button class="status-pill" id="status-pill" data-l="load" data-act="open-settings" type="button" hidden>
@@ -643,6 +638,11 @@ const TZ = (function(){
 
 const K = { theme: "rozklad:theme", cache: "rozklad:cache:" + GH_REPO + "/" + GH_FILE, sub: "rozklad:subgroup", manual: "rozklad:manual:" + GH_REPO + "/" + GH_FILE };
 let manualMode = SHOW_DEBUG && (function(){ try { return localStorage.getItem(K.manual) === "1"; } catch(e){ return false; } })();
+
+/* ---------- календарна підписка ---------- */
+const CAL_BASE = "https://schedule-calendar.comfi6011.workers.dev";
+K.alarm = "rozklad:alarm";
+let calAlarm = (function(){ const n = +lsGet(K.alarm); return [5, 10, 15, 30].indexOf(n) >= 0 ? n : 0; })();
 
 /* ---------- тема: системна / світла / темна ---------- */
 let themePref = (function(){ try { const v = localStorage.getItem(K.theme); return v === "light" || v === "dark" ? v : "system"; } catch(e){ return "system"; } })();
@@ -1147,10 +1147,10 @@ function nextCardHtml(date, l, label){
 }
 
 function renderNow(st, p){
-  const panel = $("panel-now"), glow = $("glow");
+  const panel = $("panel-now");
   const dateCap = cap(fmtDate(p.date, { weekday: "long", day: "numeric", month: "long" }));
   const banners = bannersHtml();
-  let html = "", gc = "#0a84ff";
+  let html = "";
 
   if(st.mode === "nodata"){
     html = stateMessage("nodata");
@@ -1171,7 +1171,6 @@ function renderNow(st, p){
       ringColor = themed("#5E5CE6"); caption = "До початку пар"; headline = "Пари ще не почались"; progress = 1; dim = true;
       nextSlot = slots[0]; nextLabel = "Перша пара";
     }
-    gc = ringColor;
     const offset = RING_C * (1 - clamp(progress, 0, 1));
     let nextHtml;
     if(nextSlot){
@@ -1198,20 +1197,15 @@ function renderNow(st, p){
   } else {
     const base = { dateCap, nextDate: st.nextDate, today: p.date };
     if(st.mode === "after"){
-      gc = "#30D158";
       html = homeHtml(Object.assign(base, { emoji: "🎒", title: "Пари на сьогодні закінчились!", sub: st.nextDate ? "Гарного відпочинку. Ось розклад на наступний день." : "Гарного відпочинку. У файлі поки немає наступних днів з парами." }));
     } else if(st.mode === "weekend"){
-      gc = "#FFD60A";
       html = homeHtml(Object.assign(base, { emoji: "🎉", title: "Вихідний, насолоджуйся!", sub: st.nextDate ? "Пар сьогодні немає. Ось розклад на наступний навчальний день." : "Пар сьогодні немає." }));
     } else if(st.mode === "free"){
-      gc = "#FFD60A";
       html = homeHtml(Object.assign(base, { emoji: "🎉", title: "Сьогодні пар немає", sub: pref === "1" || pref === "2" ? "Для обраної підгрупи пар сьогодні немає." : "У розкладі на сьогодні порожньо." }));
     } else {
-      gc = "#FF9F0A";
       html = homeHtml(Object.assign(base, { emoji: "🗓️", title: "Немає даних на сьогодні", sub: `У файлі розкладу немає цієї дати${DB.dates.length ? " (дані охоплюють " + esc(fmtDate(DB.dates[0], { day: "numeric", month: "short" })) + " – " + esc(fmtDate(DB.dates[DB.dates.length - 1], { day: "numeric", month: "short" })) + ")" : ""}. Можливо, оновлення давно не запускалось.` }));
     }
   }
-  glow.style.setProperty("--glow-color", hexToRgba(gc, 0.14));
   setHtml(panel, banners + html);
 }
 
@@ -1401,10 +1395,54 @@ function settingsMainHtml(){
     <div class="detail-section-label">Підгрупа</div>
     ${segHtml()}
     <p class="set-note">Лабораторні проходять по підгрупах. «Усі» показує обидві підгрупи одразу.</p>
+    <button class="set-nav" data-act="settings-cal" type="button">
+      <span>Додати в календар</span>
+      <span class="set-nav-r">Apple · Google · Outlook<i>›</i></span>
+    </button>
     <button class="set-nav" data-act="settings-data" type="button">
       <span>Розклад і дані</span>
       <span class="set-nav-r">${esc(s.pill)}<i>›</i></span>
     </button>
+    <div class="btn-row"><button class="btn ghost" data-act="close-settings" type="button">Закрити</button></div>`;
+}
+
+/* ---------- екран "Календар" ---------- */
+function calSub(){ return pref === "1" || pref === "2" ? pref : "all"; }
+function calUrls(){
+  const base = CAL_BASE + "/" + calSub() + ".ics", q = calAlarm ? "?alarm=" + calAlarm : "";
+  const toWebcal = u => u.replace(/^https:/, "webcal:");
+  return {
+    https: base + q,
+    webcal: toWebcal(base + q),
+    google: "https://calendar.google.com/calendar/r?cid=" + encodeURIComponent(toWebcal(base)),
+    file: base + "?download=1" + (calAlarm ? "&alarm=" + calAlarm : "")
+  };
+}
+function copyText(txt, el){
+  const done = () => { const old = el.textContent; el.textContent = "✓ Скопійовано"; setTimeout(() => { el.textContent = old; }, 1400); };
+  const fb = () => { const ta = document.createElement("textarea"); ta.value = txt; ta.style.cssText = "position:fixed;opacity:0"; document.body.appendChild(ta); ta.select(); try { document.execCommand("copy"); } catch(_){} ta.remove(); done(); };
+  if(navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done, fb); else fb();
+}
+function settingsCalendarHtml(){
+  const u = calUrls(), apple = /iPhone|iPad|iPod|Macintosh/.test(navigator.userAgent);
+  const alOpt = (v, t) => `<button type="button" data-act="cal-alarm" data-v="${v}" class="${calAlarm === v ? "on" : ""}">${t}</button>`;
+  const btnApple  = `<a class="btn ${apple ? "primary" : "ghost"}" href="${esc(u.webcal)}">Apple / Outlook (підписка)</a>`;
+  const btnGoogle = `<a class="btn ${apple ? "ghost" : "primary"}" href="${esc(u.google)}" target="_blank" rel="noopener noreferrer">Google Календар (підписка)</a>`;
+  return `
+    <button class="back-btn" data-act="settings-back" type="button">‹ Налаштування</button>
+    <h2 class="sheet-title">Календар</h2>
+    <p class="sheet-sub">Розклад у твоєму календарі. Зміни підтягуються самі.</p>
+    <div class="detail-section-label">Підгрупа</div>
+    ${segHtml()}
+    <div class="detail-section-label" style="margin-top:18px">Нагадування</div>
+    <div class="seg">${alOpt(0, "Без")}${alOpt(5, "5 хв")}${alOpt(10, "10 хв")}${alOpt(15, "15 хв")}${alOpt(30, "30 хв")}</div>
+    <p class="set-note">У Google Календарі нагадування з підписок не працює, там налаштовуються власні сповіщення.</p>
+    <div class="cal-stack">
+      ${apple ? btnApple + btnGoogle : btnGoogle + btnApple}
+      <button class="btn ghost" data-act="cal-copy" type="button">Скопіювати URL підписки</button>
+      <a class="btn ghost" href="${esc(u.file)}" target="_blank" rel="noopener noreferrer">Завантажити файл (разово, без оновлень)</a>
+    </div>
+    <p class="set-note">Якщо відкрив сайт усередині Telegram і кнопка не спрацювала, відкрий сторінку в Safari/Chrome або скопіюй URL і додай календар за посиланням вручну.</p>
     <div class="btn-row"><button class="btn ghost" data-act="close-settings" type="button">Закрити</button></div>`;
 }
 
@@ -1445,7 +1483,7 @@ function settingsDataHtml(){
 
 function renderSettings(){
   const oldTa = $("manual-json"), keep = oldTa ? oldTa.value : "";
-  $("settings-content").innerHTML = settingsView === "data" ? settingsDataHtml() : settingsMainHtml();
+  $("settings-content").innerHTML = settingsView === "data" ? settingsDataHtml() : settingsView === "calendar" ? settingsCalendarHtml() : settingsMainHtml();
   const ta = $("manual-json"); if(ta && keep) ta.value = keep;
 }
 function openSettings(){ settingsView = "main"; renderSettings(); $("settings-overlay").classList.add("open"); }
@@ -1538,6 +1576,9 @@ function handleAct(el){
     case "close-sheet": { const ov = el.closest(".sheet-overlay"); if(ov) ov.classList.remove("open"); break; }
     case "open-settings": openSettings(); break;
     case "close-settings": closeSettings(); break;
+    case "settings-cal": settingsView = "calendar"; renderSettings(); break;
+    case "cal-alarm": calAlarm = +el.dataset.v || 0; lsSet(K.alarm, String(calAlarm)); renderSettings(); break;
+    case "cal-copy": copyText(calUrls().https, el); break;
     case "settings-data": settingsView = "data"; renderSettings(); break;
     case "settings-back": settingsView = "main"; renderSettings(); break;
   }
