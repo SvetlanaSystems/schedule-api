@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T14:25:17+00:00",
-  "scope": "today",
+  "generated_at": "2026-12-03T01:00:13+00:00",
+  "scope": "full",
   "group": "ІПЗ-26-3",
   "current_week": 13,
   "week_source": "site",
@@ -212,7 +212,7 @@
       "day": 3,
       "date": "2026-12-02",
       "count": 1,
-      "changed": true,
+      "changed": false,
       "error": null,
       "fetched_at": "2026-12-02T14:25:17+00:00",
       "source_file": "schedule_cache/week_13/day_3.html",
@@ -245,7 +245,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-02T04:30:11+00:00",
+      "fetched_at": "2026-12-03T01:00:03+00:00",
       "source_file": "schedule_cache/week_13/day_4.html",
       "lessons": [
         {
@@ -313,7 +313,7 @@
       "count": 3,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-02T01:00:17+00:00",
+      "fetched_at": "2026-12-03T01:00:03+00:00",
       "source_file": "schedule_cache/week_13/day_5.html",
       "lessons": [
         {
@@ -393,7 +393,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-02T01:00:18+00:00",
+      "fetched_at": "2026-12-03T01:00:04+00:00",
       "source_file": "schedule_cache/week_14/day_1.html",
       "lessons": [
         {
@@ -459,9 +459,9 @@
       "day": 2,
       "date": "2026-12-08",
       "count": 4,
-      "changed": false,
+      "changed": true,
       "error": null,
-      "fetched_at": "2026-12-02T01:00:18+00:00",
+      "fetched_at": "2026-12-03T01:00:05+00:00",
       "source_file": "schedule_cache/week_14/day_2.html",
       "lessons": [
         {
@@ -504,7 +504,16 @@
           "subgroup": null,
           "groups": "ІПЗ-26-3",
           "teacher": "Суховецька Світлана Володимирівна",
-          "links": []
+          "links": [
+            {
+              "label": "Google Meet",
+              "url": "https://meet.google.com/meet/pue-sewt-mdj"
+            },
+            {
+              "label": "Task",
+              "url": "https://learn.ztu.edu.ua/mod/folder/view.php?id=253932"
+            }
+          ]
         },
         {
           "id": 5401,
@@ -529,7 +538,7 @@
       "count": 3,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-02T01:00:20+00:00",
+      "fetched_at": "2026-12-03T01:00:06+00:00",
       "source_file": "schedule_cache/week_14/day_3.html",
       "lessons": [
         {
@@ -583,7 +592,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-02T01:00:21+00:00",
+      "fetched_at": "2026-12-03T01:00:07+00:00",
       "source_file": "schedule_cache/week_14/day_4.html",
       "lessons": [
         {
@@ -656,7 +665,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-02T01:00:22+00:00",
+      "fetched_at": "2026-12-03T01:00:08+00:00",
       "source_file": "schedule_cache/week_14/day_5.html",
       "lessons": [
         {
@@ -740,7 +749,7 @@
       "count": 2,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-02T01:00:23+00:00",
+      "fetched_at": "2026-12-03T01:00:09+00:00",
       "source_file": "schedule_cache/week_15/day_1.html",
       "lessons": [
         {
@@ -780,7 +789,7 @@
       "count": 8,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-02T01:00:23+00:00",
+      "fetched_at": "2026-12-03T01:00:10+00:00",
       "source_file": "schedule_cache/week_15/day_2.html",
       "lessons": [
         {
@@ -902,9 +911,9 @@
       "day": 3,
       "date": "2026-12-16",
       "count": 1,
-      "changed": false,
+      "changed": true,
       "error": null,
-      "fetched_at": "2026-12-02T01:00:24+00:00",
+      "fetched_at": "2026-12-03T01:00:11+00:00",
       "source_file": "schedule_cache/week_15/day_3.html",
       "lessons": [
         {
@@ -919,7 +928,12 @@
           "subgroup": null,
           "groups": "ІПЗ-26-3",
           "teacher": "Суховецька Світлана Володимирівна",
-          "links": []
+          "links": [
+            {
+              "label": "Task",
+              "url": "https://learn.ztu.edu.ua/mod/folder/view.php?id=253932"
+            }
+          ]
         }
       ]
     },
@@ -930,7 +944,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-02T01:00:25+00:00",
+      "fetched_at": "2026-12-03T01:00:11+00:00",
       "source_file": "schedule_cache/week_15/day_4.html",
       "lessons": [
         {
@@ -998,7 +1012,7 @@
       "count": 3,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-02T01:00:26+00:00",
+      "fetched_at": "2026-12-03T01:00:12+00:00",
       "source_file": "schedule_cache/week_15/day_5.html",
       "lessons": [
         {
@@ -1059,10 +1073,6 @@
   ],
   "next_updates": [
     {
-      "at": "2026-12-03T03:00",
-      "scope": "full"
-    },
-    {
       "at": "2026-12-03T06:30",
       "scope": "near"
     },
@@ -1080,6 +1090,26 @@
     },
     {
       "at": "2026-12-03T14:55",
+      "scope": "today"
+    },
+    {
+      "at": "2026-12-04T03:00",
+      "scope": "full"
+    },
+    {
+      "at": "2026-12-04T06:30",
+      "scope": "near"
+    },
+    {
+      "at": "2026-12-04T13:25",
+      "scope": "today"
+    },
+    {
+      "at": "2026-12-04T14:55",
+      "scope": "today"
+    },
+    {
+      "at": "2026-12-04T16:25",
       "scope": "today"
     }
   ]
