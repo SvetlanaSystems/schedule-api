@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:55:02+00:00",
+  "generated_at": "2026-12-03T11:25:06+00:00",
   "scope": "today",
   "group": "ІПЗ-26-3",
   "current_week": 13,
@@ -243,9 +243,9 @@
       "day": 4,
       "date": "2026-12-03",
       "count": 4,
-      "changed": false,
+      "changed": true,
       "error": null,
-      "fetched_at": "2026-12-03T07:55:01+00:00",
+      "fetched_at": "2026-12-03T11:25:06+00:00",
       "source_file": "schedule_cache/week_13/day_4.html",
       "lessons": [
         {
@@ -302,7 +302,12 @@
           "subgroup": null,
           "groups": "ІПЗ-26-3",
           "teacher": "Панченко Наталія Анатоліївна",
-          "links": []
+          "links": [
+            {
+              "label": "матеріали практичного заняття",
+              "url": "https://learn.ztu.edu.ua/course/view.php?id=8359"
+            }
+          ]
         }
       ]
     },
@@ -1072,14 +1077,6 @@
     }
   ],
   "next_updates": [
-    {
-      "at": "2026-12-03T11:35",
-      "scope": "today"
-    },
-    {
-      "at": "2026-12-03T13:25",
-      "scope": "today"
-    },
     {
       "at": "2026-12-03T14:55",
       "scope": "today"
