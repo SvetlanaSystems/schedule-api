@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-03T12:55:10+00:00",
-  "scope": "today",
-  "group": "ІПЗ-26-3",
+  "generated_at": "2026-12-03T18:15:38+00:00",
+  "scope": "full",
+  "group": null,
   "current_week": 13,
-  "week_source": "site",
+  "week_source": "WEEK1_START",
   "days": [
     {
       "week": 13,
@@ -243,142 +243,22 @@
       "day": 4,
       "date": "2026-12-03",
       "count": 4,
-      "changed": false,
+      "changed": true,
       "error": null,
-      "fetched_at": "2026-12-03T12:55:09+00:00",
+      "fetched_at": "2026-12-03T18:15:25+00:00",
       "source_file": "schedule_cache/week_13/day_4.html",
-      "lessons": [
-        {
-          "id": 2880,
-          "number": 2,
-          "start": "10:00",
-          "end": "11:20",
-          "subject": "Архітектура комп'ютера",
-          "type": "lab",
-          "type_label": "Лабораторна",
-          "room": "ОЦ 107-а / У13",
-          "subgroup": 2,
-          "groups": "ІПЗ-26-3 (підгр. 2)",
-          "teacher": "Кушнір Надія Олександрівна",
-          "links": []
-        },
-        {
-          "id": 2991,
-          "number": 3,
-          "start": "11:40",
-          "end": "13:00",
-          "subject": "Архітектура комп'ютера",
-          "type": "lab",
-          "type_label": "Лабораторна",
-          "room": "ОЦ 107-а / У13",
-          "subgroup": 2,
-          "groups": "ІПЗ-26-3 (підгр. 2)",
-          "teacher": "Кушнір Надія Олександрівна",
-          "links": []
-        },
-        {
-          "id": 2397,
-          "number": 4,
-          "start": "13:30",
-          "end": "14:50",
-          "subject": "Фізичне виховання",
-          "type": "practical",
-          "type_label": "Практичне",
-          "room": "Спортзал (4) / У24",
-          "subgroup": null,
-          "groups": "ІПЗ-26-3",
-          "teacher": "Скок Павло Павлович",
-          "links": []
-        },
-        {
-          "id": 1289,
-          "number": 5,
-          "start": "15:00",
-          "end": "16:20",
-          "subject": "Українська мова, професійне та академічне письмо",
-          "type": "practical",
-          "type_label": "Практичне",
-          "room": "238 / У24",
-          "subgroup": null,
-          "groups": "ІПЗ-26-3",
-          "teacher": "Панченко Наталія Анатоліївна",
-          "links": [
-            {
-              "label": "матеріали практичного заняття",
-              "url": "https://learn.ztu.edu.ua/course/view.php?id=8359"
-            }
-          ]
-        }
-      ]
+      "lessons": null
     },
     {
       "week": 13,
       "day": 5,
       "date": "2026-12-04",
       "count": 3,
-      "changed": false,
+      "changed": true,
       "error": null,
-      "fetched_at": "2026-12-03T04:30:17+00:00",
+      "fetched_at": "2026-12-03T18:15:27+00:00",
       "source_file": "schedule_cache/week_13/day_5.html",
-      "lessons": [
-        {
-          "id": 3837,
-          "number": 4,
-          "start": "13:30",
-          "end": "14:50",
-          "subject": "Математичний аналіз",
-          "type": "practical",
-          "type_label": "Практичне",
-          "room": "315 / У24",
-          "subgroup": null,
-          "groups": "ІПЗ-26-3",
-          "teacher": "Шпаківський Віталій Станіславович",
-          "links": [
-            {
-              "label": "Moodle",
-              "url": "https://learn.ztu.edu.ua/pluginfile.php/502249/mod_resource/content/1/6-%D1%84%D1%83%D0%BD%D0%BA%D1%86%D1%96%D1%97%20%D0%B1%D0%B0%D0%B3%D0%B0%D1%82%D1%8C%D0%BE%D1%85%20%D0%B7%D0%BC%D1%96%D0%BD%D0%BD%D0%B8%D1%85.pdf"
-            }
-          ]
-        },
-        {
-          "id": 3448,
-          "number": 5,
-          "start": "15:00",
-          "end": "16:20",
-          "subject": "Основи програмування",
-          "type": "lab",
-          "type_label": "Лабораторна",
-          "room": "ОЦ 107 / У5",
-          "subgroup": 1,
-          "groups": "ІПЗ-26-3 (підгр. 1)",
-          "teacher": "Чижмотря Олексій Володимирович",
-          "links": [
-            {
-              "label": "Освітній портал (Moodle) - лабораторна робота № 20",
-              "url": "https://learn.ztu.edu.ua/course/view.php?id=8112"
-            }
-          ]
-        },
-        {
-          "id": 3552,
-          "number": 6,
-          "start": "16:30",
-          "end": "17:50",
-          "subject": "Основи програмування",
-          "type": "lab",
-          "type_label": "Лабораторна",
-          "room": "ОЦ 107 / У5",
-          "subgroup": 1,
-          "groups": "ІПЗ-26-3 (підгр. 1)",
-          "teacher": "Чижмотря Олексій Володимирович",
-          "links": [
-            {
-              "label": "Освітній портал (Moodle) - лабораторна робота № 21",
-              "url": "https://learn.ztu.edu.ua/course/view.php?id=8112"
-            }
-          ]
-        }
-      ]
+      "lessons": null
     },
     {
       "week": 13,
@@ -396,345 +276,55 @@
       "day": 1,
       "date": "2026-12-07",
       "count": 4,
-      "changed": false,
+      "changed": true,
       "error": null,
-      "fetched_at": "2026-12-03T01:00:04+00:00",
+      "fetched_at": "2026-12-03T18:15:28+00:00",
       "source_file": "schedule_cache/week_14/day_1.html",
-      "lessons": [
-        {
-          "id": 4430,
-          "number": 1,
-          "start": "08:30",
-          "end": "09:50",
-          "subject": "Фізичне виховання",
-          "type": "practical",
-          "type_label": "Практичне",
-          "room": "Дистанційно 42",
-          "subgroup": null,
-          "groups": "ІПЗ-26-3",
-          "teacher": "Скок Павло Павлович",
-          "links": []
-        },
-        {
-          "id": 4458,
-          "number": 2,
-          "start": "10:00",
-          "end": "11:20",
-          "subject": "Основи програмування",
-          "type": "lecture",
-          "type_label": "Лекція",
-          "room": "Дистанційно 18",
-          "subgroup": null,
-          "groups": "ВТ-26-1, ІПЗ-26-1, ІПЗ-26-2, ІПЗ-26-3, ІПЗ-26-4",
-          "teacher": "Вакалюк Тетяна Анатоліївна",
-          "links": []
-        },
-        {
-          "id": 4573,
-          "number": 3,
-          "start": "11:40",
-          "end": "13:00",
-          "subject": "Хмарні офісні пакети",
-          "type": "lecture",
-          "type_label": "Лекція",
-          "room": "Дистанційно 22",
-          "subgroup": null,
-          "groups": "ВТ-26-1, ІПЗ-26-1, ІПЗ-26-2, ІПЗ-26-3, ІПЗ-26-4",
-          "teacher": "Вакалюк Тетяна Анатоліївна",
-          "links": []
-        },
-        {
-          "id": 4688,
-          "number": 4,
-          "start": "13:30",
-          "end": "14:50",
-          "subject": "Математичний аналіз",
-          "type": "lecture",
-          "type_label": "Лекція",
-          "room": "Дистанційно 37",
-          "subgroup": null,
-          "groups": "ВТ-26-1, ІПЗ-26-1, ІПЗ-26-2, ІПЗ-26-3, ІПЗ-26-4",
-          "teacher": "Шпаківський Віталій Станіславович",
-          "links": []
-        }
-      ]
+      "lessons": null
     },
     {
       "week": 14,
       "day": 2,
       "date": "2026-12-08",
       "count": 4,
-      "changed": false,
+      "changed": true,
       "error": null,
-      "fetched_at": "2026-12-03T01:00:05+00:00",
+      "fetched_at": "2026-12-03T18:15:29+00:00",
       "source_file": "schedule_cache/week_14/day_2.html",
-      "lessons": [
-        {
-          "id": 3706,
-          "number": 3,
-          "start": "11:40",
-          "end": "13:00",
-          "subject": "Математичний аналіз",
-          "type": "lecture",
-          "type_label": "Лекція",
-          "room": "Дистанційно 13",
-          "subgroup": null,
-          "groups": "ВТ-26-1, ІПЗ-26-1, ІПЗ-26-2, ІПЗ-26-3, ІПЗ-26-4",
-          "teacher": "Шпаківський Віталій Станіславович",
-          "links": []
-        },
-        {
-          "id": 3195,
-          "number": 4,
-          "start": "13:30",
-          "end": "14:50",
-          "subject": "Лінійна алгебра та аналітична геометрія",
-          "type": "lecture",
-          "type_label": "Лекція",
-          "room": "Дистанційно 9",
-          "subgroup": null,
-          "groups": "ВТ-26-1, ІПЗ-26-1, ІПЗ-26-2, ІПЗ-26-3, ІПЗ-26-4",
-          "teacher": "Шпаківський Віталій Станіславович",
-          "links": []
-        },
-        {
-          "id": 2780,
-          "number": 5,
-          "start": "15:00",
-          "end": "16:20",
-          "subject": "Іноземна мова",
-          "type": "practical",
-          "type_label": "Практичне",
-          "room": "Дистанційно 5",
-          "subgroup": null,
-          "groups": "ІПЗ-26-3",
-          "teacher": "Суховецька Світлана Володимирівна",
-          "links": [
-            {
-              "label": "Google Meet",
-              "url": "https://meet.google.com/meet/pue-sewt-mdj"
-            },
-            {
-              "label": "Task",
-              "url": "https://learn.ztu.edu.ua/mod/folder/view.php?id=253932"
-            }
-          ]
-        },
-        {
-          "id": 5401,
-          "number": 6,
-          "start": "16:30",
-          "end": "17:50",
-          "subject": "Лінійна алгебра та аналітична геометрія",
-          "type": "practical",
-          "type_label": "Практичне",
-          "room": "Дистанційно 36",
-          "subgroup": null,
-          "groups": "ІПЗ-26-3",
-          "teacher": "Шпаківський Віталій Станіславович",
-          "links": []
-        }
-      ]
+      "lessons": null
     },
     {
       "week": 14,
       "day": 3,
       "date": "2026-12-09",
       "count": 3,
-      "changed": false,
+      "changed": true,
       "error": null,
-      "fetched_at": "2026-12-03T01:00:06+00:00",
+      "fetched_at": "2026-12-03T18:15:30+00:00",
       "source_file": "schedule_cache/week_14/day_3.html",
-      "lessons": [
-        {
-          "id": 1191,
-          "number": 3,
-          "start": "11:40",
-          "end": "13:00",
-          "subject": "Основи програмування",
-          "type": "lecture",
-          "type_label": "Лекція",
-          "room": "Дистанційно 3",
-          "subgroup": null,
-          "groups": "ВТ-26-1, ІПЗ-26-1, ІПЗ-26-2, ІПЗ-26-3, ІПЗ-26-4",
-          "teacher": "Вакалюк Тетяна Анатоліївна",
-          "links": []
-        },
-        {
-          "id": 1099,
-          "number": 4,
-          "start": "13:30",
-          "end": "14:50",
-          "subject": "Основи програмування",
-          "type": "lecture",
-          "type_label": "Лекція",
-          "room": "Дистанційно 3",
-          "subgroup": null,
-          "groups": "ВТ-26-1, ІПЗ-26-1, ІПЗ-26-2, ІПЗ-26-3, ІПЗ-26-4",
-          "teacher": "Вакалюк Тетяна Анатоліївна",
-          "links": []
-        },
-        {
-          "id": 5295,
-          "number": 5,
-          "start": "15:00",
-          "end": "16:20",
-          "subject": "Архітектура комп'ютера",
-          "type": "lecture",
-          "type_label": "Лекція",
-          "room": "Дистанційно 18",
-          "subgroup": null,
-          "groups": "ВТ-26-1, ІПЗ-26-1, ІПЗ-26-2, ІПЗ-26-3, ІПЗ-26-4",
-          "teacher": "Локтікова Тамара Миколаївна",
-          "links": []
-        }
-      ]
+      "lessons": null
     },
     {
       "week": 14,
       "day": 4,
       "date": "2026-12-10",
       "count": 4,
-      "changed": false,
+      "changed": true,
       "error": null,
-      "fetched_at": "2026-12-03T01:00:07+00:00",
+      "fetched_at": "2026-12-03T18:15:31+00:00",
       "source_file": "schedule_cache/week_14/day_4.html",
-      "lessons": [
-        {
-          "id": 2476,
-          "number": 3,
-          "start": "11:40",
-          "end": "13:00",
-          "subject": "Розвиток комунікаційних навичок та групова динаміка",
-          "type": "lecture",
-          "type_label": "Лекція",
-          "room": "Дистанційно 6",
-          "subgroup": null,
-          "groups": "ВТ-26-1, ІПЗ-26-1, ІПЗ-26-2, ІПЗ-26-3, ІПЗ-26-4",
-          "teacher": "Свінцицька Олександра Миколаївна",
-          "links": []
-        },
-        {
-          "id": 7207,
-          "number": 4,
-          "start": "13:30",
-          "end": "14:50",
-          "subject": "Українська мова, професійне та академічне письмо",
-          "type": "practical",
-          "type_label": "Практичне",
-          "room": "Дистанційно 97",
-          "subgroup": null,
-          "groups": "ІПЗ-26-3",
-          "teacher": "Панченко Наталія Анатоліївна",
-          "links": []
-        },
-        {
-          "id": 6738,
-          "number": 5,
-          "start": "15:00",
-          "end": "16:20",
-          "subject": "Розвиток комунікаційних навичок та групова динаміка",
-          "type": "practical",
-          "type_label": "Практичне",
-          "room": "Дистанційно 68",
-          "subgroup": null,
-          "groups": "ІПЗ-26-3",
-          "teacher": "Венгловська Юлія Володимирівна",
-          "links": [
-            {
-              "label": "Google Meet",
-              "url": "https://meet.google.com/ifj-ogng-otd"
-            }
-          ]
-        },
-        {
-          "id": 6706,
-          "number": 6,
-          "start": "16:30",
-          "end": "17:50",
-          "subject": "Лінійна алгебра та аналітична геометрія",
-          "type": "practical",
-          "type_label": "Практичне",
-          "room": "Дистанційно 37",
-          "subgroup": null,
-          "groups": "ІПЗ-26-3",
-          "teacher": "Шпаківський Віталій Станіславович",
-          "links": []
-        }
-      ]
+      "lessons": null
     },
     {
       "week": 14,
       "day": 5,
       "date": "2026-12-11",
       "count": 4,
-      "changed": false,
+      "changed": true,
       "error": null,
-      "fetched_at": "2026-12-03T01:00:08+00:00",
+      "fetched_at": "2026-12-03T18:15:32+00:00",
       "source_file": "schedule_cache/week_14/day_5.html",
-      "lessons": [
-        {
-          "id": 6820,
-          "number": 1,
-          "start": "08:30",
-          "end": "09:50",
-          "subject": "Основи програмування",
-          "type": "lab",
-          "type_label": "Лабораторна",
-          "room": "Дистанційно 15",
-          "subgroup": 1,
-          "groups": "ІПЗ-26-3 (підгр. 1)",
-          "teacher": "Чижмотря Олексій Володимирович",
-          "links": []
-        },
-        {
-          "id": 6937,
-          "number": 2,
-          "start": "10:00",
-          "end": "11:20",
-          "subject": "Основи програмування",
-          "type": "lab",
-          "type_label": "Лабораторна",
-          "room": "Дистанційно 47",
-          "subgroup": 1,
-          "groups": "ІПЗ-26-3 (підгр. 1)",
-          "teacher": "Чижмотря Олексій Володимирович",
-          "links": []
-        },
-        {
-          "id": 7063,
-          "number": 3,
-          "start": "11:40",
-          "end": "13:00",
-          "subject": "Українська мова, професійне та академічне письмо",
-          "type": "practical",
-          "type_label": "Практичне",
-          "room": "Дистанційно 23",
-          "subgroup": null,
-          "groups": "ІПЗ-26-3",
-          "teacher": "Панченко Наталія Анатоліївна",
-          "links": []
-        },
-        {
-          "id": 5440,
-          "number": 4,
-          "start": "13:30",
-          "end": "14:50",
-          "subject": "Розвиток комунікаційних навичок та групова динаміка",
-          "type": "practical",
-          "type_label": "Практичне",
-          "room": "Дистанційно 41",
-          "subgroup": null,
-          "groups": "ІПЗ-26-3",
-          "teacher": "Венгловська Юлія Володимирівна",
-          "links": [
-            {
-              "label": "Google Meet",
-              "url": "https://meet.google.com/ifj-ogng-otd"
-            }
-          ]
-        }
-      ]
+      "lessons": null
     },
     {
       "week": 14,
@@ -752,317 +342,55 @@
       "day": 1,
       "date": "2026-12-14",
       "count": 2,
-      "changed": false,
+      "changed": true,
       "error": null,
-      "fetched_at": "2026-12-03T01:00:09+00:00",
+      "fetched_at": "2026-12-03T18:15:34+00:00",
       "source_file": "schedule_cache/week_15/day_1.html",
-      "lessons": [
-        {
-          "id": 5483,
-          "number": 5,
-          "start": "15:00",
-          "end": "16:20",
-          "subject": "Основи програмування",
-          "type": "lab",
-          "type_label": "Лабораторна",
-          "room": "ОЦ 102 / У6",
-          "subgroup": 2,
-          "groups": "ІПЗ-26-3 (підгр. 2)",
-          "teacher": "Чижмотря Олексій Володимирович",
-          "links": []
-        },
-        {
-          "id": 5602,
-          "number": 6,
-          "start": "16:30",
-          "end": "17:50",
-          "subject": "Основи програмування",
-          "type": "lab",
-          "type_label": "Лабораторна",
-          "room": "ОЦ 102 / У12",
-          "subgroup": 2,
-          "groups": "ІПЗ-26-3 (підгр. 2)",
-          "teacher": "Чижмотря Олексій Володимирович",
-          "links": []
-        }
-      ]
+      "lessons": null
     },
     {
       "week": 15,
       "day": 2,
       "date": "2026-12-15",
       "count": 8,
-      "changed": false,
+      "changed": true,
       "error": null,
-      "fetched_at": "2026-12-03T01:00:10+00:00",
+      "fetched_at": "2026-12-03T18:15:35+00:00",
       "source_file": "schedule_cache/week_15/day_2.html",
-      "lessons": [
-        {
-          "id": 1658,
-          "number": 1,
-          "start": "08:30",
-          "end": "09:50",
-          "subject": "Хмарні офісні пакети",
-          "type": "lab",
-          "type_label": "Лабораторна",
-          "room": "333-a / У7",
-          "subgroup": 1,
-          "groups": "ІПЗ-26-3 (підгр. 1)",
-          "teacher": "Варганова Діна Олександрівна",
-          "links": []
-        },
-        {
-          "id": 1659,
-          "number": 1,
-          "start": "08:30",
-          "end": "09:50",
-          "subject": "Хмарні офісні пакети",
-          "type": "lab",
-          "type_label": "Лабораторна",
-          "room": "ОЦ 102 / У8",
-          "subgroup": 2,
-          "groups": "ІПЗ-26-3 (підгр. 2)",
-          "teacher": "Дмитренко Ірина Анатоліївна",
-          "links": []
-        },
-        {
-          "id": 1746,
-          "number": 2,
-          "start": "10:00",
-          "end": "11:20",
-          "subject": "Хмарні офісні пакети",
-          "type": "lab",
-          "type_label": "Лабораторна",
-          "room": "333-a / У8",
-          "subgroup": 1,
-          "groups": "ІПЗ-26-3 (підгр. 1)",
-          "teacher": "Варганова Діна Олександрівна",
-          "links": []
-        },
-        {
-          "id": 1747,
-          "number": 2,
-          "start": "10:00",
-          "end": "11:20",
-          "subject": "Хмарні офісні пакети",
-          "type": "lab",
-          "type_label": "Лабораторна",
-          "room": "ОЦ 102 / У7",
-          "subgroup": 2,
-          "groups": "ІПЗ-26-3 (підгр. 2)",
-          "teacher": "Дмитренко Ірина Анатоліївна",
-          "links": []
-        },
-        {
-          "id": 2879,
-          "number": 3,
-          "start": "11:40",
-          "end": "13:00",
-          "subject": "Архітектура комп'ютера",
-          "type": "lab",
-          "type_label": "Лабораторна",
-          "room": "3003 / У6",
-          "subgroup": 1,
-          "groups": "ІПЗ-26-3 (підгр. 1)",
-          "teacher": "Локтікова Тамара Миколаївна",
-          "links": []
-        },
-        {
-          "id": 2176,
-          "number": 3,
-          "start": "11:40",
-          "end": "13:00",
-          "subject": "Основи програмування",
-          "type": "lab",
-          "type_label": "Лабораторна",
-          "room": "ОЦ 102 / У7",
-          "subgroup": 2,
-          "groups": "ІПЗ-26-3 (підгр. 2)",
-          "teacher": "Чижмотря Олексій Володимирович",
-          "links": []
-        },
-        {
-          "id": 2990,
-          "number": 4,
-          "start": "13:30",
-          "end": "14:50",
-          "subject": "Архітектура комп'ютера",
-          "type": "lab",
-          "type_label": "Лабораторна",
-          "room": "3003 / У16",
-          "subgroup": 1,
-          "groups": "ІПЗ-26-3 (підгр. 1)",
-          "teacher": "Локтікова Тамара Миколаївна",
-          "links": []
-        },
-        {
-          "id": 2056,
-          "number": 4,
-          "start": "13:30",
-          "end": "14:50",
-          "subject": "Основи програмування",
-          "type": "lab",
-          "type_label": "Лабораторна",
-          "room": "ОЦ 102 / У16",
-          "subgroup": 2,
-          "groups": "ІПЗ-26-3 (підгр. 2)",
-          "teacher": "Чижмотря Олексій Володимирович",
-          "links": []
-        }
-      ]
+      "lessons": null
     },
     {
       "week": 15,
       "day": 3,
       "date": "2026-12-16",
       "count": 1,
-      "changed": false,
+      "changed": true,
       "error": null,
-      "fetched_at": "2026-12-03T01:00:11+00:00",
+      "fetched_at": "2026-12-03T18:15:36+00:00",
       "source_file": "schedule_cache/week_15/day_3.html",
-      "lessons": [
-        {
-          "id": 5776,
-          "number": 6,
-          "start": "16:30",
-          "end": "17:50",
-          "subject": "Іноземна мова",
-          "type": "practical",
-          "type_label": "Практичне",
-          "room": "225 / У15",
-          "subgroup": null,
-          "groups": "ІПЗ-26-3",
-          "teacher": "Суховецька Світлана Володимирівна",
-          "links": [
-            {
-              "label": "Task",
-              "url": "https://learn.ztu.edu.ua/mod/folder/view.php?id=253932"
-            }
-          ]
-        }
-      ]
+      "lessons": null
     },
     {
       "week": 15,
       "day": 4,
       "date": "2026-12-17",
       "count": 4,
-      "changed": false,
+      "changed": true,
       "error": null,
-      "fetched_at": "2026-12-03T01:00:11+00:00",
+      "fetched_at": "2026-12-03T18:15:37+00:00",
       "source_file": "schedule_cache/week_15/day_4.html",
-      "lessons": [
-        {
-          "id": 2880,
-          "number": 2,
-          "start": "10:00",
-          "end": "11:20",
-          "subject": "Архітектура комп'ютера",
-          "type": "lab",
-          "type_label": "Лабораторна",
-          "room": "ОЦ 107-а / У13",
-          "subgroup": 2,
-          "groups": "ІПЗ-26-3 (підгр. 2)",
-          "teacher": "Кушнір Надія Олександрівна",
-          "links": []
-        },
-        {
-          "id": 2991,
-          "number": 3,
-          "start": "11:40",
-          "end": "13:00",
-          "subject": "Архітектура комп'ютера",
-          "type": "lab",
-          "type_label": "Лабораторна",
-          "room": "ОЦ 107-а / У13",
-          "subgroup": 2,
-          "groups": "ІПЗ-26-3 (підгр. 2)",
-          "teacher": "Кушнір Надія Олександрівна",
-          "links": []
-        },
-        {
-          "id": 2397,
-          "number": 4,
-          "start": "13:30",
-          "end": "14:50",
-          "subject": "Фізичне виховання",
-          "type": "practical",
-          "type_label": "Практичне",
-          "room": "Спортзал (4) / У24",
-          "subgroup": null,
-          "groups": "ІПЗ-26-3",
-          "teacher": "Скок Павло Павлович",
-          "links": []
-        },
-        {
-          "id": 1289,
-          "number": 5,
-          "start": "15:00",
-          "end": "16:20",
-          "subject": "Українська мова, професійне та академічне письмо",
-          "type": "practical",
-          "type_label": "Практичне",
-          "room": "238 / У24",
-          "subgroup": null,
-          "groups": "ІПЗ-26-3",
-          "teacher": "Панченко Наталія Анатоліївна",
-          "links": []
-        }
-      ]
+      "lessons": null
     },
     {
       "week": 15,
       "day": 5,
       "date": "2026-12-18",
       "count": 3,
-      "changed": false,
+      "changed": true,
       "error": null,
-      "fetched_at": "2026-12-03T01:00:12+00:00",
+      "fetched_at": "2026-12-03T18:15:38+00:00",
       "source_file": "schedule_cache/week_15/day_5.html",
-      "lessons": [
-        {
-          "id": 3837,
-          "number": 4,
-          "start": "13:30",
-          "end": "14:50",
-          "subject": "Математичний аналіз",
-          "type": "practical",
-          "type_label": "Практичне",
-          "room": "315 / У24",
-          "subgroup": null,
-          "groups": "ІПЗ-26-3",
-          "teacher": "Шпаківський Віталій Станіславович",
-          "links": []
-        },
-        {
-          "id": 3448,
-          "number": 5,
-          "start": "15:00",
-          "end": "16:20",
-          "subject": "Основи програмування",
-          "type": "lab",
-          "type_label": "Лабораторна",
-          "room": "ОЦ 107 / У5",
-          "subgroup": 1,
-          "groups": "ІПЗ-26-3 (підгр. 1)",
-          "teacher": "Чижмотря Олексій Володимирович",
-          "links": []
-        },
-        {
-          "id": 3552,
-          "number": 6,
-          "start": "16:30",
-          "end": "17:50",
-          "subject": "Основи програмування",
-          "type": "lab",
-          "type_label": "Лабораторна",
-          "room": "ОЦ 107 / У5",
-          "subgroup": 1,
-          "groups": "ІПЗ-26-3 (підгр. 1)",
-          "teacher": "Чижмотря Олексій Володимирович",
-          "links": []
-        }
-      ]
+      "lessons": null
     },
     {
       "week": 15,
@@ -1084,18 +412,6 @@
     {
       "at": "2026-12-04T06:30",
       "scope": "near"
-    },
-    {
-      "at": "2026-12-04T13:25",
-      "scope": "today"
-    },
-    {
-      "at": "2026-12-04T14:55",
-      "scope": "today"
-    },
-    {
-      "at": "2026-12-04T16:25",
-      "scope": "today"
     }
   ]
 }
