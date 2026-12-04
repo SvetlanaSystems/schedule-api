@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T23:08:43+00:00",
-  "scope": "full",
+  "generated_at": "2026-12-04T11:25:12+00:00",
+  "scope": "today",
   "group": "ІПЗ-26-3",
   "current_week": 13,
   "week_source": "site",
@@ -12,7 +12,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-03T23:08:43+00:00",
+      "fetched_at": "2026-12-04T11:25:12+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -127,7 +127,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-03T23:08:43+00:00",
+      "fetched_at": "2026-12-04T11:25:12+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -235,7 +235,7 @@
       "count": 3,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-03T23:08:43+00:00",
+      "fetched_at": "2026-12-04T11:25:12+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -333,7 +333,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-03T23:08:43+00:00",
+      "fetched_at": "2026-12-04T11:25:12+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -441,7 +441,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-03T23:08:43+00:00",
+      "fetched_at": "2026-12-04T11:25:12+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -549,7 +549,7 @@
       "count": 0,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-03T23:08:43+00:00",
+      "fetched_at": "2026-12-04T11:25:12+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": []
     },
@@ -560,7 +560,7 @@
       "count": 2,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-03T23:08:43+00:00",
+      "fetched_at": "2026-12-04T11:25:12+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -612,7 +612,7 @@
       "count": 8,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-03T23:08:43+00:00",
+      "fetched_at": "2026-12-04T11:25:12+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -772,7 +772,7 @@
       "count": 1,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-03T23:08:43+00:00",
+      "fetched_at": "2026-12-04T11:25:12+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -802,9 +802,9 @@
       "day": 4,
       "date": "2026-12-03",
       "count": 4,
-      "changed": false,
+      "changed": true,
       "error": null,
-      "fetched_at": "2026-12-03T23:08:43+00:00",
+      "fetched_at": "2026-12-04T11:25:12+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -864,7 +864,12 @@
           "subgroup": null,
           "groups": "ІПЗ-26-3",
           "teacher": "Панченко Наталія Анатоліївна",
-          "links": [],
+          "links": [
+            {
+              "label": "матеріали практичного заняття",
+              "url": "https://learn.ztu.edu.ua/course/view.php?id=8359"
+            }
+          ],
           "id": 2053926113
         }
       ]
@@ -876,7 +881,7 @@
       "count": 3,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-03T23:08:43+00:00",
+      "fetched_at": "2026-12-04T11:25:12+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -948,7 +953,7 @@
       "count": 0,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-03T23:08:43+00:00",
+      "fetched_at": "2026-12-04T11:25:12+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": []
     },
@@ -959,7 +964,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-03T23:08:43+00:00",
+      "fetched_at": "2026-12-04T11:25:12+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -1031,7 +1036,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-03T23:08:43+00:00",
+      "fetched_at": "2026-12-04T11:25:12+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -1112,7 +1117,7 @@
       "count": 3,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-03T23:08:43+00:00",
+      "fetched_at": "2026-12-04T11:25:12+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -1169,7 +1174,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-03T23:08:43+00:00",
+      "fetched_at": "2026-12-04T11:25:12+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -1246,7 +1251,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-03T23:08:43+00:00",
+      "fetched_at": "2026-12-04T11:25:12+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -1323,7 +1328,7 @@
       "count": 0,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-03T23:08:43+00:00",
+      "fetched_at": "2026-12-04T11:25:12+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": []
     },
@@ -1334,7 +1339,7 @@
       "count": 2,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-03T23:08:43+00:00",
+      "fetched_at": "2026-12-04T11:25:12+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -1376,7 +1381,7 @@
       "count": 8,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-03T23:08:43+00:00",
+      "fetched_at": "2026-12-04T11:25:12+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -1508,7 +1513,7 @@
       "count": 1,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-03T23:08:43+00:00",
+      "fetched_at": "2026-12-04T11:25:12+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -1540,7 +1545,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-03T23:08:43+00:00",
+      "fetched_at": "2026-12-04T11:25:12+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -1612,7 +1617,7 @@
       "count": 3,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-03T23:08:43+00:00",
+      "fetched_at": "2026-12-04T11:25:12+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -1669,7 +1674,7 @@
       "count": 0,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-03T23:08:43+00:00",
+      "fetched_at": "2026-12-04T11:25:12+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": []
     },
@@ -1680,7 +1685,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-03T23:08:43+00:00",
+      "fetched_at": "2026-12-04T11:25:12+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -1752,7 +1757,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-03T23:08:43+00:00",
+      "fetched_at": "2026-12-04T11:25:12+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -1833,7 +1838,7 @@
       "count": 3,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-03T23:08:43+00:00",
+      "fetched_at": "2026-12-04T11:25:12+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -1890,7 +1895,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-03T23:08:43+00:00",
+      "fetched_at": "2026-12-04T11:25:12+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -1967,7 +1972,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-03T23:08:43+00:00",
+      "fetched_at": "2026-12-04T11:25:12+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -2044,7 +2049,7 @@
       "count": 0,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-03T23:08:43+00:00",
+      "fetched_at": "2026-12-04T11:25:12+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": []
     },
@@ -2055,7 +2060,7 @@
       "count": 2,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-03T23:08:43+00:00",
+      "fetched_at": "2026-12-04T11:25:12+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -2097,7 +2102,7 @@
       "count": 8,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-03T23:08:43+00:00",
+      "fetched_at": "2026-12-04T11:25:12+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -2229,7 +2234,7 @@
       "count": 1,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-03T23:08:43+00:00",
+      "fetched_at": "2026-12-04T11:25:12+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -2256,7 +2261,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-03T23:08:43+00:00",
+      "fetched_at": "2026-12-04T11:25:12+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -2328,7 +2333,7 @@
       "count": 3,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-03T23:08:43+00:00",
+      "fetched_at": "2026-12-04T11:25:12+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -2385,7 +2390,7 @@
       "count": 0,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-03T23:08:43+00:00",
+      "fetched_at": "2026-12-04T11:25:12+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": []
     },
@@ -2396,7 +2401,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-03T23:08:43+00:00",
+      "fetched_at": "2026-12-04T11:25:12+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -2468,7 +2473,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-03T23:08:43+00:00",
+      "fetched_at": "2026-12-04T11:25:12+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -2540,7 +2545,7 @@
       "count": 3,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-03T23:08:43+00:00",
+      "fetched_at": "2026-12-04T11:25:12+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -2597,7 +2602,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-03T23:08:43+00:00",
+      "fetched_at": "2026-12-04T11:25:12+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -2669,7 +2674,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-03T23:08:43+00:00",
+      "fetched_at": "2026-12-04T11:25:12+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -2741,16 +2746,12 @@
       "count": 0,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-03T23:08:43+00:00",
+      "fetched_at": "2026-12-04T11:25:12+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": []
     }
   ],
   "next_updates": [
-    {
-      "at": "2026-12-04T13:25",
-      "scope": "today"
-    },
     {
       "at": "2026-12-04T14:55",
       "scope": "today"
