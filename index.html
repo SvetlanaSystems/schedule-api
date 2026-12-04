@@ -289,6 +289,7 @@ a.btn{ display:block; text-align:center; text-decoration:none; }
   color:#000; background: var(--lc,#8E8E93);
 }
 .lesson-row.past .lesson-type-chip{ background: var(--text-faint); color:#111; }
+.lesson-type-chip svg{ width:14px; height:14px; }
 
 .lesson-badge{
   font-size:11px; font-weight:700; text-transform:uppercase; letter-spacing:0.04em;
@@ -798,9 +799,16 @@ function nextLessonDate(date){
   }
   return null;
 }
+
+// Іконки типів занять: лекція — книжка, практична — олівець (під кутом), лабораторна — монітор
+const TYPE_SVG = {
+  lecture:   '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>',
+  practical: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></svg>',
+  lab:       '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="14" x="2" y="3" rx="2"/><path d="M8 21h8M12 17v4"/></svg>'
+};
 function typeInfo(l){
   const t = String(l.type || "").toLowerCase(), label = l.type_label || l.type || "Заняття";
-  const chip = t === "lecture" ? "Л" : t === "practical" ? "П" : t === "lab" ? "Лб" : (label.charAt(0).toUpperCase() || "•");
+  const chip = TYPE_SVG[t] || esc(label.charAt(0).toUpperCase() || "•");
   return { chip, label };
 }
 
@@ -857,18 +865,37 @@ function splitGroups(str){
   parts.push(cur);
   return parts.map(x => x.trim()).filter(Boolean);
 }
+function groupNames(l){
+  return splitGroups(l.groups).map(p => p.replace(/\s*[\[(][^\])]*[\])]\s*$/, "").trim()).filter(Boolean);
+}
+// true, якщо в парі немає нікого, крім моєї групи
+function onlyMine(l){
+  const mine = myKey(), names = groupNames(l);
+  if(!names.length) return true;
+  return names.every(n => { const m = groupMatches(n); return m.length && m[0].key === mine; });
+}
 function groupsHtml(l){
-  const entries = splitGroups(l.groups).map(p => {
-    const m = /^(.*?)\s*\(([^)]*)\)\s*$/.exec(p), paren = m ? m[2].trim() : "";
-    return { name: (m ? m[1] : p).trim(), paren, nums: /підгр/i.test(paren) ? (paren.match(/\d/g) || []) : [] };
-  });
-  const many = entries.length > 1, mine = myKey();
-  return `<div class="grps">` + entries.map(e => {
-    const isMine = many && groupMatches(e.name).some(m => m.key === mine);
-    const pill = e.nums.length ? sgText(e.nums) : e.paren;
-    return `<span class="grp">${isMine ? `<mark class="gm">${esc(e.name)}</mark>` : esc(e.name)}${pill ? `<span class="sg">${esc(pill)}</span>` : ""}</span>`;
+  const mine = myKey();
+  return `<div class="grps">` + groupNames(l).map(n => {
+    const isMine = groupMatches(n).some(m => m.key === mine);
+    const pill = isMine && l.subgroup != null ? sgText([l.subgroup]) : "";
+    return `<span class="grp">${isMine ? `<mark class="gm">${esc(n)}</mark>` : esc(n)}${pill ? `<span class="sg">${esc(pill)}</span>` : ""}</span>`;
   }).join("") + `</div>`;
 }
+// "" | "1" | "2" | "common"
+function subKind(l){
+  const chosen = pref === "1" || pref === "2";
+  if(l.subgroup != null) return chosen ? "" : String(l.subgroup);
+  if(!chosen) return "common";
+  return String(l.type || "").toLowerCase() === "practical" ? "common" : "";
+}
+const SUB_TXT = { "1": "Перша", "2": "Друга", common: "Спільна" };
+function subListText(l){
+  const k = subKind(l);
+  return k === "common" ? "спільна" : k ? "підгр. " + k : "";
+}
+function ord(n){ return n + "-" + ({ 1: "ша", 2: "га", 3: "тя" }[n] || "та"); }
+
 function cleanLabel(s){
   return String(s || "").replace(/^[\s=\-–—:|]+/, "").replace(/[\s=\-–—:|]+$/, "").replace(/\s+/g, " ").trim();
 }
@@ -1018,11 +1045,11 @@ function computeNow(p){
    ============================================================ */
 function lessonRow(date, l, state){
   const c = colorOf(l.subject), t = typeInfo(l);
-  const meta = [l.canceled ? "Скасовано" : "", t.label, l.room, l.subgroup != null ? "підгр. " + l.subgroup : ""].filter(Boolean).map(esc).join(" · ");
+  const meta = [l.canceled ? "Скасовано" : "", t.label, l.room, subListText(l)].filter(Boolean).map(esc).join(" · ");
   return `
     <div class="lesson-row ${state === "past" ? "past" : ""} ${state === "current" ? "current" : ""} ${l.canceled ? "canceled" : ""}" style="--lc:${c}" data-date="${date}" data-lid="${esc(l._k)}">
       <div class="lesson-time"><span class="t1">${esc(l.start)}</span><span class="t2">${esc(l.end)}</span></div>
-      <div class="lesson-type-chip">${esc(t.chip)}</div>
+      <div class="lesson-type-chip">${t.chip}</div>
       <div class="lesson-main">
         <div class="lesson-name">${esc(l.subject)}</div>
         <div class="lesson-type">${meta}</div>
@@ -1087,10 +1114,9 @@ function openLessonDetail(date, key){
     <div class="detail-type-badge" style="color:color-mix(in srgb, ${c} var(--tp), #000); background:${hexToRgba(c, 0.15)};">${esc(t.label)}</div>
     ${l.canceled ? `<div class="detail-type-badge" style="color:var(--red); background:color-mix(in srgb, var(--red) 16%, transparent);">Скасовано</div><div class="banners" style="margin:0 0 18px"><div class="banner err"><div class="banner-ic">🚫</div><div class="banner-tx"><b>Цю пару скасовано</b><span>Заняття не відбудеться.</span></div></div></div>` : ``}
     <div class="detail-rows">
-      ${row("📅", "День", esc(cap(fmtDate(date, { weekday: "long", day: "numeric", month: "long" }))) + (day.week != null ? ` · тиждень ${esc(day.week)}` : ""))}
-      ${row("🕐", "Час", `${esc(l.start)}–${esc(l.end)}` + (l.number != null ? ` · ${esc(l.number)}-та пара` : ""))}
-      ${l.room ? row("📍", "Аудиторія", esc(l.room)) : ``}
-      ${l.groups ? row("👥", "Групи", groupsHtml(l)) : (l.subgroup != null ? row("👥", "Підгрупа", `<div class="grps"><span class="sg">${esc(sgText([l.subgroup]))}</span></div>`) : ``)}
+      ${row("🕐", "Час", `${esc(l.start)} – ${esc(l.end)}` + (l.number != null ? ` <span style="color:var(--text-faint);font-weight:500">· ${ord(l.number)} пара</span>` : ""))}
+      ${(l.room || l.shelter) ? row("📍", "Аудиторія", esc(l.room || "") + (l.shelter ? ` <span style="color:var(--text-dim);opacity:.6;font-weight:500">${l.room ? "· " : ""}укриття ${esc(l.shelter)}</span>` : "")) : ``}
+      ${!onlyMine(l) ? row("👥", "Групи", groupsHtml(l)) : (subKind(l) ? row("👥", "Підгрупа", `<div class="grps"><span class="grp">${SUB_TXT[subKind(l)]}</span></div>`) : ``)}
       ${l.teacher ? row("👤", "Викладач", esc(l.teacher)) : ``}
     </div>
     ${linksHtml}
@@ -1132,7 +1158,7 @@ function homeHtml(o){
 
 function nextCardHtml(date, l, label){
   const c = colorOf(l.subject), t = typeInfo(l);
-  const meta = [l.canceled ? "Скасовано" : "", t.label, l.room, l.subgroup != null ? "підгр. " + l.subgroup : ""].filter(Boolean).map(esc).join(" · ");
+  const meta = [l.canceled ? "Скасовано" : "", t.label, l.room, subListText(l)].filter(Boolean).map(esc).join(" · ");
   return `<div class="next-card${l.canceled ? " canceled" : ""}" data-date="${date}" data-lid="${esc(l._k)}">
       <div class="next-dot" style="background:${c}"></div>
       <div class="next-info">
@@ -1171,7 +1197,8 @@ function renderNow(st, p){
       ringColor = themed("#5E5CE6"); caption = "До початку пар"; headline = "Пари ще не почались"; progress = 1; dim = true;
       nextSlot = slots[0]; nextLabel = "Перша пара";
     }
-    const offset = RING_C * (1 - clamp(progress, 0, 1));
+    // кільце спочатку повне і зменшується в міру того, як спливає час
+    const offset = RING_C * clamp(progress, 0, 1);
     let nextHtml;
     if(nextSlot){
       nextHtml = nextSlot.lessons.map(l => nextCardHtml(p.date, l, nextLabel)).join("");
@@ -1227,7 +1254,7 @@ function patchNow(st){
   if(!t || st.secondsLeft == null) return;
   t.textContent = fmtCountdown(st.secondsLeft);
   const r = $("ring-progress");
-  if(r && st.mode !== "before") r.style.strokeDashoffset = RING_C * (1 - clamp(st.progress, 0, 1));
+  if(r && st.mode !== "before") r.style.strokeDashoffset = RING_C * clamp(st.progress, 0, 1);
 }
 
 /* ============================================================
