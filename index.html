@@ -8,10 +8,6 @@
 <script>(function(){try{var p=localStorage.getItem("rozklad:theme")||"system";var l=p==="light"||(p==="system"&&window.matchMedia&&matchMedia("(prefers-color-scheme: light)").matches);document.documentElement.setAttribute("data-theme",l?"light":"dark");var m=document.getElementById("meta-theme");if(m)m.setAttribute("content",l?"#f5f5f7":"#000000");}catch(e){}})();</script>
 <title>Розклад</title>
 <style>
-
-/* ============================================================
-   ДИЗАЙН-ТОКЕНИ
-   ============================================================ */
 :root{
   --bg:#000000;
   --surface:#161618;
@@ -37,7 +33,7 @@
   --card-shadow:none;
   --handle:var(--surface-3);
   --ring-track:var(--surface-2);
-  --tp:100%;               /* наскільки "яскравий" кольір тексту предмета */
+  --tp:100%;
   color-scheme:dark;
   --radius-xl:28px;
   --radius-lg:20px;
@@ -49,9 +45,9 @@
 :root[data-theme="light"]{
   color-scheme:light;
   --bg:#f5f5f7;
-  --surface:#ffffff;          /* плитки, шторки */
-  --surface-2:#f5f5f7;        /* блоки всередині шторок */
-  --surface-3:#e8e8ed;        /* чіпи, іконки */
+  --surface:#ffffff;
+  --surface-2:#f5f5f7;
+  --surface-3:#e8e8ed;
   --seg-bg:#e8e8ed;
   --hairline: rgba(60,60,67,0.14);
   --text:#1d1d1f;
@@ -79,7 +75,6 @@
 :root[data-theme="light"] .week-row,
 :root[data-theme="light"] .subj,
 :root[data-theme="light"] .status-pill,
-:root[data-theme="light"] .icon-btn,
 :root[data-theme="light"] .nav-btn,
 :root[data-theme="light"] .chip-btn,
 :root[data-theme="light"] .hint{ box-shadow:var(--card-shadow); }
@@ -110,20 +105,18 @@ button{ font-family:inherit; }
   height:100vh; height:100dvh;
   width:100%;
   display:flex; flex-direction:column;
-  padding-top: calc(var(--safe-top) + 8px);
+  padding-top: calc(var(--safe-top) + 4px);
 }
 
-/* ============================================================
-   ВЕРХНЯ ПАНЕЛЬ: статус оновлення + налаштування
-   ============================================================ */
+/* Верхня панель: лише пілюля статусу, і лише коли є що показати */
 #topbar{
   position:relative; z-index:3; flex:none;
-  display:flex; align-items:center; justify-content:space-between; gap:10px;
-  padding: 2px 20px 0 20px; min-height:40px;
+  display:flex; align-items:center; gap:10px;
+  padding: 2px 20px 6px 20px;
 }
 .status-pill{
   --sc: var(--text-dim);
-  display:inline-flex; align-items:center; gap:8px; min-width:0; max-width:calc(100% - 50px);
+  display:inline-flex; align-items:center; gap:8px; min-width:0; max-width:100%;
   padding:8px 13px; border-radius:999px; background:var(--surface); border:1px solid var(--hairline);
   color:var(--text-dim); font-size:12.5px; font-weight:700; cursor:pointer; white-space:nowrap;
 }
@@ -134,16 +127,7 @@ button{ font-family:inherit; }
 .status-pill[data-l="err"]{ --sc: var(--red); color:var(--red); }
 .status-pill[data-l="load"] .sd{ animation: pulseDot 1.2s ease-in-out infinite; }
 @keyframes pulseDot{ 50%{ opacity:0.3; } }
-.icon-btn{
-  width:38px; height:38px; flex:none; border-radius:50%; background:var(--surface); border:1px solid var(--hairline);
-  color:var(--text-dim); display:flex; align-items:center; justify-content:center; cursor:pointer; margin-left:auto;
-}
-.icon-btn svg{ width:19px; height:19px; }
-.icon-btn:active{ transform:scale(0.92); }
 
-/* ============================================================
-   ВКЛАДКИ / ПАНЕЛІ
-   ============================================================ */
 #content{ position:relative; z-index:1; flex:1; min-height:0; overflow:hidden; }
 .panel{
   position:absolute; inset:0;
@@ -156,7 +140,7 @@ button{ font-family:inherit; }
 .panel::-webkit-scrollbar{ display:none; }
 
 .col{ width:100%; max-width:460px; margin:0 auto; }
-.page-header{ padding: 10px 2px 18px 2px; max-width:460px; margin:0 auto; }
+.page-header{ padding: 8px 2px 16px 2px; max-width:460px; margin:0 auto; }
 .head-row{ display:flex; align-items:flex-end; justify-content:space-between; gap:10px; }
 .page-eyebrow{ font-size:13px; font-weight:600; color:var(--text-dim); text-transform:uppercase; letter-spacing:0.04em; margin:0 0 2px 0; }
 .page-title{ font-size:34px; font-weight:800; letter-spacing:-0.02em; margin:0; }
@@ -169,9 +153,6 @@ button{ font-family:inherit; }
 .nav-btn:disabled{ opacity:0.3; pointer-events:none; }
 .chip-btn{ border:1px solid var(--hairline); background:var(--surface); color:var(--accent); font-size:13px; font-weight:700; padding:9px 13px; border-radius:999px; cursor:pointer; }
 
-/* ============================================================
-   БАНЕРИ СТАНУ ДАНИХ
-   ============================================================ */
 .banners{ display:flex; flex-direction:column; gap:10px; max-width:460px; width:100%; margin:0 auto 14px; }
 .banner{
   --bc: var(--accent);
@@ -202,10 +183,8 @@ a.btn{ display:block; text-align:center; text-decoration:none; }
 .skeleton i{ display:block; height:64px; border-radius:var(--radius-md); background:var(--surface); animation: pulseDot 1.3s ease-in-out infinite; }
 .foot{ max-width:460px; margin:18px auto 0; text-align:center; font-size:12px; color:var(--text-faint); line-height:1.5; }
 
-/* ============================================================
-   ВКЛАДКА "ЗАРАЗ"
-   ============================================================ */
-.now-wrap{ display:flex; flex-direction:column; align-items:center; padding-top: 14px; }
+/* Зараз */
+.now-wrap{ display:flex; flex-direction:column; align-items:center; padding-top: 10px; }
 .now-date{ color:var(--text-dim); font-size:15px; font-weight:600; margin-bottom: 26px; text-align:center; }
 .now-date b{ color:var(--text); font-weight:700; }
 .now-date .link{ text-decoration:underline; text-underline-offset:2px; cursor:pointer; }
@@ -234,7 +213,9 @@ a.btn{ display:block; text-align:center; text-decoration:none; }
 .next-time{ font-size:14px; color:var(--text-dim); font-weight:600; font-variant-numeric: tabular-nums; flex-shrink:0; }
 .next-chevron{ color:var(--text-faint); font-size:20px; flex-shrink:0; }
 
-.home-wrap{ display:flex; flex-direction:column; align-items:center; padding-top: 26px; }
+.home-top .hdr{ padding-top:clamp(28px, 6vh, 56px); padding-bottom:20px; }
+.home-top .hdr .home-title{ font-size:24px; }
+.home-wrap{ display:flex; flex-direction:column; align-items:stretch; padding-top: 0; }
 .home-emoji{ font-size:74px; margin-bottom:14px; animation: bob 2.6s ease-in-out infinite; filter: drop-shadow(0 6px 16px rgba(0,0,0,0.5)); }
 @keyframes bob{ 0%,100%{ transform: translateY(0) rotate(-3deg); } 50%{ transform: translateY(-10px) rotate(3deg); } }
 .home-title{ font-size:22px; font-weight:800; margin:0 0 6px 0; text-align:center; }
@@ -245,9 +226,7 @@ a.btn{ display:block; text-align:center; text-decoration:none; }
 .hint-t{ font-size:15px; font-weight:700; }
 .hint-s{ font-size:13px; color:var(--text-dim); margin:3px 0 12px; }
 
-/* ============================================================
-   СПИСОК ПАР
-   ============================================================ */
+/* Список пар */
 .lesson-list{ display:flex; flex-direction:column; width:100%; max-width:460px; gap:2px; margin:0 auto; }
 .lesson-row{
   position:relative; display:flex; align-items:flex-start; gap:14px;
@@ -309,9 +288,7 @@ a.btn{ display:block; text-align:center; text-decoration:none; }
 .break-row{ display:flex; align-items:center; gap:10px; padding: 6px 16px 6px 16px; font-size:12px; color:var(--text-faint); font-weight:600; }
 .break-line{ flex:1; height:1px; background:var(--hairline); }
 
-/* ============================================================
-   ІКОНКИ ПОСИЛАНЬ
-   ============================================================ */
+/* Іконки посилань */
 .ico{
   --s:28px;
   width:var(--s); height:var(--s); border-radius:calc(var(--s) * 0.3); flex:none; overflow:hidden;
@@ -333,9 +310,7 @@ a.lk.pill{
 a.lk.pill .ico{ --s:24px; }
 .lesson-row.past .ico{ filter:grayscale(1); opacity:0.7; }
 
-/* ============================================================
-   ВКЛАДКА "ТИЖДЕНЬ"
-   ============================================================ */
+/* Тиждень */
 .week-list{ display:flex; flex-direction:column; gap:10px; max-width:460px; width:100%; margin:0 auto; }
 .week-row{
   display:flex; align-items:center; gap:14px; background:var(--surface); border:1px solid var(--hairline);
@@ -357,9 +332,7 @@ a.lk.pill .ico{ --s:24px; }
 .tag.other{ color:var(--text-dim); background:var(--surface-3); }
 .tag.chg{ color:var(--orange); background:rgba(255,159,10,0.16); }
 
-/* ============================================================
-   ВКЛАДКА "ПРЕДМЕТИ"
-   ============================================================ */
+/* Предмети */
 .subj-list{ display:flex; flex-direction:column; gap:10px; max-width:460px; width:100%; margin:0 auto; }
 .subj{ background:var(--surface); border:1px solid var(--hairline); border-radius:var(--radius-lg); padding:14px 16px 15px; }
 .subj-head{ display:flex; align-items:center; gap:10px; }
@@ -382,16 +355,13 @@ a.lk.pill .ico{ --s:24px; }
 .sp.none:active{ transform:none; }
 .sp.none span{ color:var(--text-dim); font-weight:500; }
 
-/* ============================================================
-   НИЖНІ ШТОРКИ
-   ============================================================ */
+/* Нижні шторки (деталі пари, день) */
 .sheet-overlay{
   position:fixed; inset:0; z-index:20; background: var(--scrim); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
   opacity:0; pointer-events:none; transition: opacity 0.3s ease; display:flex; align-items:flex-end; justify-content:center;
 }
 .sheet-overlay.open{ opacity:1; pointer-events:auto; }
 #detail-overlay{ z-index:22; }
-#settings-overlay{ z-index:24; }
 #debug-overlay{ z-index:26; }
 .sheet{
   width:100%; max-width:520px; max-height:85vh; background: var(--surface);
@@ -402,7 +372,6 @@ a.lk.pill .ico{ --s:24px; }
 }
 .sheet-overlay.open .sheet{ transform: translateY(0); }
 .sheet.dragging{ transition:none !important; }
-/* липка "шапка" шторки: велика зона для свайпу вниз + кнопка-хрестик */
 .sheet-grab{
   position:sticky; top:0; z-index:5; height:54px; margin:0 -20px 4px; background:var(--surface);
   display:flex; align-items:flex-start; justify-content:center;
@@ -437,7 +406,6 @@ a.lk.pill .ico{ --s:24px; }
 .detail-row-label{ font-size:11px; color:var(--text-dim); font-weight:700; text-transform:uppercase; letter-spacing:0.04em; }
 .detail-row-value{ font-size:15px; font-weight:600; color:var(--text); overflow-wrap:anywhere; }
 .detail-section-label{ font-size:13px; font-weight:700; color:var(--text-dim); text-transform:uppercase; letter-spacing:0.05em; margin: 4px 0 10px 2px; }
-.teacher-card{ background:var(--surface-2); border-radius:var(--radius-lg); padding:16px; margin-bottom:18px; font-size:16px; font-weight:700; }
 .links-card{ background:var(--surface-2); border-radius:var(--radius-lg); padding:4px 16px; margin-bottom:18px; }
 .link-row{ display:flex; align-items:center; gap:12px; padding:12px 0; text-decoration:none; color:var(--text); }
 .link-row + .link-row{ border-top:1px solid var(--hairline); }
@@ -460,21 +428,45 @@ mark.gm{ background:color-mix(in srgb, var(--green) 18%, transparent); color:var
 .grps{ display:flex; flex-wrap:wrap; gap:6px 14px; margin-top:3px; }
 .grp{ display:inline-flex; align-items:center; gap:6px; font-size:15px; font-weight:600; }
 .sg{ font-size:11px; font-weight:700; padding:3px 8px; border-radius:999px; background:var(--surface-3); color:var(--text); white-space:nowrap; }
-.set-note{ font-size:12px; color:var(--text-faint); margin:8px 2px 18px; line-height:1.45; }
+.set-note{ font-size:12px; color:var(--text-faint); margin:10px 2px 18px; line-height:1.45; }
 .set-link{ color:var(--accent); text-decoration:none; font-weight:600; }
-.set-nav{
-  width:100%; display:flex; align-items:center; justify-content:space-between; gap:12px;
-  background:var(--surface-2); color:var(--text); border:none; border-radius:var(--radius-lg);
-  padding:15px 16px; font-size:15px; font-weight:700; cursor:pointer; text-align:left; margin:4px 0 18px;
-}
-.set-nav:active{ transform:scale(0.98); }
-.set-nav-r{ color:var(--text-dim); font-size:13px; font-weight:600; display:flex; align-items:center; gap:8px; }
-.set-nav-r i{ font-style:normal; font-size:20px; color:var(--text-faint); }
-.back-btn{ border:none; background:transparent; color:var(--accent); font-size:15px; font-weight:700; padding:0 0 10px; cursor:pointer; }
+.back-btn{ border:none; background:transparent; color:var(--accent); font-size:15px; font-weight:700; padding:0 0 8px; cursor:pointer; }
 
-/* ============================================================
-   НИЖНЯ ПАНЕЛЬ ВКЛАДОК
-   ============================================================ */
+/* Налаштування (вкладка): рядки без підкладки + випадаюче меню */
+.set-list{ max-width:460px; margin:0 auto; border-top:1px solid var(--hairline); }
+.dd{ position:relative; }
+.dd.open{ z-index:8; }
+.set-row{
+  width:100%; display:flex; align-items:center; justify-content:space-between; gap:12px;
+  background:none; border:none; border-bottom:1px solid var(--hairline); border-radius:0;
+  color:var(--text); padding:17px 2px; font-size:16px; font-weight:600; cursor:pointer; text-align:left;
+}
+.set-row:active{ opacity:0.55; }
+.sr-l{ flex:none; font-weight:700; }
+.sr-l.caps{ font-size:13px; color:var(--text-dim); text-transform:uppercase; letter-spacing:0.05em; }
+.sr-r{ min-width:0; display:flex; align-items:center; gap:8px; color:var(--accent); font-size:16px; font-weight:600; white-space:nowrap; }
+.sr-r.dim{ color:var(--text-dim); font-size:14px; }
+.sr-r .chev{ font-style:normal; color:var(--text-faint); font-size:17px; line-height:1; }
+.sr-r .st{ overflow:hidden; text-overflow:ellipsis; }
+.dd-menu{
+  position:absolute; right:0; top:calc(100% - 6px); min-width:190px; padding:5px;
+  background:var(--tabbar-bg); backdrop-filter: blur(24px) saturate(170%); -webkit-backdrop-filter: blur(24px) saturate(170%);
+  border:1px solid var(--hairline); border-radius:16px; box-shadow:var(--shadow);
+  animation: ddIn 0.16s ease both; transform-origin: top right;
+}
+@keyframes ddIn{ from{ opacity:0; transform:scale(0.94) translateY(-4px); } to{ opacity:1; transform:none; } }
+.dd-opt{
+  width:100%; display:flex; align-items:center; justify-content:space-between; gap:14px;
+  background:none; border:none; color:var(--text); font-size:15px; font-weight:600; padding:11px 12px; border-radius:11px; cursor:pointer; text-align:left;
+}
+.dd-opt:active{ background:var(--surface-3); }
+.dd-opt.on{ color:var(--accent); }
+.dd-opt i{ font-style:normal; font-size:15px; }
+#panel-settings .detail-rows{ background:var(--surface); }
+#panel-settings textarea.manual{ background:var(--surface); }
+#panel-settings .btn.ghost{ background:var(--surface); }
+
+/* Нижній острівець */
 #tabbar-wrap{ position:absolute; left:0; right:0; bottom:0; z-index:10; display:flex; justify-content:center; padding: 0 20px calc(14px + var(--safe-bottom)) 20px; pointer-events:none; }
 #tabbar{
   position:relative; pointer-events:auto; display:flex; gap: 4px;
@@ -482,23 +474,24 @@ mark.gm{ background:color-mix(in srgb, var(--green) 18%, transparent); color:var
   border: 1px solid var(--hairline); border-radius: 999px; padding: 5px; box-shadow: var(--shadow);
 }
 .tab-indicator{
-  position:absolute; top:5px; bottom:5px; left:5px; width: 80px; border-radius:999px;
+  position:absolute; top:5px; bottom:5px; left:5px; width: 52px; border-radius:999px;
   background: var(--ind-bg); border-top:1px solid var(--ind-b1); border-bottom:1px solid var(--ind-b2);
   transition: transform 0.34s cubic-bezier(.32,.72,0,1), width 0.34s cubic-bezier(.32,.72,0,1); z-index:0;
 }
 .tab-btn{
   position:relative; z-index:1; border:none; background:transparent; color:var(--text-dim);
-  font-size:14px; font-weight:700; padding: 11px 14px; border-radius:999px; cursor:pointer;
-  transition: color 0.25s ease; white-space:nowrap;
+  width:52px; height:44px; padding:0; border-radius:999px; cursor:pointer;
+  display:flex; align-items:center; justify-content:center;
+  transition: color 0.25s ease, transform 0.15s ease;
 }
+.tab-btn svg{ width:23px; height:23px; }
+.tab-btn:active{ transform:scale(0.88); }
 .tab-btn.active{ color:var(--text); }
 
 #app{ animation: appIn 0.5s ease both; }
 @keyframes appIn{ from{ opacity:0; transform: translateY(6px);} to{opacity:1; transform:translateY(0);} }
 
-/* ============================================================
-   DEBUG UI (показується лише з ?debug у посиланні)
-   ============================================================ */
+/* DEBUG (лише з ?debug) */
 #debug-fab{
   position:fixed; z-index:30; right: 14px; bottom: calc(96px + var(--safe-bottom));
   width:44px; height:44px; border-radius:50%; background: var(--fab-bg); border:1px solid var(--hairline);
@@ -521,17 +514,106 @@ mark.gm{ background:color-mix(in srgb, var(--green) 18%, transparent); color:var
 input[type="date"].debug-time-input{ font-size:18px; }
 .debug-colon{ font-size:20px; font-weight:800; color:var(--text-dim); }
 
+/* ===== правки ===== */
+:root{ --cur-sh:rgba(0,0,0,0.45); }
+:root[data-theme="light"]{ --cur-sh:rgba(0,0,0,0.28); }
+.panel{ padding-top:0; overflow-x:hidden; }
+.sec-label{ align-self:center; }
+.page-header{ position:sticky; top:0; z-index:6; padding:14px 2px 14px; }
+.page-header::before, .now-date::before{ content:""; position:absolute; top:0; bottom:0; left:-100vw; right:-100vw; background:var(--bg); z-index:-1; }
+.now-date{ position:sticky; top:0; z-index:6; width:100%; max-width:460px; margin:0 0 12px !important; padding:14px 2px; }
+.tab-btn[data-tab="subjects"] svg, .tab-btn[data-tab="settings"] svg{ width:20px; height:20px; }
+
+/* атрибути пари: сірі SVG-іконки */
+.detail-row-icon{ color:var(--text-dim); font-size:0; }
+.detail-row-icon svg{ width:17px; height:17px; }
+
+/* поточна пара: темна тінь, без зменшення при натисканні */
+.lesson-row.current:active{ transform:none; filter:brightness(0.92); }
+
+/* Налаштування: спільні підкладки */
+.set-list{ position:relative; background:var(--surface); border:1px solid var(--hairline); border-radius:var(--radius-lg); }
+:root[data-theme="light"] .set-list{ box-shadow:var(--card-shadow); }
+.set-list + .set-list{ margin-top:10px; }
+.set-list > *{ position:relative; }
+.set-list > * + *::before{ content:""; position:absolute; top:0; left:34px; right:20px; height:1px; background:var(--hairline); }
+.set-row{ min-height:56px; padding:0 20px; border-bottom:none; font-size:17px; font-weight:400; }
+.sr-l, .sr-l.caps{ font-size:17px; font-weight:400; color:var(--text); text-transform:none; letter-spacing:0; }
+.sr-r, .sr-r.dim{ color:var(--text-dim); font-size:17px; font-weight:400; }
+.sr-r .chev{ display:flex; align-items:center; color:var(--text-faint); }
+.sr-r .chev svg{ width:4px; height:7px; transition:transform 0.2s ease; }
+.sr-r .chev.up svg{ transform:rotate(90deg); }
+.dd-menu{ right:16px; top:calc(100% - 8px); }
+.set-note{ padding:0 20px; }
+
+/* ===== шапки: фіксована велика шапка, що стискається в плашку; гортається лише список ===== */
+.panel{ overflow:hidden; padding:0; overscroll-behavior:contain; }
+.scroller{
+  position:absolute; inset:0; overflow-y:auto; overflow-x:hidden; -webkit-overflow-scrolling:touch; overscroll-behavior:contain;
+  padding: calc(var(--hb, 0px) + 6px) 20px calc(110px + var(--safe-bottom)) 20px;
+}
+.scroller::-webkit-scrollbar{ display:none; }
+/* Дозволяє згорнути шапку навіть коли пар мало. Вимкнути: --fs:0 */
+.sc-in{ min-height: calc(100% + var(--d, 0px) * var(--fs, 1)); }
+
+.top{
+  position:absolute; top:0; left:0; right:0; z-index:6; height:var(--th, 0px); overflow:hidden;
+  background:color-mix(in srgb, var(--bg) 70%, transparent);
+  backdrop-filter:blur(22px) saturate(170%); -webkit-backdrop-filter:blur(22px) saturate(170%);
+}
+.top::after{ content:""; position:absolute; left:0; right:0; bottom:0; height:1px; background:var(--hairline); opacity:calc((var(--p, 0) - 0.8) * 5); pointer-events:none; }
+.hdr{
+  position:absolute; top:0; left:0; right:0; width:min(460px, calc(100% - 40px)); margin:0 auto; text-align:center;
+  padding:clamp(40px, 9vh, 90px) 2px 14px;
+  opacity:calc(1 - var(--p, 0) * 1.8); transform:translateY(calc(var(--p, 0) * -18px));
+}
+.hdr .page-title{ font-size:36px; }
+.hdr .page-eyebrow{ margin:10px 0 0; }
+.hdr-nav{ display:flex; justify-content:flex-end; align-items:center; height:40px; margin-top:22px; }
+.hdr .back-btn{ position:absolute; left:2px; top:12px; padding:0; }
+.bar{ position:absolute; left:0; right:0; bottom:0; height:58px; opacity:calc((var(--p, 0) - 0.55) * 2.3); }
+.panel:not(.bar-on) .bar{ pointer-events:none; }
+.panel.bar-on .hdr, .panel.bar-on .now-big{ pointer-events:none; }
+.bar-in{ width:min(460px, calc(100% - 40px)); height:58px; margin:0 auto; padding:6px 2px; display:flex; align-items:center; justify-content:space-between; gap:10px; }
+.bar-tx{ min-width:0; flex:1; text-align:left; cursor:pointer; }
+.bar-tx .page-eyebrow{ font-size:11px; margin:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.bar-title{ font-size:21px; font-weight:800; letter-spacing:-0.01em; line-height:1.2; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+.bar-back{ margin-left:-8px; }
+
+/* «Зараз»: коло падає у плашку */
+.now-big{
+  position:absolute; top:18px; left:0; right:0; text-align:center; padding:0 20px;
+  color:var(--text-dim); font-size:15px; font-weight:600;
+  opacity:calc(1 - var(--p, 0) * 1.8);
+}
+.now-big b{ color:var(--text); font-weight:700; }
+.now-big .link{ text-decoration:underline; text-underline-offset:2px; cursor:pointer; }
+.now-top .ring-wrap{ position:absolute; left:50%; top:56px; margin:0 0 0 -125px; z-index:7; pointer-events:none; will-change:transform; }
+.ring-track, .ring-progress{ stroke-width:var(--sw, 10); }
+.now-top .ring-center{ opacity:calc(1 - var(--p, 0) * 2.4); }
+.now-bar .bar-in{ padding-right:46px; }
+.bar-time{ flex:none; font-size:17px; font-weight:700; font-variant-numeric:tabular-nums; color:var(--text); }
+.now-wrap{ padding-top:0; }
+
+/* стрілки й «Сьогодні»: без фону, іконки замість символів */
+:root[data-theme] .nav-btn, :root[data-theme] .chip-btn{ background:none; border:none; box-shadow:none; color:var(--text); }
+.nav-btn{ width:40px; height:40px; padding:0; }
+.nav-btn svg{ width:22px; height:22px; }
+.nav-btn:disabled{ opacity:0.25; }
+.chip-btn{ font-size:15px; padding:9px 10px; }
+.chip-btn:active, .nav-btn:active{ opacity:0.5; transform:none; }
+.day-nav{ gap:2px; padding-bottom:0; }
+
+/* «Зараз»: липка дата з розмиттям */
+.now-date::before{ background:color-mix(in srgb, var(--bg) 70%, transparent); backdrop-filter:blur(22px) saturate(170%); -webkit-backdrop-filter:blur(22px) saturate(170%); }
 </style>
 </head>
 <body>
 
 <div id="app">
-  <div id="topbar">
+  <div id="topbar" hidden>
     <button class="status-pill" id="status-pill" data-l="load" data-act="open-settings" type="button" hidden>
       <span class="sd"></span><span class="st-text" id="status-text">Завантаження…</span>
-    </button>
-    <button class="icon-btn" data-act="open-settings" type="button" aria-label="Налаштування і дані">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>
     </button>
   </div>
 
@@ -540,15 +622,27 @@ input[type="date"].debug-time-input{ font-size:18px; }
     <section class="panel" id="panel-day"></section>
     <section class="panel" id="panel-week"></section>
     <section class="panel" id="panel-subjects"></section>
+    <section class="panel" id="panel-settings"></section>
   </div>
 
   <div id="tabbar-wrap">
     <div id="tabbar">
       <div class="tab-indicator" id="tab-indicator"></div>
-      <button class="tab-btn" data-tab="now">Зараз</button>
-      <button class="tab-btn" data-tab="day">День</button>
-      <button class="tab-btn" data-tab="week">Тиждень</button>
-      <button class="tab-btn" data-tab="subjects">Предмети</button>
+      <button class="tab-btn" data-tab="now" type="button" aria-label="Зараз">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+      </button>
+      <button class="tab-btn" data-tab="day" type="button" aria-label="День">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/><circle cx="12" cy="15.5" r="1.6" fill="currentColor"/></svg>
+      </button>
+      <button class="tab-btn" data-tab="week" type="button" aria-label="Тиждень">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="3"/><path d="M3 9h18M8 13h8M8 17h5"/></svg>
+      </button>
+      <button class="tab-btn" data-tab="subjects" type="button" aria-label="Предмети">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>
+      </button>
+      <button class="tab-btn" data-tab="settings" type="button" aria-label="Налаштування і дані">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>
+      </button>
     </div>
   </div>
 </div>
@@ -571,15 +665,7 @@ input[type="date"].debug-time-input{ font-size:18px; }
   </div>
 </div>
 
-<!-- Шторка: налаштування і стан даних -->
-<div class="sheet-overlay" id="settings-overlay">
-  <div class="sheet" id="settings-sheet">
-    <div class="sheet-grab"><div class="sheet-handle"></div><button class="sheet-x" type="button" data-act="close-sheet" aria-label="Закрити"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
-    <div id="settings-content"></div>
-  </div>
-</div>
-
-<!-- ===================== DEBUG ===================== -->
+<!-- DEBUG -->
 <div id="debug-fab" title="Дебаг: підмінити час" hidden>🐞</div>
 <div class="sheet-overlay" id="debug-overlay">
   <div class="sheet" id="debug-sheet">
@@ -612,9 +698,7 @@ input[type="date"].debug-time-input{ font-size:18px; }
 <script>
 "use strict";
 
-/* ============================================================
-   0. НАЛАШТУВАННЯ
-   ============================================================ */
+/* 0. НАЛАШТУВАННЯ */
 const GH_REPO   = "SvetlanaSystems/schedule-api";
 const GH_BRANCH = "main";
 const GH_FILE   = "schedule.json";
@@ -623,15 +707,14 @@ const API_URL  = `https://api.github.com/repos/${GH_REPO}/contents/${GH_FILE}?re
 const RAW_URL  = `https://raw.githubusercontent.com/${GH_REPO}/${GH_BRANCH}/${GH_FILE}`;
 const REPO_URL = `https://github.com/${GH_REPO}/blob/${GH_BRANCH}/${GH_FILE}`;
 
-const REFRESH_MS     = 5 * 60 * 1000;          // як часто перевіряти репозиторій
-const STALE_AFTER_MS = 20 * 60 * 60 * 1000;    // файл старший за це — "застарів"
-const STATUS_URL     = "https://romashkaa.github.io/status/#services";   // сторінка стану сервісів
-const FETCH_TIMEOUT  = 10000;                  // таймаут запиту, мс
-const BREAK_SHOW_MIN  = 20;                     // коротші перерви в списках не показуємо
-const WINDOW_MIN     = 30;                     // перерва довша за це = "вікно"
+const REFRESH_MS     = 5 * 60 * 1000;
+const STALE_AFTER_MS = 20 * 60 * 60 * 1000;
+const STATUS_URL     = "https://romashkaa.github.io/status/#services";
+const FETCH_TIMEOUT  = 10000;
+const BREAK_SHOW_MIN  = 20;
+const WINDOW_MIN     = 30;
 const SHOW_DEBUG     = /[?&]debug\b/.test(location.search) || location.hash === "#debug";
 
-// Розклад задано за київським часом — незалежно від часового поясу пристрою.
 const TZ = (function(){
   try { new Intl.DateTimeFormat("en", { timeZone: "Europe/Kyiv" }); return "Europe/Kyiv"; }
   catch(e){ return "Europe/Kiev"; }
@@ -640,12 +723,12 @@ const TZ = (function(){
 const K = { theme: "rozklad:theme", cache: "rozklad:cache:" + GH_REPO + "/" + GH_FILE, sub: "rozklad:subgroup", manual: "rozklad:manual:" + GH_REPO + "/" + GH_FILE };
 let manualMode = SHOW_DEBUG && (function(){ try { return localStorage.getItem(K.manual) === "1"; } catch(e){ return false; } })();
 
-/* ---------- календарна підписка ---------- */
+/* календарна підписка */
 const CAL_BASE = "https://schedule-calendar.comfi6011.workers.dev";
 K.alarm = "rozklad:alarm";
 let calAlarm = (function(){ const n = +lsGet(K.alarm); return [5, 10, 15, 30].indexOf(n) >= 0 ? n : 0; })();
 
-/* ---------- тема: системна / світла / темна ---------- */
+/* тема: системна / світла / темна */
 let themePref = (function(){ try { const v = localStorage.getItem(K.theme); return v === "light" || v === "dark" ? v : "system"; } catch(e){ return "system"; } })();
 const themeMQ = window.matchMedia ? matchMedia("(prefers-color-scheme: light)") : null;
 function applyTheme(){
@@ -656,18 +739,14 @@ function applyTheme(){
 applyTheme();
 if(themeMQ){ const onMQ = () => { if(themePref === "system"){ applyTheme(); if(typeof fullRender === "function") fullRender(); } }; themeMQ.addEventListener ? themeMQ.addEventListener("change", onMQ) : themeMQ.addListener(onMQ); }
 
-// Кожен предмет має свій унікальний відтінок; у світлій темі той самий відтінок, але глибший.
 const PAL = [["#FF453A", "#E5352B"], ["#64D2FF", "#1E9AD6"], ["#FFD60A", "#D99A00"], ["#BF5AF2", "#A23FD6"], ["#30D158", "#22A24A"], ["#FF6B9D", "#E8467C"], ["#5E5CE6", "#5856D6"], ["#FF9F0A", "#EA8000"], ["#B6DC3A", "#8DAA10"], ["#E85DD6", "#C73BB5"], ["#0A84FF", "#0070E0"], ["#B58E63", "#96704A"], ["#9AA5B8", "#6C7890"], ["#FF7A59", "#E5532D"]];
 const PALETTE = PAL.map(x => x[0]);
-// Світла тема: ті самі відтінки, але трохи глибші (див. PAL)
 const LIGHT_OF = {}; PAL.forEach(x => { LIGHT_OF[x[0]] = x[1]; });
 function themed(c){ return document.documentElement.getAttribute("data-theme") === "light" ? (LIGHT_OF[c] || c) : c; }
 const DOW_NAME  = ["Неділя","Понеділок","Вівторок","Середа","Четвер","П’ятниця","Субота"];
 const DOW_SHORT = ["Нд","Пн","Вт","Ср","Чт","Пт","Сб"];
 
-/* ============================================================
-   1. ХЕЛПЕРИ
-   ============================================================ */
+/* 1. ХЕЛПЕРИ */
 const $ = id => document.getElementById(id);
 function esc(s){ return String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c])); }
 function cap(s){ return s ? s.charAt(0).toUpperCase() + s.slice(1) : s; }
@@ -676,6 +755,48 @@ function pad2(n){ return String(n).padStart(2, "0"); }
 function lsGet(k){ try { return localStorage.getItem(k); } catch(e){ return null; } }
 function lsSet(k, v){ try { localStorage.setItem(k, v); } catch(e){} }
 function setHtml(el, html){ if(el._h !== html){ el.innerHTML = html; el._h = html; } }
+
+/* Панель = фіксована шапка (.top) + список, що гортається (.scroller) */
+const BAR_H = 58, RING_TOP = 56, RING_SZ = 250, RING_BAR = 36, TOP_MARK = "<!--/top-->";
+function setPanel(el, html){
+  if(el._h === html) return;
+  const i = html.indexOf(TOP_MARK);
+  const top = i < 0 ? "" : html.slice(0, i), body = i < 0 ? html : html.slice(i + TOP_MARK.length);
+  const old = el.querySelector(":scope > .scroller"), y = old ? old.scrollTop : 0;
+  el.innerHTML = top + `<div class="scroller"><div class="sc-in">${body}</div></div>`;
+  el._h = html;
+  layoutPanel(el);
+  const sc = el.querySelector(":scope > .scroller");
+  if(sc && y){ sc.scrollTop = y; applyCollapse(el); }
+}
+function layoutPanel(el){
+  const top = el.querySelector(":scope > .top");
+  if(!top){ el._hbig = 0; el.style.setProperty("--hb", "0px"); el.style.setProperty("--d", "0px"); el.style.setProperty("--p", "0"); el.classList.remove("bar-on"); return; }
+  const hdr = top.querySelector(".hdr");
+  const big = top.dataset.h ? +top.dataset.h : (hdr ? hdr.offsetHeight : 160);
+  el._hbig = Math.max(big, BAR_H);
+  el.style.setProperty("--hb", el._hbig + "px");
+  el.style.setProperty("--d", (el._hbig - BAR_H) + "px");
+  applyCollapse(el);
+}
+function applyCollapse(el){
+  const sc = el.querySelector(":scope > .scroller"), top = el.querySelector(":scope > .top");
+  if(!sc || !top) return;
+  const d = el._hbig - BAR_H, y = Math.max(0, sc.scrollTop);
+  const p = d > 0 ? Math.min(1, y / d) : 0;
+  el.style.setProperty("--th", (el._hbig - Math.min(y, d)) + "px");
+  el.style.setProperty("--p", p.toFixed(3));
+  el.classList.toggle("bar-on", p > 0.55);
+  const ring = top.querySelector(".ring-wrap");
+  if(ring){
+    const W = el.clientWidth, cw = Math.min(460, W - 40);
+    const dx = ((W + cw) / 2 - 22) - W / 2, dy = BAR_H / 2 - (RING_TOP + RING_SZ / 2);
+    const sc2 = 1 + (RING_BAR / RING_SZ - 1) * p;
+    ring.style.transform = `translate(${(dx * p).toFixed(1)}px, ${(dy * p).toFixed(1)}px) scale(${sc2.toFixed(4)})`;
+    ring.style.setProperty("--sw", (10 + 14 * p).toFixed(1));
+  }
+}
+function scrollPanelTop(id){ const el = $(id), sc = el.querySelector(":scope > .scroller"); if(sc){ sc.scrollTop = 0; applyCollapse(el); } }
 function MIN(hhmm){ const m = /^(\d{1,2}):(\d{2})/.exec(hhmm || ""); return m ? (+m[1]) * 60 + (+m[2]) : 0; }
 function hash(s){ let h = 5381; for(let i = 0; i < s.length; i++) h = ((h << 5) + h + s.charCodeAt(i)) >>> 0; return h; }
 function plural(n, f){ const a = Math.abs(n) % 100, b = a % 10; return (a > 10 && a < 20) ? f[2] : b === 1 ? f[0] : (b >= 2 && b <= 4) ? f[1] : f[2]; }
@@ -699,7 +820,7 @@ function shortTeacher(name){
   return p[0] + " " + p.slice(1).map(x => x.charAt(0).toUpperCase() + ".").join(" ");
 }
 
-/* --- Час (завжди за київським поясом) --- */
+/* Час (завжди за київським поясом) */
 const kyivFmt = new Intl.DateTimeFormat("en-GB", { timeZone: TZ, year:"numeric", month:"2-digit", day:"2-digit", hour:"2-digit", minute:"2-digit", second:"2-digit", hourCycle:"h23", weekday:"short" });
 function kyivParts(ms){
   const p = {};
@@ -726,12 +847,10 @@ function addDays(str, n){ const d = dUTC(str); d.setUTCDate(d.getUTCDate() + n);
 function fmtDate(str, opts){ return dUTC(str).toLocaleDateString("uk-UA", Object.assign({ timeZone: "UTC" }, opts)); }
 function fmtDT(ms){ return new Date(ms).toLocaleString("uk-UA", { timeZone: TZ, day:"numeric", month:"short", hour:"2-digit", minute:"2-digit" }); }
 
-/* ============================================================
-   2. ДАНІ: нормалізація JSON, кольори предметів
-   ============================================================ */
+/* 2. ДАНІ */
 let DB = { ok: false, version: 0 };
 const net = { loading: false, error: null, checkedMs: null, fromCache: false };
-let pref = lsGet(K.sub);                       // null | "all" | "1" | "2"
+let pref = lsGet(K.sub);
 if(pref !== "all" && pref !== "1" && pref !== "2") pref = null;
 
 function assignColors(names){
@@ -800,7 +919,6 @@ function nextLessonDate(date){
   return null;
 }
 
-// Іконки типів занять: лекція — книжка, практична — олівець (під кутом), лабораторна — монітор
 const TYPE_SVG = {
   lecture:   '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>',
   practical: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></svg>',
@@ -812,14 +930,7 @@ function typeInfo(l){
   return { chip, label };
 }
 
-/* ============================================================
-   3. ПОСИЛАННЯ І ІКОНКИ
-      Ланцюжок стабільності для іконки посилання:
-      1) вбудована SVG-іконка відомого сервісу (Meet, Moodle, Zoom…) — працює офлайн
-      2) для решти сайтів: /favicon.ico самого сайту
-      3) → сервіс favicon від Google → від DuckDuckGo
-      4) → крапка "•" (як маркер списку)
-   ============================================================ */
+/* 3. ПОСИЛАННЯ І ІКОНКИ */
 const SVG = {
   meet:     '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 7.5A1.5 1.5 0 0 1 5.5 6h8A1.5 1.5 0 0 1 15 7.5v9a1.5 1.5 0 0 1-1.5 1.5h-8A1.5 1.5 0 0 1 4 16.5v-9zM16.5 10.6l3.6-2.5a.5.5 0 0 1 .8.4v7a.5.5 0 0 1-.8.4l-3.6-2.5v-2.8z"/></svg>',
   moodle:   '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 4 1.5 9.5 12 15l8-4.2V16h2V9.5L12 4z"/><path d="M5.5 13v3.6c0 1.5 3 3.4 6.5 3.4s6.5-1.9 6.5-3.4V13L12 16.4 5.5 13z"/></svg>',
@@ -830,7 +941,19 @@ const SVG = {
 };
 SVG.zoom = SVG.meet;
 
-// Назви груп бувають із пробілами, довгими тире, латинськими літерами замість кириличних (ІПЗ-26-3, ІП3 - 26 - 3, IПЗ 26-3…)
+const SV = p => '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + p + '</svg>';
+const IC = {
+  clock: SV('<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>'),
+  pin: SV('<path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>'),
+  users: SV('<circle cx="9" cy="8" r="3.2"/><path d="M3 20a6 6 0 0 1 12 0"/><circle cx="17" cy="9" r="2.5"/><path d="M17 14.5a5 5 0 0 1 4.5 5"/>'),
+  user: SV('<circle cx="12" cy="8" r="3.6"/><path d="M5 20a7 7 0 0 1 14 0"/>'),
+  ok: SV('<circle cx="12" cy="12" r="9"/><path d="M8 12.5l3 3 5-6"/>'),
+  alert: SV('<path d="M12 4 2.8 19.5h18.4z"/><path d="M12 10v4.5M12 17.2v.01"/>'),
+  refresh: SV('<path d="M20 11a8 8 0 0 0-14.5-4.2L4 8.5"/><path d="M4 4v4.5h4.5"/><path d="M4 13a8 8 0 0 0 14.5 4.2L20 15.5"/><path d="M20 20v-4.5h-4.5"/>'),
+  cap: SV('<path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11.5V16c0 1.5 3 3 6 3s6-1.5 6-3v-4.5"/>'),
+  cal: SV('<rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/>'),
+  layers: SV('<path d="M12 3 3 8l9 5 9-5z"/><path d="M3 12.5l9 5 9-5M3 17l9 5 9-5"/>')
+};
 const LET = "A-Za-zА-Яа-яІіЇїЄєҐґ";
 const GROUP_RE_SRC = "([" + LET + "][" + LET + "0-9]{1,4})[\\s\\-–—]*(\\d{2})[\\s\\-–—]*(\\d)(?!\\d)";
 const LAT2CYR = { A:"А", B:"В", C:"С", E:"Е", H:"Н", I:"І", K:"К", M:"М", O:"О", P:"Р", T:"Т", X:"Х", Y:"У", "3":"З", "0":"О" };
@@ -841,7 +964,6 @@ function groupMatches(text){
   return out;
 }
 function myKey(){ const ms = groupMatches(DB.group || ""); return ms.length ? ms[0].key : ""; }
-// екранує текст і підсвічує в ньому мою групу
 function hlGroups(text){
   text = String(text || ""); const mine = myKey(); let out = "", last = 0;
   groupMatches(text).forEach(m => {
@@ -868,7 +990,6 @@ function splitGroups(str){
 function groupNames(l){
   return splitGroups(l.groups).map(p => p.replace(/\s*[\[(][^\])]*[\])]\s*$/, "").trim()).filter(Boolean);
 }
-// true, якщо в парі немає нікого, крім моєї групи
 function onlyMine(l){
   const mine = myKey(), names = groupNames(l);
   if(!names.length) return true;
@@ -882,7 +1003,6 @@ function groupsHtml(l){
     return `<span class="grp">${isMine ? `<mark class="gm">${esc(n)}</mark>` : esc(n)}${pill ? `<span class="sg">${esc(pill)}</span>` : ""}</span>`;
   }).join("") + `</div>`;
 }
-// "" | "1" | "2" | "common"
 function subKind(l){
   const chosen = pref === "1" || pref === "2";
   if(l.subgroup != null) return chosen ? "" : String(l.subgroup);
@@ -945,7 +1065,6 @@ function iconHtml(k, size){
   if(SVG[k.kind]) return `<span class="ico ico-${k.kind}"${st}>${SVG[k.kind]}</span>`;
   return `<span class="ico fav"${st}><img class="fav" src="${esc(favUrls(k.host)[0])}" data-h="${esc(k.host)}" data-i="0" alt="" referrerpolicy="no-referrer" loading="lazy"></span>`;
 }
-// помилка завантаження favicon → наступне джерело → крапка
 document.addEventListener("error", e => {
   const t = e.target;
   if(!(t instanceof HTMLImageElement) || !t.classList.contains("fav")) return;
@@ -962,9 +1081,7 @@ function quickLinksHtml(l){
   ).join("") + `</div>`;
 }
 
-/* ============================================================
-   4. СТАТУС ДАНИХ (оновлено / застаріло / помилка)
-   ============================================================ */
+/* 4. СТАТУС ДАНИХ */
 function getStatus(){
   const out = { level: "load", pill: "Завантаження…", banners: [], stale: false };
   if(!DB.ok){
@@ -1012,11 +1129,10 @@ function renderChrome(){
   pill.dataset.l = s.level;
   $("status-text").textContent = s.pill;
   pill.hidden = s.level === "ok" || s.level === "load";
+  $("topbar").hidden = pill.hidden;
 }
 
-/* ============================================================
-   5. СТАН "ЗАРАЗ"
-   ============================================================ */
+/* 5. СТАН "ЗАРАЗ" */
 function computeNow(p){
   if(!DB.ok) return { mode: "nodata" };
   const day = DB.byDate[p.date];
@@ -1040,9 +1156,7 @@ function computeNow(p){
   return { mode: "after", nextDate: nextLessonDate(p.date) };
 }
 
-/* ============================================================
-   6. РЕНДЕР: рядки пар і списки
-   ============================================================ */
+/* 6. РЯДКИ ПАР І СПИСКИ */
 function lessonRow(date, l, state){
   const c = colorOf(l.subject), t = typeInfo(l);
   const meta = [l.canceled ? "Скасовано" : "", t.label, l.room, subListText(l)].filter(Boolean).map(esc).join(" · ");
@@ -1077,9 +1191,7 @@ function renderLessonList(date, isToday, nowMin){
   return html + `</div>`;
 }
 
-/* ============================================================
-   7. РЕНДЕР: шторка деталей пари
-   ============================================================ */
+/* 7. ШТОРКА ДЕТАЛЕЙ ПАРИ */
 function debugLessonJson(date, l){
   const kv = (l.id != null) ? [["date", date], ["id", l.id]] : [["date", date], ["number", l.number != null ? l.number : null], ["subgroup", l.subgroup != null ? l.subgroup : null]];
   return "{" + kv.map(([k, v]) => JSON.stringify(k) + ": " + JSON.stringify(v)).join(", ") + "}";
@@ -1088,7 +1200,7 @@ function openLessonDetail(date, key){
   const day = DB.byDate[date]; if(!day) return;
   const l = day.lessons.find(x => x._k === key); if(!l) return;
   const c = colorOf(l.subject), t = typeInfo(l), links = linksOf(l);
-  const row = (ic, lab, val) => `<div class="detail-row"><div class="detail-row-icon">${ic}</div><div class="detail-row-text"><div class="detail-row-label">${lab}</div><div class="detail-row-value">${val}</div></div></div>`;
+  const row = (ic, lab, val) => `<div class="detail-row"><div class="detail-row-icon">${IC[ic] || ic}</div><div class="detail-row-text"><div class="detail-row-label">${lab}</div><div class="detail-row-value">${val}</div></div></div>`;
 
   let linksHtml = "";
   if(links.length){
@@ -1114,10 +1226,10 @@ function openLessonDetail(date, key){
     <div class="detail-type-badge" style="color:color-mix(in srgb, ${c} var(--tp), #000); background:${hexToRgba(c, 0.15)};">${esc(t.label)}</div>
     ${l.canceled ? `<div class="detail-type-badge" style="color:var(--red); background:color-mix(in srgb, var(--red) 16%, transparent);">Скасовано</div><div class="banners" style="margin:0 0 18px"><div class="banner err"><div class="banner-ic">🚫</div><div class="banner-tx"><b>Цю пару скасовано</b><span>Заняття не відбудеться.</span></div></div></div>` : ``}
     <div class="detail-rows">
-      ${row("🕐", "Час", `${esc(l.start)} – ${esc(l.end)}` + (l.number != null ? ` <span style="color:var(--text-faint);font-weight:500">· ${ord(l.number)} пара</span>` : ""))}
-      ${(l.room || l.shelter) ? row("📍", "Аудиторія", esc(l.room || "") + (l.shelter ? ` <span style="color:var(--text-dim);opacity:.6;font-weight:500">${l.room ? "· " : ""}укриття ${esc(l.shelter)}</span>` : "")) : ``}
-      ${!onlyMine(l) ? row("👥", "Групи", groupsHtml(l)) : (subKind(l) ? row("👥", "Підгрупа", `<div class="grps"><span class="grp">${SUB_TXT[subKind(l)]}</span></div>`) : ``)}
-      ${l.teacher ? row("👤", "Викладач", esc(l.teacher)) : ``}
+      ${row("clock", "Час", `${esc(l.start)} – ${esc(l.end)}` + (l.number != null ? ` <span style="color:var(--text-faint);font-weight:500">· ${ord(l.number)} пара</span>` : ""))}
+      ${(l.room || l.shelter) ? row("pin", "Аудиторія", esc(l.room || "") + (l.shelter ? ` <span style="color:var(--text-dim);opacity:.6;font-weight:500">${l.room ? "· " : ""}укриття ${esc(l.shelter)}</span>` : "")) : ``}
+      ${!onlyMine(l) ? row("users", "Групи", groupsHtml(l)) : (subKind(l) ? row("users", "Підгрупа", `<div class="grps"><span class="grp">${SUB_TXT[subKind(l)]}</span></div>`) : ``)}
+      ${l.teacher ? row("user", "Викладач", esc(l.teacher)) : ``}
     </div>
     ${linksHtml}
     ${SHOW_DEBUG ? `<div class="btn-row" style="margin:0 0 14px"><button class="btn ghost" type="button" data-act="debug-copy" data-json="${esc(debugLessonJson(date, l))}">🐞 Копіювати JSON пари</button></div>` : ``}
@@ -1127,9 +1239,7 @@ function openLessonDetail(date, key){
 }
 function closeDetail(){ $("detail-overlay").classList.remove("open"); }
 
-/* ============================================================
-   8. РЕНДЕР: вкладка "Зараз"
-   ============================================================ */
+/* 8. ВКЛАДКА "ЗАРАЗ" */
 const RING_C = 2 * Math.PI * 112;
 let lastNowKey = "", lastMinKey = "";
 
@@ -1147,11 +1257,19 @@ function homeHtml(o){
     const tomorrow = addDays(o.today, 1) === o.nextDate;
     list = `<div class="sec-label">${tomorrow ? "Завтра · " : ""}${esc(cap(fmtDate(o.nextDate, { weekday: "long", day: "numeric", month: "long" })))}</div>` + renderLessonList(o.nextDate, false, 0);
   }
-  return `<div class="home-wrap">
-      <div class="now-date" style="margin-bottom:18px;">${esc(o.dateCap)}</div>
-      <div class="home-emoji">${o.emoji}</div>
-      <h2 class="home-title">${o.title}</h2>
-      <p class="home-sub">${o.sub}</p>
+  /* Шапка (емодзі + заголовок + підпис) згортається в плашку так само, як на інших вкладках */
+  return `<div class="top home-top">
+      <div class="hdr">
+        <div class="page-eyebrow" style="margin:0 0 14px">${esc(o.dateCap)}</div>
+        <div class="home-emoji">${o.emoji}</div>
+        <h2 class="home-title">${o.title}</h2>
+        <p class="home-sub" style="margin:0 auto">${o.sub}</p>
+      </div>
+      <div class="bar"><div class="bar-in">
+        <div class="bar-tx" data-act="scroll-top"><p class="page-eyebrow">${esc(o.dateCap)}</p><div class="bar-title">${o.title}</div></div>
+      </div></div>
+    </div>${TOP_MARK}
+    <div class="home-wrap">
       ${list}
     </div>`;
 }
@@ -1197,18 +1315,18 @@ function renderNow(st, p){
       ringColor = themed("#5E5CE6"); caption = "До початку пар"; headline = "Пари ще не почались"; progress = 1; dim = true;
       nextSlot = slots[0]; nextLabel = "Перша пара";
     }
-    // кільце спочатку повне і зменшується в міру того, як спливає час
     const offset = RING_C * clamp(progress, 0, 1);
     let nextHtml;
     if(nextSlot){
       nextHtml = nextSlot.lessons.map(l => nextCardHtml(p.date, l, nextLabel)).join("");
     } else {
-      nextHtml = `<div class="next-card static"><div class="next-dot" style="background:#8E8E93"></div><div class="next-info"><div class="next-label">Остання пара сьогодні</div><div class="next-subject">Пари завершено 🎉</div></div></div>`;
+      nextHtml = "";
     }
     const hint = (pref === null && visible(DB.byDate[p.date]).some(l => l.subgroup != null)) ? subgroupHint() : "";
+    const headLink = headLesson ? ` class="link" data-date="${p.date}" data-lid="${esc(headLesson._k)}"` : ``;
     html = `
-      <div class="now-wrap">
-        <div class="now-date">${esc(dateCap)} &middot; <b${headLesson ? ` class="link" data-date="${p.date}" data-lid="${esc(headLesson._k)}"` : ``}>${esc(headline)}</b></div>
+      <div class="top now-top" data-h="${RING_TOP + RING_SZ + 20}">
+        <div class="now-big">${esc(dateCap)} &middot; <b${headLink}>${esc(headline)}</b></div>
         <div class="ring-wrap">
           <svg viewBox="0 0 250 250">
             <circle class="ring-track" cx="125" cy="125" r="112"></circle>
@@ -1216,8 +1334,14 @@ function renderNow(st, p){
           </svg>
           <div class="ring-center"><div class="ring-time" id="ring-time">${fmtCountdown(st.secondsLeft)}</div><div class="ring-caption">${caption}</div></div>
         </div>
+        <div class="bar now-bar"><div class="bar-in">
+          <div class="bar-tx" data-act="scroll-top"><p class="page-eyebrow">${esc(dateCap)}</p><div class="bar-title">${esc(headline)}</div></div>
+          <div class="bar-time" id="bar-time">${fmtCountdown(st.secondsLeft)}</div>
+        </div></div>
+      </div>${TOP_MARK}
+      <div class="now-wrap">
         ${curRows}
-        ${curRows ? `<div class="sec-label" style="margin-top:18px">Далі</div>` : ``}
+        ${curRows && nextSlot ? `<div class="sec-label" style="margin-top:18px">Далі</div>` : ``}
         ${nextHtml}
         ${hint}
       </div>`;
@@ -1233,7 +1357,7 @@ function renderNow(st, p){
       html = homeHtml(Object.assign(base, { emoji: "🗓️", title: "Немає даних на сьогодні", sub: `У файлі розкладу немає цієї дати${DB.dates.length ? " (дані охоплюють " + esc(fmtDate(DB.dates[0], { day: "numeric", month: "short" })) + " – " + esc(fmtDate(DB.dates[DB.dates.length - 1], { day: "numeric", month: "short" })) + ")" : ""}. Можливо, оновлення давно не запускалось.` }));
     }
   }
-  setHtml(panel, banners + html);
+  setPanel(panel, html.includes(TOP_MARK) ? html.replace(TOP_MARK, () => TOP_MARK + banners) : banners + html);
 }
 
 function subgroupHint(){
@@ -1244,39 +1368,48 @@ function segHtml(){
   return `<div class="seg">${opt("all", "Усі")}${opt("1", "Підгрупа 1")}${opt("2", "Підгрупа 2")}</div>`;
 }
 
-function themeSegHtml(){
-  const opt = (v, t) => `<button type="button" data-act="theme" data-v="${v}" class="${themePref === v ? "on" : ""}">${t}</button>`;
-  return `<div class="seg">${opt("system", "Системна")}${opt("light", "Світла")}${opt("dark", "Темна")}</div>`;
-}
-
 function patchNow(st){
   const t = $("ring-time");
   if(!t || st.secondsLeft == null) return;
   t.textContent = fmtCountdown(st.secondsLeft);
+  const bt = $("bar-time"); if(bt) bt.textContent = t.textContent;
   const r = $("ring-progress");
   if(r && st.mode !== "before") r.style.strokeDashoffset = RING_C * clamp(st.progress, 0, 1);
 }
 
-/* ============================================================
-   9. РЕНДЕР: вкладка "День"
-   ============================================================ */
-let viewDate = null;                           // null = стежити за сьогоднішнім днем
+/* 9. ВКЛАДКА "ДЕНЬ" */
+const ARROW = {
+  prev: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>',
+  next: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>'
+};
+function navBtn(act, dir, label, dis){ return `<button class="nav-btn" data-act="${act}" type="button" aria-label="${label}"${dis ? " disabled" : ""}>${ARROW[dir]}</button>`; }
+/* Велика шапка по центру (заголовок зверху, уточнення знизу) + компактна панель з розмиттям, що з'являється при прокручуванні */
+function pageHead(eyebrow, title, navHtml, back){
+  const nav = navHtml ? `<div class="day-nav">${navHtml}</div>` : "";
+  /* рядок зі стрілками резервується завжди, щоб відступ під заголовком був однаковий на всіх вкладках */
+  return `<div class="top">
+    <div class="hdr">
+      ${back ? `<button class="back-btn" data-act="settings-back" type="button">‹ Налаштування</button>` : ``}
+      <h1 class="page-title">${esc(title)}</h1>
+      <p class="page-eyebrow">${esc(eyebrow)}</p>
+      <div class="hdr-nav">${nav}</div>
+    </div>
+    <div class="bar"><div class="bar-in">
+      ${back ? `<button class="nav-btn bar-back" data-act="settings-back" type="button" aria-label="Налаштування">${ARROW.prev}</button>` : ``}
+      <div class="bar-tx" data-act="scroll-top"><p class="page-eyebrow">${esc(eyebrow)}</p><div class="bar-title">${esc(title)}</div></div>
+      ${nav}
+    </div></div>
+  </div>${TOP_MARK}`;
+}
+let viewDate = null;
 
 function renderDay(p){
   const panel = $("panel-day");
-  if(!DB.ok){ setHtml(panel, stateMessage("nodata")); return; }
+  if(!DB.ok){ setPanel(panel, stateMessage("nodata")); return; }
   const date = viewDate || p.date, isToday = date === p.date, day = DB.byDate[date];
   const dow = dowOf(date);
   const eyebrow = (isToday ? "Сьогодні · " : "") + fmtDate(date, { day: "numeric", month: "long" }) + (day && day.week != null ? " · тиждень " + day.week : "");
-  const header = `
-    <div class="page-header head-row">
-      <div><p class="page-eyebrow">${esc(eyebrow)}</p><h1 class="page-title">${DOW_NAME[dow]}</h1></div>
-      <div class="day-nav">
-        ${isToday ? "" : `<button class="chip-btn" data-act="day-today" type="button">Сьогодні</button>`}
-        <button class="nav-btn" data-act="day-prev" type="button" aria-label="Попередній день">‹</button>
-        <button class="nav-btn" data-act="day-next" type="button" aria-label="Наступний день">›</button>
-      </div>
-    </div>`;
+  const header = pageHead(eyebrow, DOW_NAME[dow], (isToday ? "" : `<button class="chip-btn" data-act="day-today" type="button">Сьогодні</button>`) + navBtn("day-prev", "prev", "Попередній день") + navBtn("day-next", "next", "Наступний день"));
   let body;
   if(!day){
     body = `<div class="empty"><div class="em">🗓️</div><h3>Немає даних на цю дату</h3><p>У файлі розкладу цієї дати нема${dow === 0 ? " (неділя — вихідний)" : ""}.</p></div>`;
@@ -1285,25 +1418,23 @@ function renderDay(p){
     body = renderLessonList(date, isToday, p.minutes) +
       `<p class="foot">${isFinite(fetched) ? "Дані дня оновлено " + fmtDT(fetched) + " · " + ago(Date.now() - fetched) : "Парсер ще не завантажував цей день"}</p>`;
   }
-  setHtml(panel, header + bannersHtml(dayBanners(day)) + body);
+  setPanel(panel, header + bannersHtml(dayBanners(day)) + body);
 }
 function dayNav(n){
   const p = kyivParts(nowMs());
   let d = addDays(viewDate || p.date, n);
-  if(dowOf(d) === 0) d = addDays(d, n);        // неділі пропускаємо
+  if(dowOf(d) === 0) d = addDays(d, n);
   viewDate = d === p.date ? null : d;
   lastMinKey = ""; tick();
 }
 
-/* ============================================================
-   ВКЛАДКА "ПРЕДМЕТИ": коли наступна лекція / практична / лаба
-   ============================================================ */
+/* ВКЛАДКА "ПРЕДМЕТИ" */
 const TYPE_ORDER = { lecture: 0, practical: 1, lab: 2 };
 function renderSubjects(p){
   const panel = $("panel-subjects");
-  if(!DB.ok){ setHtml(panel, stateMessage("nodata")); return; }
+  if(!DB.ok){ setPanel(panel, stateMessage("nodata")); return; }
   const nowMin = p.h * 60 + p.mi, tomorrow = addDays(p.date, 1);
-  const subj = new Map();                                     // предмет -> (тип -> { info, next })
+  const subj = new Map();
   DB.dates.forEach(date => {
     visible(DB.byDate[date]).forEach(l => {
       const t = String(l.type || "").toLowerCase() || typeInfo(l).label;
@@ -1315,7 +1446,6 @@ function renderSubjects(p){
       if(upcoming && !e.next) e.next = { date, l };
     });
   });
-  // найближче заняття предмета (дата + час початку); предмети без майбутніх занять — в кінці
   const soonest = n => { let best = "~"; subj.get(n).forEach(e => { if(e.next){ const k = e.next.date + " " + e.next.l.start; if(k < best) best = k; } }); return best; };
   const names = Array.from(subj.keys()).sort((a, b) => { const x = soonest(a), y = soonest(b); return x < y ? -1 : x > y ? 1 : a.localeCompare(b, "uk"); });
   const cards = names.map(n => {
@@ -1328,16 +1458,11 @@ function renderSubjects(p){
     }).join("");
     return `<div class="subj" style="--lc:${colorOf(n)}"><div class="subj-head"><i class="subj-dot"></i><div class="subj-name">${esc(n)}</div></div><div class="subj-pills">${pills}</div></div>`;
   }).join("");
-  const header = `
-    <div class="page-header">
-      <p class="page-eyebrow">${esc(DB.group || "Навчальний рік")} · спочатку найближчі</p><h1 class="page-title">Предмети</h1>
-    </div>`;
-  setHtml(panel, header + bannersHtml() + `<div class="subj-list">${cards || `<div class="empty"><h3>Немає предметів</h3></div>`}</div>`);
+  const header = pageHead((DB.group || "Навчальний рік") + " · спочатку найближчі", "Предмети", "");
+  setPanel(panel, header + bannersHtml() + `<div class="subj-list">${cards || `<div class="empty"><h3>Немає предметів</h3></div>`}</div>`);
 }
 
-/* ============================================================
-   10. РЕНДЕР: вкладка "Тиждень"
-   ============================================================ */
+/* 10. ВКЛАДКА "ТИЖДЕНЬ" */
 let viewWeek = null;
 
 function activeWeek(p){
@@ -1356,12 +1481,12 @@ function weekRange(days){
 }
 function renderWeek(p){
   const panel = $("panel-week");
-  if(!DB.ok){ setHtml(panel, stateMessage("nodata")); return; }
+  if(!DB.ok){ setPanel(panel, stateMessage("nodata")); return; }
   const wk = activeWeek(p), days = DB.weeks[wk] || [], idx = DB.weekNums.indexOf(wk);
   let rows = "";
   days.forEach(day => {
     const slots = slotsOf(visible(day));
-    if(!slots.length && dowOf(day.date) === 6) return;       // порожню суботу не показуємо
+    if(!slots.length && dowOf(day.date) === 6) return;
     const isToday = day.date === p.date, dow = dowOf(day.date);
     const dots = Array.from(new Set(slots.reduce((a, s) => a.concat(s.lessons.map(l => l.subject)), []))).map(n => `<i style="--lc:${colorOf(n)}"></i>`).join("");
     rows += `
@@ -1375,15 +1500,8 @@ function renderWeek(p){
         <div class="week-chevron">›</div>
       </div>`;
   });
-  const header = `
-    <div class="page-header head-row">
-      <div><p class="page-eyebrow">${esc(DB.group || "Навчальний тиждень")} · ${esc(weekRange(days))}</p><h1 class="page-title">Тиждень ${esc(wk)}</h1></div>
-      <div class="day-nav">
-        <button class="nav-btn" data-act="week-prev" type="button" aria-label="Попередній тиждень" ${idx <= 0 ? "disabled" : ""}>‹</button>
-        <button class="nav-btn" data-act="week-next" type="button" aria-label="Наступний тиждень" ${idx >= DB.weekNums.length - 1 ? "disabled" : ""}>›</button>
-      </div>
-    </div>`;
-  setHtml(panel, header + bannersHtml() + `<div class="week-list">${rows || `<div class="empty"><h3>Немає днів</h3></div>`}</div>`);
+  const header = pageHead((DB.group || "Навчальний тиждень") + " · " + weekRange(days), "Тиждень " + wk, navBtn("week-prev", "prev", "Попередній тиждень", idx <= 0) + navBtn("week-next", "next", "Наступний тиждень", idx >= DB.weekNums.length - 1));
+  setPanel(panel, header + bannersHtml() + `<div class="week-list">${rows || `<div class="empty"><h3>Немає днів</h3></div>`}</div>`);
 }
 function weekNav(n){
   const p = kyivParts(nowMs()), idx = DB.weekNums.indexOf(activeWeek(p)) + n;
@@ -1392,9 +1510,7 @@ function weekNav(n){
   lastMinKey = ""; tick();
 }
 
-/* ============================================================
-   11. МОДАЛКА ДНЯ (з вкладки "Тиждень")
-   ============================================================ */
+/* 11. МОДАЛКА ДНЯ */
 let modalDate = null;
 function renderModal(p){
   const day = DB.byDate[modalDate]; if(!day) return;
@@ -1406,34 +1522,44 @@ function renderModal(p){
 function openDayModal(date){ modalDate = date; renderModal(kyivParts(nowMs())); $("modal-overlay").classList.add("open"); }
 function closeModal(){ $("modal-overlay").classList.remove("open"); }
 
-/* ============================================================
-   12. НАЛАШТУВАННЯ І СТАН ДАНИХ
-   ============================================================ */
-let settingsView = "main";
+/* 12. ВКЛАДКА "НАЛАШТУВАННЯ" (з підекранами на всю вкладку) */
+let settingsView = "main";      // main | calendar | data
+let ddOpen = null;              // який випадаючий список відкритий: theme | sub | alarm
+
+const CHEV = '<svg viewBox="0 0 8 14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 1l6 6-6 6"/></svg>';
+const THEME_OPTS = [["system", "Системна"], ["light", "Світла"], ["dark", "Темна"]];
+const SUB_OPTS   = [["all", "Усі"], ["1", "Перша"], ["2", "Друга"]];
+const ALARM_OPTS = [[0, "Без"], [5, "5 хв"], [10, "10 хв"], [15, "15 хв"], [30, "30 хв"]];
+
+function ddHtml(k, label, cur, opts, fallback){
+  const hit = opts.find(o => String(o[0]) === String(cur));
+  const open = ddOpen === k;
+  return `<div class="dd${open ? " open" : ""}">
+    <button class="set-row" type="button" data-act="dd" data-k="${k}"><span class="sr-l">${label}</span><span class="sr-r"><span class="st">${esc(hit ? hit[1] : fallback || "—")}</span><i class="chev${open ? " up" : ""}">${CHEV}</i></span></button>
+    ${open ? `<div class="dd-menu">` + opts.map(o => { const on = String(o[0]) === String(cur); return `<button type="button" class="dd-opt${on ? " on" : ""}" data-act="dd-pick" data-k="${k}" data-v="${o[0]}"><span>${esc(o[1])}</span>${on ? "<i>✓</i>" : ""}</button>`; }).join("") + `</div>` : ``}
+  </div>`;
+}
+function navRowHtml(act, label, right){
+  return `<button class="set-row" type="button" data-act="${act}"><span class="sr-l">${label}</span><span class="sr-r dim">${right ? `<span class="st">${esc(right)}</span>` : ``}<i class="chev">${CHEV}</i></span></button>`;
+}
+function setHead(eyebrow, title, back){
+  return pageHead(eyebrow, title, "", back);
+}
 
 function settingsMainHtml(){
   const s = getStatus();
-  return `
-    <h2 class="sheet-title">Налаштування</h2>
-    <p class="sheet-sub">Вигляд і підгрупа</p>
-    <div class="detail-section-label">Тема</div>
-    ${themeSegHtml()}
-    <p class="set-note">«Системна» підлаштовується під тему пристрою автоматично.</p>
-    <div class="detail-section-label">Підгрупа</div>
-    ${segHtml()}
-    <p class="set-note">Лабораторні проходять по підгрупах. «Усі» показує обидві підгрупи одразу.</p>
-    <button class="set-nav" data-act="settings-cal" type="button">
-      <span>Додати в календар</span>
-      <span class="set-nav-r">Apple · Google · Outlook<i>›</i></span>
-    </button>
-    <button class="set-nav" data-act="settings-data" type="button">
-      <span>Розклад і дані</span>
-      <span class="set-nav-r">${esc(s.pill)}<i>›</i></span>
-    </button>
-    <div class="btn-row"><button class="btn ghost" data-act="close-settings" type="button">Закрити</button></div>`;
+  return setHead("Вигляд і підгрупа", "Налаштування", false) + `
+    <div class="set-list">
+      ${ddHtml("theme", "Тема", themePref, THEME_OPTS)}
+      ${ddHtml("sub", "Підгрупа", pref, SUB_OPTS, "Не обрано")}
+    </div>
+    <div class="set-list">
+      ${navRowHtml("settings-cal", "Додати в календар", "")}
+      ${navRowHtml("settings-data", "Розклад і дані", s.pill)}
+    </div>
+    <div class="col"><p class="set-note">«Системна» підлаштовується під тему пристрою автоматично. Лабораторні проходять по підгрупах, «Усі» показує обидві підгрупи одразу.</p></div>`;
 }
 
-/* ---------- екран "Календар" ---------- */
 function calSub(){ return pref === "1" || pref === "2" ? pref : "all"; }
 function calUrls(){
   const base = CAL_BASE + "/" + calSub() + ".ics", q = calAlarm ? "?alarm=" + calAlarm : "";
@@ -1452,39 +1578,36 @@ function copyText(txt, el){
 }
 function settingsCalendarHtml(){
   const u = calUrls(), apple = /iPhone|iPad|iPod|Macintosh/.test(navigator.userAgent);
-  const alOpt = (v, t) => `<button type="button" data-act="cal-alarm" data-v="${v}" class="${calAlarm === v ? "on" : ""}">${t}</button>`;
   const btnApple  = `<a class="btn ${apple ? "primary" : "ghost"}" href="${esc(u.webcal)}">Apple / Outlook (підписка)</a>`;
   const btnGoogle = `<a class="btn ${apple ? "ghost" : "primary"}" href="${esc(u.google)}" target="_blank" rel="noopener noreferrer">Google Календар (підписка)</a>`;
-  return `
-    <button class="back-btn" data-act="settings-back" type="button">‹ Налаштування</button>
-    <h2 class="sheet-title">Календар</h2>
-    <p class="sheet-sub">Розклад у твоєму календарі. Зміни підтягуються самі.</p>
-    <div class="detail-section-label">Підгрупа</div>
-    ${segHtml()}
-    <div class="detail-section-label" style="margin-top:18px">Нагадування</div>
-    <div class="seg">${alOpt(0, "Без")}${alOpt(5, "5 хв")}${alOpt(10, "10 хв")}${alOpt(15, "15 хв")}${alOpt(30, "30 хв")}</div>
-    <p class="set-note">У Google Календарі нагадування з підписок не працює, там налаштовуються власні сповіщення.</p>
-    <div class="cal-stack">
-      ${apple ? btnApple + btnGoogle : btnGoogle + btnApple}
-      <button class="btn ghost" data-act="cal-copy" type="button">Скопіювати URL підписки</button>
-      <a class="btn ghost" href="${esc(u.file)}" target="_blank" rel="noopener noreferrer">Завантажити файл (разово, без оновлень)</a>
+  return setHead("Розклад у твоєму календарі. Зміни підтягуються самі", "Календар", true) + `
+    <div class="set-list">
+      ${ddHtml("sub", "Підгрупа", pref, SUB_OPTS, "Не обрано")}
+      ${ddHtml("alarm", "Нагадування", calAlarm, ALARM_OPTS)}
     </div>
-    <p class="set-note">Якщо відкрив сайт усередині Telegram і кнопка не спрацювала, відкрий сторінку в Safari/Chrome або скопіюй URL і додай календар за посиланням вручну.</p>
-    <div class="btn-row"><button class="btn ghost" data-act="close-settings" type="button">Закрити</button></div>`;
+    <div class="col">
+      <p class="set-note">У Google Календарі нагадування з підписок не працює, там налаштовуються власні сповіщення.</p>
+      <div class="cal-stack">
+        ${apple ? btnApple + btnGoogle : btnGoogle + btnApple}
+        <button class="btn ghost" data-act="cal-copy" type="button">Скопіювати URL підписки</button>
+        <a class="btn ghost" href="${esc(u.file)}" target="_blank" rel="noopener noreferrer">Завантажити файл (разово, без оновлень)</a>
+      </div>
+      <p class="set-note">Якщо відкрив сайт усередині Telegram і кнопка не спрацювала, відкрий сторінку в Safari/Chrome або скопіюй URL і додай календар за посиланням вручну.</p>
+    </div>`;
 }
 
 function settingsDataHtml(){
   const s = getStatus(), gen = DB.generatedMs, known = DB.ok && isFinite(gen);
-  const row = (ic, lab, val) => `<div class="detail-row"><div class="detail-row-icon">${ic}</div><div class="detail-row-text"><div class="detail-row-label">${lab}</div><div class="detail-row-value">${val}</div></div></div>`;
+  const row = (ic, lab, val) => `<div class="detail-row"><div class="detail-row-icon">${IC[ic] || ic}</div><div class="detail-row-text"><div class="detail-row-label">${lab}</div><div class="detail-row-value">${val}</div></div></div>`;
   const stLabel = !DB.ok ? "Немає даних" : s.stale ? "Застарілі" : net.error ? "Офлайн" : "Актуальні";
   const rows = DB.ok ? [
-    row(s.level === "ok" ? "🟢" : "🟠", "Стан даних", esc(stLabel) + (s.stale ? ` · <a class="set-link" href="${STATUS_URL}" target="_blank" rel="noopener noreferrer">стан сервісів ↗</a>` : "")),
-    row("🕑", "Файл згенеровано", known ? esc(fmtDT(gen)) + " · " + esc(ago(Date.now() - gen)) : "невідомо"),
-    row("🔄", "Остання перевірка", net.checkedMs ? esc(fmtDT(net.checkedMs)) + (net.fromCache ? " (не вдалася — збережена копія)" : "") : "ще не виконувалась"),
-    row("🎓", "Група", esc(DB.group || "—")),
-    row("📆", "Поточний тиждень", DB.currentWeek != null ? esc(DB.currentWeek) + (DB.weekSource ? " · джерело: " + esc(DB.weekSource) : "") : "—"),
-    row("🗂️", "Охоплення", DB.dates.length ? esc(fmtDate(DB.dates[0], { day: "numeric", month: "short" })) + " – " + esc(fmtDate(DB.dates[DB.dates.length - 1], { day: "numeric", month: "short" })) + (DB.scope ? " · режим: " + esc(DB.scope) : "") : "—")
-  ].join("") : row("⚠️", "Стан даних", esc(net.loading ? "Завантаження…" : (net.error || "Немає даних")));
+    row(s.level === "ok" ? "ok" : "alert", "Стан даних", esc(stLabel) + (s.stale ? ` · <a class="set-link" href="${STATUS_URL}" target="_blank" rel="noopener noreferrer">стан сервісів ↗</a>` : "")),
+    row("clock", "Файл згенеровано", known ? esc(fmtDT(gen)) + " · " + esc(ago(Date.now() - gen)) : "невідомо"),
+    row("refresh", "Остання перевірка", net.checkedMs ? esc(fmtDT(net.checkedMs)) + (net.fromCache ? " (не вдалася — збережена копія)" : "") : "ще не виконувалась"),
+    row("cap", "Група", esc(DB.group || "—")),
+    row("cal", "Поточний тиждень", DB.currentWeek != null ? esc(DB.currentWeek) + (DB.weekSource ? " · джерело: " + esc(DB.weekSource) : "") : "—"),
+    row("layers", "Охоплення", DB.dates.length ? esc(fmtDate(DB.dates[0], { day: "numeric", month: "short" })) + " – " + esc(fmtDate(DB.dates[DB.dates.length - 1], { day: "numeric", month: "short" })) + (DB.scope ? " · режим: " + esc(DB.scope) : "") : "—")
+  ].join("") : row("alert", "Стан даних", esc(net.loading ? "Завантаження…" : (net.error || "Немає даних")));
 
   const manual = SHOW_DEBUG ? `
     <div class="detail-section-label">Вставити JSON вручну</div>
@@ -1495,30 +1618,26 @@ function settingsDataHtml(){
       ${manualMode ? `<button class="btn danger" data-act="manual-clear" type="button">Назад до GitHub</button>` : ``}
     </div>` : ``;
 
-  return `
-    <button class="back-btn" data-act="settings-back" type="button">‹ Налаштування</button>
-    <h2 class="sheet-title">Розклад і дані</h2>
-    <p class="sheet-sub">Стан та оновлення розкладу</p>
-    <div class="detail-rows">${rows}</div>
-    <p class="set-note">Джерело: <a class="set-link" href="${esc(REPO_URL)}" target="_blank" rel="noopener noreferrer">${esc(GH_REPO)}/${esc(GH_FILE)}</a>. Перевіряється кожні ${Math.round(REFRESH_MS / 60000)} хв. Позначається як застарілий, якщо файлу понад ${Math.round(STALE_AFTER_MS / 3600000)} год.</p>
-    ${manual}
-    <div class="btn-row">
-      <button class="btn primary" data-act="refresh" type="button">${net.loading ? "Оновлення…" : "Оновити зараз"}</button>
-      <button class="btn ghost" data-act="close-settings" type="button">Закрити</button>
+  return setHead("Стан та оновлення розкладу", "Розклад і дані", true) + `
+    <div class="col">
+      <div class="detail-rows">${rows}</div>
+      <p class="set-note">Джерело: <a class="set-link" href="${esc(REPO_URL)}" target="_blank" rel="noopener noreferrer">${esc(GH_REPO)}/${esc(GH_FILE)}</a>. Перевіряється кожні ${Math.round(REFRESH_MS / 60000)} хв. Позначається як застарілий, якщо файлу понад ${Math.round(STALE_AFTER_MS / 3600000)} год.</p>
+      ${manual}
+      <div class="btn-row"><button class="btn primary" data-act="refresh" type="button">${net.loading ? "Оновлення…" : "Оновити зараз"}</button></div>
     </div>`;
 }
 
 function renderSettings(){
-  const oldTa = $("manual-json"), keep = oldTa ? oldTa.value : "";
-  $("settings-content").innerHTML = settingsView === "data" ? settingsDataHtml() : settingsView === "calendar" ? settingsCalendarHtml() : settingsMainHtml();
-  const ta = $("manual-json"); if(ta && keep) ta.value = keep;
+  const ta = $("manual-json"), keep = ta ? ta.value : "";
+  setPanel($("panel-settings"), settingsView === "data" ? settingsDataHtml() : settingsView === "calendar" ? settingsCalendarHtml() : settingsMainHtml());
+  const n = $("manual-json"); if(n && keep && !n.value) n.value = keep;
 }
-function openSettings(){ settingsView = "main"; renderSettings(); $("settings-overlay").classList.add("open"); }
-function closeSettings(){ $("settings-overlay").classList.remove("open"); }
+function setSettingsView(v){
+  settingsView = v; ddOpen = null; renderSettings();
+  scrollPanelTop("panel-settings");
+}
 
-/* ============================================================
-   13. ЗАВАНТАЖЕННЯ З GITHUB
-   ============================================================ */
+/* 13. ЗАВАНТАЖЕННЯ З GITHUB */
 function getJSON(url, opts){
   const ctrl = new AbortController(), timer = setTimeout(() => ctrl.abort(), FETCH_TIMEOUT);
   return fetch(url, Object.assign({ signal: ctrl.signal }, opts))
@@ -1528,7 +1647,7 @@ function getJSON(url, opts){
 let lastLoad = 0;
 function loadData(){
   if(net.loading || manualMode) return;
-  net.loading = true; lastLoad = Date.now(); renderChrome(); if($("settings-overlay").classList.contains("open")) renderSettings();
+  net.loading = true; lastLoad = Date.now(); renderChrome(); renderSettings();
   getJSON(API_URL, { cache: "no-cache", headers: { Accept: "application/vnd.github.raw+json" } })
     .catch(() => getJSON(RAW_URL + "?t=" + Date.now(), { cache: "no-store" }))
     .then(j => {
@@ -1537,17 +1656,15 @@ function loadData(){
       lsSet(K.cache, JSON.stringify(j));
     })
     .catch(e => { net.error = (e && e.name === "AbortError") ? "таймаут запиту" : (e && e.message) || "помилка мережі"; })
-    .finally(() => { net.loading = false; net.checkedMs = Date.now(); fullRender(); if($("settings-overlay").classList.contains("open")) renderSettings(); });
+    .finally(() => { net.loading = false; net.checkedMs = Date.now(); fullRender(); });
 }
 function loadCache(){
   const raw = lsGet(K.cache); if(!raw) return;
   try { DB = buildDB(JSON.parse(raw)); net.fromCache = true; } catch(e){}
 }
 
-/* ============================================================
-   14. ВКЛАДКИ, ТІКАННЯ ГОДИННИКА, ПОДІЇ
-   ============================================================ */
-const tabButtons = document.querySelectorAll(".tab-btn"), tabIndicator = $("tab-indicator");
+/* 14. ВКЛАДКИ, ТІКАННЯ ГОДИННИКА, ПОДІЇ */
+const tabButtons = document.querySelectorAll(".tab-btn[data-tab]"), tabIndicator = $("tab-indicator");
 let activeTab = "now";
 function moveIndicator(btn){ tabIndicator.style.width = btn.offsetWidth + "px"; tabIndicator.style.transform = `translateX(${btn.offsetLeft - 5}px)`; }
 function setTab(tab){
@@ -1556,7 +1673,13 @@ function setTab(tab){
   document.querySelectorAll(".panel").forEach(p => p.classList.toggle("active", p.id === "panel-" + tab));
   moveIndicator(Array.from(tabButtons).find(b => b.dataset.tab === tab));
 }
-tabButtons.forEach(b => b.addEventListener("click", () => setTab(b.dataset.tab)));
+tabButtons.forEach(b => b.addEventListener("click", () => {
+  const tab = b.dataset.tab;
+  if(tab === "settings" && activeTab === "settings") settingsView = "main";
+  ddOpen = null;
+  setTab(tab);
+  if(tab === "settings") renderSettings();
+}));
 
 function tick(){
   const p = kyivParts(nowMs()), st = computeNow(p);
@@ -1567,7 +1690,7 @@ function tick(){
     lastMinKey = mk;
     renderDay(p); renderWeek(p); renderSubjects(p); renderChrome();
     if($("modal-overlay").classList.contains("open")) renderModal(p);
-    if($("settings-overlay").classList.contains("open") && document.activeElement !== $("manual-json")) renderSettings();
+    if(document.activeElement !== $("manual-json")) renderSettings();
   }
 }
 function fullRender(){ lastNowKey = ""; lastMinKey = ""; tick(); }
@@ -1581,7 +1704,7 @@ function handleAct(el){
       if(navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(txt).then(done, fb); else fb();
       break;
     }
-    case "sub": pref = el.dataset.v; lsSet(K.sub, pref); fullRender(); if($("settings-overlay").classList.contains("open")) renderSettings(); break;
+    case "sub": pref = el.dataset.v; lsSet(K.sub, pref); fullRender(); renderSettings(); break;
     case "day-prev": dayNav(-1); break;
     case "day-next": dayNav(1); break;
     case "day-today": viewDate = null; fullRender(); break;
@@ -1599,21 +1722,27 @@ function handleAct(el){
       } catch(e){ msg.textContent = "Помилка: " + (e && e.message || "некоректний JSON"); }
       break; }
     case "manual-clear": manualMode = false; lsSet(K.manual, "0"); renderSettings(); loadData(); break;
-    case "theme": themePref = el.dataset.v; lsSet(K.theme, themePref); applyTheme(); fullRender(); renderSettings(); break;
     case "close-sheet": { const ov = el.closest(".sheet-overlay"); if(ov) ov.classList.remove("open"); break; }
-    case "open-settings": openSettings(); break;
-    case "close-settings": closeSettings(); break;
-    case "settings-cal": settingsView = "calendar"; renderSettings(); break;
-    case "cal-alarm": calAlarm = +el.dataset.v || 0; lsSet(K.alarm, String(calAlarm)); renderSettings(); break;
+    case "open-settings": ddOpen = null; settingsView = "data"; setTab("settings"); renderSettings(); scrollPanelTop("panel-settings"); break;
+    case "settings-cal": setSettingsView("calendar"); break;
+    case "settings-data": setSettingsView("data"); break;
+    case "settings-back": setSettingsView("main"); break;
+    case "dd": ddOpen = ddOpen === el.dataset.k ? null : el.dataset.k; renderSettings(); break;
+    case "dd-pick": {
+      const k = el.dataset.k, v = el.dataset.v; ddOpen = null;
+      if(k === "theme"){ themePref = v; lsSet(K.theme, v); applyTheme(); fullRender(); }
+      else if(k === "sub"){ pref = v; lsSet(K.sub, v); fullRender(); }
+      else if(k === "alarm"){ calAlarm = +v || 0; lsSet(K.alarm, String(calAlarm)); }
+      renderSettings(); break; }
+    case "scroll-top": { const pn = el.closest(".panel"), sc = pn && pn.querySelector(":scope > .scroller"); if(sc) sc.scrollTo({ top: 0, behavior: "smooth" }); break; }
     case "cal-copy": copyText(calUrls().https, el); break;
-    case "settings-data": settingsView = "data"; renderSettings(); break;
-    case "settings-back": settingsView = "main"; renderSettings(); break;
   }
 }
 document.addEventListener("click", e => {
   const t = e.target;
   if(!(t instanceof Element)) return;
-  if(t.closest("a")) return;                    // посилання відкриваються самі, шторку не чіпаємо
+  if(ddOpen && !t.closest(".dd")){ ddOpen = null; renderSettings(); }
+  if(t.closest("a")) return;
   const act = t.closest("[data-act]");
   if(act){ handleAct(act); return; }
   const lesson = t.closest("[data-lid]");
@@ -1623,16 +1752,15 @@ document.addEventListener("click", e => {
 });
 $("modal-overlay").addEventListener("click", e => { if(e.target.id === "modal-overlay") closeModal(); });
 $("detail-overlay").addEventListener("click", e => { if(e.target.id === "detail-overlay") closeDetail(); });
-$("settings-overlay").addEventListener("click", e => { if(e.target.id === "settings-overlay") closeSettings(); });
 document.addEventListener("keydown", e => {
   if(e.key !== "Escape") return;
   if($("debug-overlay").classList.contains("open")) $("debug-overlay").classList.remove("open");
   else if($("detail-overlay").classList.contains("open")) closeDetail();
-  else if($("settings-overlay").classList.contains("open")) closeSettings();
+  else if(ddOpen){ ddOpen = null; renderSettings(); }
   else closeModal();
 });
 
-// свайп вниз за "ручку" (верхню смужку) закриває шторку
+// свайп вниз за "ручку" закриває шторку
 (function(){
   let sheet = null, ov = null, y0 = 0, dy = 0, t0 = 0, pid = null;
   document.addEventListener("pointerdown", e => {
@@ -1652,7 +1780,7 @@ document.addEventListener("keydown", e => {
   });
   function end(e, cancelled){
     if(!sheet || e.pointerId !== pid) return;
-    const dt = Math.max(1, performance.now() - t0), v = dy / dt;     // px/мс
+    const dt = Math.max(1, performance.now() - t0), v = dy / dt;
     const close = !cancelled && (dy > Math.min(110, sheet.offsetHeight * 0.3) || (v > 0.6 && dy > 24));
     const sh = sheet, o = ov; sheet = ov = null; pid = null;
     sh.classList.remove("dragging");
@@ -1675,6 +1803,17 @@ document.addEventListener("keydown", e => {
   }, { passive: true });
 })();
 
+(function(){
+  document.querySelectorAll(".panel").forEach(p => {
+    let raf = 0;
+    p.addEventListener("scroll", e => {
+      if(!e.target.classList || !e.target.classList.contains("scroller") || raf) return;
+      raf = requestAnimationFrame(() => { raf = 0; applyCollapse(p); });
+    }, { passive: true, capture: true });
+  });
+  window.addEventListener("resize", () => document.querySelectorAll(".panel").forEach(layoutPanel));
+})();
+
 window.addEventListener("load", () => {
   loadCache();
   fullRender();
@@ -1688,9 +1827,7 @@ window.addEventListener("load", () => {
   if(SHOW_DEBUG) initDebugPanel();
 });
 
-/* ============================================================
-   15. DEBUG: підміна поточного часу (відкрий сторінку з ?debug)
-   ============================================================ */
+/* 15. DEBUG: підміна поточного часу (?debug) */
 function initDebugPanel(){
   const fab = $("debug-fab"), overlay = $("debug-overlay"), pill = $("debug-pill"), status = $("debug-status");
   fab.hidden = false;
