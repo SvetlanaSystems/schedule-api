@@ -139,8 +139,8 @@ button{ font-family:inherit; }
 .panel.active{ opacity:1; transform: translateY(0) scale(1); pointer-events:auto; }
 .panel::-webkit-scrollbar{ display:none; }
 
-.col{ width:100%; max-width:460px; margin:0 auto; }
-.page-header{ padding: 8px 2px 16px 2px; max-width:460px; margin:0 auto; }
+.col{ width:100%; max-width:var(--colw,460px); margin:0 auto; }
+.page-header{ padding: 8px 2px 16px 2px; max-width:var(--colw,460px); margin:0 auto; }
 .head-row{ display:flex; align-items:flex-end; justify-content:space-between; gap:10px; }
 .page-eyebrow{ font-size:13px; font-weight:600; color:var(--text-dim); text-transform:uppercase; letter-spacing:0.04em; margin:0 0 2px 0; }
 .page-title{ font-size:34px; font-weight:800; letter-spacing:-0.02em; margin:0; }
@@ -153,7 +153,7 @@ button{ font-family:inherit; }
 .nav-btn:disabled{ opacity:0.3; pointer-events:none; }
 .chip-btn{ border:1px solid var(--hairline); background:var(--surface); color:var(--accent); font-size:13px; font-weight:700; padding:9px 13px; border-radius:999px; cursor:pointer; }
 
-.banners{ display:flex; flex-direction:column; gap:10px; max-width:460px; width:100%; margin:0 auto 14px; }
+.banners{ display:flex; flex-direction:column; gap:10px; max-width:var(--colw,460px); width:100%; margin:0 auto 14px; }
 .banner{
   --bc: var(--accent);
   display:flex; gap:12px; align-items:flex-start; padding:12px 14px; border-radius:var(--radius-md);
@@ -179,9 +179,9 @@ button{ font-family:inherit; }
 .btn.danger{ background:rgba(255,69,58,0.15); color:var(--red); border:1px solid rgba(255,69,58,0.35); }
 a.btn{ display:block; text-align:center; text-decoration:none; }
 .cal-stack{ display:flex; flex-direction:column; gap:10px; margin:14px 0 6px; }
-.skeleton{ width:100%; max-width:460px; margin:0 auto; display:flex; flex-direction:column; gap:8px; }
+.skeleton{ width:100%; max-width:var(--colw,460px); margin:0 auto; display:flex; flex-direction:column; gap:8px; }
 .skeleton i{ display:block; height:64px; border-radius:var(--radius-md); background:var(--surface); animation: pulseDot 1.3s ease-in-out infinite; }
-.foot{ max-width:460px; margin:18px auto 0; text-align:center; font-size:12px; color:var(--text-faint); line-height:1.5; }
+.foot{ max-width:var(--colw,460px); margin:18px auto 0; text-align:center; font-size:12px; color:var(--text-faint); line-height:1.5; }
 
 /* Зараз */
 .now-wrap{ display:flex; flex-direction:column; align-items:center; padding-top: 10px; }
@@ -220,14 +220,14 @@ a.btn{ display:block; text-align:center; text-decoration:none; }
 @keyframes bob{ 0%,100%{ transform: translateY(0) rotate(-3deg); } 50%{ transform: translateY(-10px) rotate(3deg); } }
 .home-title{ font-size:22px; font-weight:800; margin:0 0 6px 0; text-align:center; }
 .home-sub{ font-size:15px; color:var(--text-dim); margin:0 0 26px 0; text-align:center; max-width:320px; }
-.sec-label{ align-self:flex-start; width:100%; max-width:460px; font-size:13px; font-weight:700; color:var(--text-dim); text-transform:uppercase; letter-spacing:0.05em; margin: 12px 0 10px 2px; }
+.sec-label{ align-self:flex-start; width:100%; max-width:var(--colw,460px); font-size:13px; font-weight:700; color:var(--text-dim); text-transform:uppercase; letter-spacing:0.05em; margin: 12px 0 10px 2px; }
 
 .hint{ width:100%; max-width:420px; margin-top:22px; padding:16px; border-radius:var(--radius-lg); background:var(--surface); border:1px dashed var(--hairline); }
 .hint-t{ font-size:15px; font-weight:700; }
 .hint-s{ font-size:13px; color:var(--text-dim); margin:3px 0 12px; }
 
 /* Список пар */
-.lesson-list{ display:flex; flex-direction:column; width:100%; max-width:460px; gap:2px; margin:0 auto; }
+.lesson-list{ display:flex; flex-direction:column; width:100%; max-width:var(--colw,460px); gap:2px; margin:0 auto; }
 .lesson-row{
   position:relative; display:flex; align-items:flex-start; gap:14px;
   background:var(--surface); padding:13px 16px; border-radius: var(--radius-md);
@@ -311,7 +311,7 @@ a.lk.pill .ico{ --s:24px; }
 .lesson-row.past .ico{ filter:grayscale(1); opacity:0.7; }
 
 /* Тиждень */
-.week-list{ display:flex; flex-direction:column; gap:10px; max-width:460px; width:100%; margin:0 auto; }
+.week-list{ display:flex; flex-direction:column; gap:10px; max-width:var(--colw,460px); width:100%; margin:0 auto; }
 .week-row{
   display:flex; align-items:center; gap:14px; background:var(--surface); border:1px solid var(--hairline);
   border-radius: var(--radius-lg); padding:16px 18px; transition: transform 0.15s ease, background 0.15s ease; cursor:pointer;
@@ -333,7 +333,7 @@ a.lk.pill .ico{ --s:24px; }
 .tag.chg{ color:var(--orange); background:rgba(255,159,10,0.16); }
 
 /* Предмети */
-.subj-list{ display:flex; flex-direction:column; gap:10px; max-width:460px; width:100%; margin:0 auto; }
+.subj-list{ display:flex; flex-direction:column; gap:10px; max-width:var(--colw,460px); width:100%; margin:0 auto; }
 .subj{ background:var(--surface); border:1px solid var(--hairline); border-radius:var(--radius-lg); padding:14px 16px 15px; }
 .subj-head{ display:flex; align-items:center; gap:10px; }
 .subj-dot{ width:12px; height:12px; border-radius:50%; flex:none; background:var(--lc); }
@@ -433,7 +433,7 @@ mark.gm{ background:color-mix(in srgb, var(--green) 18%, transparent); color:var
 .back-btn{ border:none; background:transparent; color:var(--accent); font-size:15px; font-weight:700; padding:0 0 8px; cursor:pointer; }
 
 /* Налаштування (вкладка): рядки без підкладки + випадаюче меню */
-.set-list{ max-width:460px; margin:0 auto; border-top:1px solid var(--hairline); }
+.set-list{ max-width:var(--colw,460px); margin:0 auto; border-top:1px solid var(--hairline); }
 .dd{ position:relative; }
 .dd.open{ z-index:8; }
 .set-row{
@@ -521,7 +521,7 @@ input[type="date"].debug-time-input{ font-size:18px; }
 .sec-label{ align-self:center; }
 .page-header{ position:sticky; top:0; z-index:6; padding:14px 2px 14px; }
 .page-header::before, .now-date::before{ content:""; position:absolute; top:0; bottom:0; left:-100vw; right:-100vw; background:var(--bg); z-index:-1; }
-.now-date{ position:sticky; top:0; z-index:6; width:100%; max-width:460px; margin:0 0 12px !important; padding:14px 2px; }
+.now-date{ position:sticky; top:0; z-index:6; width:100%; max-width:var(--colw,460px); margin:0 0 12px !important; padding:14px 2px; }
 .tab-btn[data-tab="subjects"] svg, .tab-btn[data-tab="settings"] svg{ width:20px; height:20px; }
 
 /* атрибути пари: сірі SVG-іконки */
@@ -563,7 +563,7 @@ input[type="date"].debug-time-input{ font-size:18px; }
 }
 .top::after{ content:""; position:absolute; left:0; right:0; bottom:0; height:1px; background:var(--hairline); opacity:calc((var(--p, 0) - 0.8) * 5); pointer-events:none; }
 .hdr{
-  position:absolute; top:0; left:0; right:0; width:min(460px, calc(100% - 40px)); margin:0 auto; text-align:center;
+  position:absolute; top:0; left:0; right:0; width:min(var(--colw,460px), calc(100% - 40px)); margin:0 auto; text-align:center;
   padding:clamp(40px, 9vh, 90px) 2px 14px;
   opacity:calc(1 - var(--p, 0) * 1.8); transform:translateY(calc(var(--p, 0) * -18px));
 }
@@ -574,7 +574,7 @@ input[type="date"].debug-time-input{ font-size:18px; }
 .bar{ position:absolute; left:0; right:0; bottom:0; height:58px; opacity:calc((var(--p, 0) - 0.55) * 2.3); }
 .panel:not(.bar-on) .bar{ pointer-events:none; }
 .panel.bar-on .hdr, .panel.bar-on .now-big{ pointer-events:none; }
-.bar-in{ width:min(460px, calc(100% - 40px)); height:58px; margin:0 auto; padding:6px 2px; display:flex; align-items:center; justify-content:space-between; gap:10px; }
+.bar-in{ width:min(var(--colw,460px), calc(100% - 40px)); height:58px; margin:0 auto; padding:6px 2px; display:flex; align-items:center; justify-content:space-between; gap:10px; }
 .bar-tx{ min-width:0; flex:1; text-align:left; cursor:pointer; }
 .bar-tx .page-eyebrow{ font-size:11px; margin:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
 .bar-title{ font-size:21px; font-weight:800; letter-spacing:-0.01em; line-height:1.2; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
@@ -606,6 +606,87 @@ input[type="date"].debug-time-input{ font-size:18px; }
 
 /* «Зараз»: липка дата з розмиттям */
 .now-date::before{ background:color-mix(in srgb, var(--bg) 70%, transparent); backdrop-filter:blur(22px) saturate(170%); -webkit-backdrop-filter:blur(22px) saturate(170%); }
+
+/* ===== кружечки тижня ===== */
+.week-dots i.pl{ width:calc(var(--n) * 8px + (var(--n) - 1) * 5px); border-radius:4px; }
+
+/* ===== таблиця тижня ===== */
+.panel{ --colw:460px; }
+.week-table{ display:none; width:100%; max-width:var(--colw,460px); margin:0 auto; table-layout:fixed; border-collapse:separate; border-spacing:0;
+  border:1px solid var(--hairline); border-radius:var(--radius-lg); background:var(--surface); }
+.week-table th, .week-table td{ vertical-align:top; padding:0; border-right:1px solid var(--hairline); border-bottom:1px solid var(--hairline); }
+.week-table tr > :last-child{ border-right:none; }
+.week-table tbody tr:last-child > *{ border-bottom:none; }
+.week-table .tb-corner{ width:76px; }
+.week-table .tb-corner, .week-table .tb-head{ position:sticky; top:calc(var(--th, 58px) - var(--hb, 0px) - 6px); z-index:3; background:var(--surface); }
+.week-table .tb-head{ position:sticky; top:calc(var(--th, 58px) - var(--hb, 0px) - 6px); z-index:3; padding:10px 8px; background:var(--surface); text-align:center; font-weight:400; }
+.week-table .tb-head[data-day]{ cursor:pointer; }
+.week-table .tb-head.is-today{ background:var(--accent); color:#fff; }
+.week-table thead tr > :first-child{ border-top-left-radius:19px; }
+.week-table thead tr > :last-child{ border-top-right-radius:19px; }
+.week-table tbody tr:last-child > :first-child{ border-bottom-left-radius:19px; }
+.week-table tbody tr:last-child > :last-child, .week-table tbody tr:last-child > :last-child .tb-stack{ border-bottom-right-radius:19px; }
+.week-table.stuck thead tr > :first-child, .week-table.stuck thead tr > :last-child{ border-radius:0; }
+.tb-dow{ display:block; font-size:15px; font-weight:800; }
+.tb-date{ display:block; font-size:12px; font-weight:600; opacity:.7; margin-top:2px; }
+.week-table .tb-time{ padding:12px 8px 0 0; text-align:right; font-weight:400; font-variant-numeric:tabular-nums; background:var(--surface); }
+.tb-time b{ display:block; font-size:14px; }
+.tb-time span{ display:block; font-size:11px; color:var(--text-faint); margin-top:1px; }
+.tb-time em{ display:block; font-style:normal; font-size:11px; color:var(--text-dim); margin-top:4px; }
+.week-table .tb-cell{ height:1px; background:color-mix(in srgb, var(--surface) 45%, transparent); }
+.week-table .tb-cell.is-today{ background:color-mix(in srgb, var(--accent) 7%, var(--surface)); }
+.tb-stack{ overflow:hidden; display:flex; flex-direction:column; height:100%; min-height:100%; }
+.tb-card{ position:relative; flex:1 1 auto; padding:10px 12px; cursor:pointer; background:transparent; transition:opacity .2s ease, filter .15s ease; }
+.tb-card + .tb-card{ border-top:1px solid var(--hairline); }
+.tb-head-row{ display:flex; align-items:flex-start; gap:8px; }
+.tb-head-row .tb-name{ flex:1; min-width:0; }
+.week-table.fill .tb-card{ background:color-mix(in srgb, var(--lc) 14%, var(--surface)); }
+.tb-ico.lesson-type-chip{ margin-top:0; }
+/* крапки посилань (неклікабельні), внизу праворуч клітинки поверх усього */
+.tb-dots{ position:absolute; right:8px; bottom:7px; display:flex; gap:5px; pointer-events:none; z-index:1; }
+.tb-dots i{ width:8px; height:8px; border-radius:50%; background:var(--dc, var(--text-faint)); display:block; }
+.tb-dots i.k-meet{ --dc:#00A86B; } .tb-dots i.k-moodle{ --dc:#F98012; } .tb-dots i.k-zoom{ --dc:#2D8CFF; }
+.tb-dots i.k-teams{ --dc:#7B83EB; } .tb-dots i.k-telegram{ --dc:#29A9EB; } .tb-dots i.k-youtube{ --dc:#FF0033; } .tb-dots i.k-gdrive{ --dc:#1FA463; }
+.tb-card:active{ filter:brightness(.92); }
+.tb-name{ font-size:14px; font-weight:700; line-height:1.25; overflow-wrap:anywhere; color:color-mix(in srgb, var(--lc) var(--tp), #000); }
+.tb-meta{ font-size:12px; font-weight:600; color:var(--text-dim); margin-top:3px; }
+.tb-teacher{ font-size:12px; color:var(--text-faint); margin-top:2px; }
+.tb-card .lesson-links{ margin-top:6px; }
+.tb-card.current{ box-shadow:inset 0 0 0 2px var(--lc); }
+.tb-card.canceled .tb-name{ text-decoration:line-through; text-decoration-thickness:2px; text-decoration-color:var(--red); }
+.tb-card.canceled > :not(.lesson-links){ opacity:.6; }
+
+/* ===== наведення (миша) ===== */
+@media (hover:hover){
+  .lesson-row:not(.current):hover, .next-card:not(.static):hover, .week-row:hover{ background:var(--surface-2); }
+  .tb-card:hover{ filter:brightness(1.12); }
+  .week-table .tb-head[data-day]:hover:not(.is-today){ background:var(--surface-2); }
+  .sp:not(.none):hover{ filter:brightness(1.15); }
+  .tab-btn:hover{ color:var(--text); }
+  .set-row:hover, .dd-opt:hover{ background:var(--surface-3); }
+}
+
+/* свайп між днями/тижнями: браузер забирає лише вертикальний скрол */
+#panel-day, #panel-day .scroller, #panel-day .top,
+#panel-week, #panel-week .scroller, #panel-week .top{ touch-action:pan-y; }
+.panel.ghost{ z-index:0; }
+
+/* ===== ПК ===== */
+@media (min-width:900px){
+  #panel-week{ --colw:1180px; }
+  #panel-subjects{ --colw:1080px; }
+  .subj-list{ display:grid; grid-template-columns:repeat(auto-fill, minmax(320px, 1fr)); gap:12px; align-items:start; }
+  .week-list{ display:none; }
+  .week-table{ display:table; }
+  .sheet-overlay{ align-items:center; padding:24px; }
+  .sheet{ max-width:560px; max-height:82vh; border-radius:24px; border:1px solid var(--hairline); opacity:0;
+    transform:translateY(16px) scale(.97); transition:transform .28s cubic-bezier(.32,.72,0,1), opacity .2s ease; }
+  .sheet-overlay.open .sheet{ transform:none; opacity:1; }
+  .sheet-grab{ height:46px; border-radius:24px 24px 0 0; margin-bottom:0; }
+  .sheet-handle{ display:none; }
+  .sheet-x{ top:10px; }
+  #debug-fab{ bottom:calc(24px + var(--safe-bottom)); }
+}
 </style>
 </head>
 <body>
@@ -787,9 +868,11 @@ function applyCollapse(el){
   el.style.setProperty("--th", (el._hbig - Math.min(y, d)) + "px");
   el.style.setProperty("--p", p.toFixed(3));
   el.classList.toggle("bar-on", p > 0.55);
+  const wt = el.querySelector(".week-table"), th0 = wt && wt.querySelector("thead th");
+  if(th0) wt.classList.toggle("stuck", th0.getBoundingClientRect().top - wt.getBoundingClientRect().top > 1.6);
   const ring = top.querySelector(".ring-wrap");
   if(ring){
-    const W = el.clientWidth, cw = Math.min(460, W - 40);
+    const W = el.clientWidth, cw = Math.min(parseFloat(getComputedStyle(el).getPropertyValue("--colw")) || 460, W - 40);
     const dx = ((W + cw) / 2 - 22) - W / 2, dy = BAR_H / 2 - (RING_TOP + RING_SZ / 2);
     const sc2 = 1 + (RING_BAR / RING_SZ - 1) * p;
     ring.style.transform = `translate(${(dx * p).toFixed(1)}px, ${(dy * p).toFixed(1)}px) scale(${sc2.toFixed(4)})`;
@@ -1403,10 +1486,8 @@ function pageHead(eyebrow, title, navHtml, back){
 }
 let viewDate = null;
 
-function renderDay(p){
-  const panel = $("panel-day");
-  if(!DB.ok){ setPanel(panel, stateMessage("nodata")); return; }
-  const date = viewDate || p.date, isToday = date === p.date, day = DB.byDate[date];
+function dayView(p, date){
+  const isToday = date === p.date, day = DB.byDate[date];
   const dow = dowOf(date);
   const eyebrow = (isToday ? "Сьогодні · " : "") + fmtDate(date, { day: "numeric", month: "long" }) + (day && day.week != null ? " · тиждень " + day.week : "");
   const header = pageHead(eyebrow, DOW_NAME[dow], (isToday ? "" : `<button class="chip-btn" data-act="day-today" type="button">Сьогодні</button>`) + navBtn("day-prev", "prev", "Попередній день") + navBtn("day-next", "next", "Наступний день"));
@@ -1418,12 +1499,21 @@ function renderDay(p){
     body = renderLessonList(date, isToday, p.minutes) +
       `<p class="foot">${isFinite(fetched) ? "Дані дня оновлено " + fmtDT(fetched) + " · " + ago(Date.now() - fetched) : "Парсер ще не завантажував цей день"}</p>`;
   }
-  setPanel(panel, header + bannersHtml(dayBanners(day)) + body);
+  return header + bannersHtml(dayBanners(day)) + body;
 }
-function dayNav(n){
+function renderDay(p){
+  const panel = $("panel-day");
+  if(!DB.ok){ setPanel(panel, stateMessage("nodata")); return; }
+  setPanel(panel, dayView(p, viewDate || p.date));
+}
+function dayNeighbor(n){
   const p = kyivParts(nowMs());
   let d = addDays(viewDate || p.date, n);
   if(dowOf(d) === 0) d = addDays(d, n);
+  return d;
+}
+function dayNav(n){
+  const p = kyivParts(nowMs()), d = dayNeighbor(n);
   viewDate = d === p.date ? null : d;
   lastMinKey = ""; tick();
 }
@@ -1479,16 +1569,21 @@ function weekRange(days){
   if(A.getUTCMonth() === B.getUTCMonth()) return A.getUTCDate() + "–" + fmtDate(b, { day: "numeric", month: "long" });
   return fmtDate(a, { day: "numeric", month: "short" }) + " – " + fmtDate(b, { day: "numeric", month: "short" });
 }
-function renderWeek(p){
-  const panel = $("panel-week");
-  if(!DB.ok){ setPanel(panel, stateMessage("nodata")); return; }
-  const wk = activeWeek(p), days = DB.weeks[wk] || [], idx = DB.weekNums.indexOf(wk);
+function weekView(p, wk){
+  const days = DB.weeks[wk] || [], idx = DB.weekNums.indexOf(wk);
   let rows = "";
   days.forEach(day => {
     const slots = slotsOf(visible(day));
     if(!slots.length && dowOf(day.date) === 6) return;
     const isToday = day.date === p.date, dow = dowOf(day.date);
-    const dots = Array.from(new Set(slots.reduce((a, s) => a.concat(s.lessons.map(l => l.subject)), []))).map(n => `<i style="--lc:${colorOf(n)}"></i>`).join("");
+    const runs = [];
+    slots.forEach(s => s.lessons.forEach(l => {
+      const last = runs[runs.length - 1];
+      if(last && last.name === l.subject) last.n++; else runs.push({ name: l.subject, n: 1 });
+    }));
+    const dots = runs.map(r => r.n > 1
+      ? `<i class="pl" style="--lc:${colorOf(r.name)};--n:${r.n}"></i>`
+      : `<i style="--lc:${colorOf(r.name)}"></i>`).join("");
     rows += `
       <div class="week-row ${isToday ? "is-today" : ""} ${slots.length ? "" : "is-empty"}" data-day="${day.date}">
         <div class="week-day-badge">${DOW_SHORT[dow]}</div>
@@ -1501,12 +1596,54 @@ function renderWeek(p){
       </div>`;
   });
   const header = pageHead((DB.group || "Навчальний тиждень") + " · " + weekRange(days), "Тиждень " + wk, navBtn("week-prev", "prev", "Попередній тиждень", idx <= 0) + navBtn("week-next", "next", "Наступний тиждень", idx >= DB.weekNums.length - 1));
-  setPanel(panel, header + bannersHtml() + `<div class="week-list">${rows || `<div class="empty"><h3>Немає днів</h3></div>`}</div>`);
+  return header + bannersHtml() + `<div class="week-list">${rows || `<div class="empty"><h3>Немає днів</h3></div>`}</div>` + weekTableHtml(days, p);
+}
+function renderWeek(p){
+  const panel = $("panel-week");
+  if(!DB.ok){ setPanel(panel, stateMessage("nodata")); return; }
+  setPanel(panel, weekView(p, activeWeek(p)));
+}
+/* Чи заливати клітинки таблиці (ПК) кольором предмета */
+const TB_FILL = true;
+function tbDotsHtml(l){
+  const ks = linksOf(l).filter(k => k.audience !== "other");
+  return ks.length ? `<div class="tb-dots">` + ks.map(k => `<i class="k-${SVG[k.kind] ? esc(k.kind) : "x"}"></i>`).join("") + `</div>` : "";
+}
+function weekTableHtml(days, p){
+  if(!days.length) return "";
+  const base = days[0].date, mon = addDays(base, -((dowOf(base) + 6) % 7)), cols = [];
+  for(let i = 0; i < 7; i++){
+    const date = addDays(mon, i), day = DB.byDate[date], slots = day ? slotsOf(visible(day)) : [];
+    if(i < 5 || slots.length) cols.push({ date, day, slots, dow: dowOf(date) });
+  }
+  const keys = new Map();
+  cols.forEach(c => c.slots.forEach(s => { const k = s.start + "-" + s.end; if(!keys.has(k)) keys.set(k, s); }));
+  const rowsK = Array.from(keys.values()).sort((a, b) => a.sM - b.sM || a.eM - b.eM);
+  if(!rowsK.length) return "";
+  const head = cols.map(c => `<th class="tb-head${c.date === p.date ? " is-today" : ""}"${c.day ? ` data-day="${c.date}"` : ""}><span class="tb-dow">${DOW_NAME[c.dow]}</span><span class="tb-date">${esc(fmtDate(c.date, { day: "numeric", month: "short" }))}</span></th>`).join("");
+  const body = rowsK.map(r => {
+    const num = (cols.map(c => c.slots.find(s => s.start === r.start && s.end === r.end)).filter(Boolean)[0] || r).lessons[0].number;
+    const cells = cols.map(c => {
+      const isToday = c.date === p.date, s = c.slots.find(x => x.start === r.start && x.end === r.end);
+      const cards = s ? s.lessons.map(l => {
+        const st = isToday ? (p.minutes >= r.eM ? " past" : p.minutes >= r.sM ? " current" : "") : "";
+        const meta = [l.canceled ? "Скасовано" : "", typeInfo(l).label, l.room, subListText(l)].filter(Boolean).map(esc).join(" · ");
+        return `<div class="tb-card${st}${l.canceled ? " canceled" : ""}" style="--lc:${colorOf(l.subject)}" data-date="${c.date}" data-lid="${esc(l._k)}"><div class="tb-head-row"><span class="lesson-type-chip tb-ico" title="${esc(typeInfo(l).label)}">${typeInfo(l).chip}</span><div class="tb-name">${esc(l.subject)}</div></div><div class="tb-meta">${meta}</div>${l.teacher ? `<div class="tb-teacher">${esc(shortTeacher(l.teacher))}</div>` : ""}${tbDotsHtml(l)}</div>`;
+      }).join("") : "";
+      return `<td class="tb-cell${isToday ? " is-today" : ""}">${cards ? `<div class="tb-stack">${cards}</div>` : ""}</td>`;
+    }).join("");
+    return `<tr><th scope="row" class="tb-time"><b>${esc(r.start)}</b><span>${esc(r.end)}</span>${num != null ? `<em>${num} пара</em>` : ""}</th>${cells}</tr>`;
+  }).join("");
+  return `<table class="week-table${TB_FILL ? " fill" : ""}"><thead><tr><th class="tb-corner"></th>${head}</tr></thead><tbody>${body}</tbody></table>`;
+}
+function weekNeighbor(n){
+  const p = kyivParts(nowMs()), idx = DB.weekNums.indexOf(activeWeek(p)) + n;
+  return idx < 0 || idx >= DB.weekNums.length ? null : DB.weekNums[idx];
 }
 function weekNav(n){
-  const p = kyivParts(nowMs()), idx = DB.weekNums.indexOf(activeWeek(p)) + n;
-  if(idx < 0 || idx >= DB.weekNums.length) return;
-  viewWeek = DB.weekNums[idx];
+  const w = weekNeighbor(n);
+  if(w == null) return;
+  viewWeek = w;
   lastMinKey = ""; tick();
 }
 
@@ -1747,7 +1884,7 @@ document.addEventListener("click", e => {
   if(act){ handleAct(act); return; }
   const lesson = t.closest("[data-lid]");
   if(lesson){ openLessonDetail(lesson.dataset.date, lesson.dataset.lid); return; }
-  const wk = t.closest(".week-row[data-day]");
+  const wk = t.closest(".week-row[data-day], .tb-head[data-day]");
   if(wk) openDayModal(wk.dataset.day);
 });
 $("modal-overlay").addEventListener("click", e => { if(e.target.id === "modal-overlay") closeModal(); });
@@ -1758,6 +1895,13 @@ document.addEventListener("keydown", e => {
   else if($("detail-overlay").classList.contains("open")) closeDetail();
   else if(ddOpen){ ddOpen = null; renderSettings(); }
   else closeModal();
+});
+
+document.addEventListener("keydown", e => {
+  if(e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+  if(/^(INPUT|TEXTAREA)$/.test((document.activeElement || {}).tagName) || document.querySelector(".sheet-overlay.open") || !DB.ok) return;
+  const n = e.key === "ArrowRight" ? 1 : -1;
+  if(activeTab === "day") dayNav(n); else if(activeTab === "week") weekNav(n);
 });
 
 // свайп вниз за "ручку" закриває шторку
@@ -1791,16 +1935,132 @@ document.addEventListener("keydown", e => {
   document.addEventListener("pointercancel", e => end(e, true));
 })();
 
-// свайп по вкладці "День": вліво = наступний день, вправо = попередній
+// Свайп між днями / тижнями: сторінка слідує за пальцем, сусідня виїжджає збоку,
+// після відпускання — примагнічування (далі або назад залежно від відстані й швидкості).
 (function(){
-  let x0 = null, y0 = null;
-  const el = $("panel-day");
-  el.addEventListener("touchstart", e => { const t = e.touches[0]; x0 = t.clientX; y0 = t.clientY; }, { passive: true });
-  el.addEventListener("touchend", e => {
-    if(x0 == null) return;
-    const t = e.changedTouches[0], dx = t.clientX - x0, dy = t.clientY - y0; x0 = null;
-    if(Math.abs(dx) > 70 && Math.abs(dy) < 45 && DB.ok) dayNav(dx < 0 ? 1 : -1);
-  }, { passive: true });
+  const content = $("content");
+  const wide = matchMedia("(min-width:900px)");
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)");
+  const SLOP = 8, DIST = 0.28, FLING = 0.4, RUBBER = 0.3, EASE = "cubic-bezier(.22,.8,.26,1)";
+  const CFG = {
+    day:  { id: "panel-day",  ok: () => DB.ok,               has: () => true,                  html: (n, p) => dayView(p, dayNeighbor(n)),   commit: n => dayNav(n) },
+    week: { id: "panel-week", ok: () => DB.ok && !wide.matches, has: n => weekNeighbor(n) != null, html: (n, p) => weekView(p, weekNeighbor(n)), commit: n => weekNav(n) }
+  };
+  const tx = x => "translate3d(" + x.toFixed(2) + "px,0,0)";
+
+  function init(cfg){
+    const el = $(cfg.id);
+    let mode = 0;            // 0 — спокій, 1 — чекаємо напрямку, 2 — тягнемо, 3 — доводимо анімацією
+    let pid = null, sx = 0, sy = 0, x0 = 0, pos = 0, W = 0, raf = 0, timer = 0, swallow = 0, done = null;
+    let samples = [];
+    const ghosts = {};
+    const onEnd = e => { if(e.target === el && e.propertyName === "transform" && done) done(); };
+
+    function shown(){ return cfg.has(pos < 0 ? 1 : -1) ? pos : pos * RUBBER; }
+    function paint(){
+      raf = 0;
+      const dir = pos < 0 ? 1 : -1;
+      if(pos) ensureGhost(dir);
+      const x = Math.max(-W, Math.min(W, shown()));
+      el.style.transform = tx(x);
+      for(const k in ghosts) ghosts[k].style.transform = tx(+k * W + x);
+    }
+    function ensureGhost(dir){
+      if(ghosts[dir] || !cfg.has(dir)) return;
+      const g = document.createElement("section");
+      g.className = "panel active ghost";
+      g.setAttribute("aria-hidden", "true");
+      g.style.cssText = "pointer-events:none;transition:none;will-change:transform;opacity:1;transform:" + tx(dir * W);
+      content.appendChild(g);
+      setPanel(g, cfg.html(dir, kyivParts(nowMs())));
+      ghosts[dir] = g;
+    }
+    function cleanup(){
+      for(const k in ghosts){ ghosts[k].remove(); delete ghosts[k]; }
+      el.style.transition = "none"; el.style.transform = ""; el.style.willChange = "";
+      void el.offsetWidth;
+      el.style.transition = "";
+    }
+    function settle(dir, v){
+      mode = 3; pid = null;
+      if(raf){ cancelAnimationFrame(raf); paint(); }
+      const target = -dir * W, cur = Math.max(-W, Math.min(W, shown()));
+      const dur = reduce.matches ? 0 : Math.round(Math.max(140, Math.min(340, Math.abs(target - cur) / Math.max(Math.abs(v), 0.6))));
+      let fin = false;
+      done = () => {
+        if(fin) return; fin = true; done = null;
+        clearTimeout(timer); el.removeEventListener("transitionend", onEnd);
+        mode = 0;
+        if(dir){ cfg.commit(dir); scrollPanelTop(cfg.id); }
+        cleanup();
+      };
+      if(!dur){ done(); return; }
+      void el.offsetWidth;
+      const tr = "transform " + dur + "ms " + EASE;
+      el.style.transition = tr; el.style.transform = tx(target);
+      for(const k in ghosts){ ghosts[k].style.transition = tr; ghosts[k].style.transform = tx(+k * W + target); }
+      el.addEventListener("transitionend", onEnd);
+      timer = setTimeout(() => done && done(), dur + 80);
+    }
+    function velocity(){
+      const n = samples.length; if(n < 2) return 0;
+      const last = samples[n - 1]; let first = samples[0];
+      for(let i = n - 2; i >= 0; i--){ if(last.t - samples[i].t > 100) break; first = samples[i]; }
+      const dt = last.t - first.t;
+      return dt > 0 ? (last.x - first.x) / dt : 0;
+    }
+
+    el.addEventListener("pointerdown", e => {
+      if(e.pointerType === "mouse" || pid != null || !cfg.ok()) return;
+      if(mode === 3){            // піймали сторінку посеред доводки — продовжуємо тягти з поточного місця
+        const cur = new DOMMatrix(getComputedStyle(el).transform).m41;
+        clearTimeout(timer); el.removeEventListener("transitionend", onEnd); done = null;
+        el.style.transition = "none"; el.style.transform = tx(cur);
+        for(const k in ghosts){ const m = new DOMMatrix(getComputedStyle(ghosts[k]).transform).m41; ghosts[k].style.transition = "none"; ghosts[k].style.transform = tx(m); }
+        W = el.clientWidth; pos = cur; x0 = e.clientX - cur; pid = e.pointerId; mode = 2; samples = [];
+        try { el.setPointerCapture(pid); } catch(_){}
+        return;
+      }
+      mode = 1; pid = e.pointerId; sx = e.clientX; sy = e.clientY; W = el.clientWidth; samples = [];
+    }, { passive: true });
+
+    el.addEventListener("pointermove", e => {
+      if(e.pointerId !== pid) return;
+      if(mode === 1){
+        const dx = e.clientX - sx, dy = e.clientY - sy;
+        if(Math.max(Math.abs(dx), Math.abs(dy)) < SLOP) return;
+        if(Math.abs(dx) <= Math.abs(dy)){ mode = 0; pid = null; return; }   // вертикальний скрол — не чіпаємо
+        mode = 2; x0 = e.clientX; pos = 0; swallow = 1;
+        el.style.transition = "none"; el.style.willChange = "transform";
+        try { el.setPointerCapture(pid); } catch(_){}
+      }
+      if(mode !== 2) return;
+      pos = e.clientX - x0;
+      samples.push({ t: e.timeStamp, x: e.clientX });
+      if(samples.length > 12) samples.shift();
+      if(!raf) raf = requestAnimationFrame(paint);
+    });
+
+    function end(e, cancelled){
+      if(e.pointerId !== pid) return;
+      if(mode === 1){ mode = 0; pid = null; return; }
+      if(mode !== 2) return;
+      const v = velocity();
+      let dir = 0;
+      if(!cancelled){
+        if(Math.abs(v) > FLING && Math.abs(pos) > 12) dir = v < 0 ? 1 : -1;
+        else if(Math.abs(pos) > W * DIST) dir = pos < 0 ? 1 : -1;
+      }
+      if(dir && !cfg.has(dir)) dir = 0;
+      if(dir) ensureGhost(dir);
+      setTimeout(() => { swallow = 0; }, 120);
+      settle(dir, v);
+    }
+    el.addEventListener("pointerup", e => end(e, false));
+    el.addEventListener("pointercancel", e => end(e, true));
+    el.addEventListener("click", e => { if(swallow){ e.stopPropagation(); e.preventDefault(); } }, true);
+  }
+  init(CFG.day); init(CFG.week);
 })();
 
 (function(){
