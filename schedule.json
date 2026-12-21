@@ -1,500 +1,10 @@
 {
-  "generated_at": "2026-12-20T04:30:17+00:00",
-  "scope": "near",
+  "generated_at": "2026-12-21T01:00:09+00:00",
+  "scope": "full",
   "group": "ІПЗ-26-3",
-  "current_week": 15,
+  "current_week": 16,
   "week_source": "site",
   "days": [
-    {
-      "week": 14,
-      "day": 1,
-      "date": "2026-12-07",
-      "count": 4,
-      "changed": false,
-      "error": null,
-      "fetched_at": "2026-12-20T04:30:17+00:00",
-      "source_file": "raw/schedule_page.html",
-      "lessons": [
-        {
-          "number": 1,
-          "start": "08:30",
-          "end": "09:50",
-          "subject": "Фізичне виховання",
-          "type": "practical",
-          "type_label": "Практ.",
-          "room": "Дистанційно 42",
-          "shelter": null,
-          "subgroup": null,
-          "groups": "ІПЗ-26-3",
-          "teacher": "Скок Павло Павлович",
-          "links": [
-            {
-              "label": "Moodle",
-              "url": "https://learn.ztu.edu.ua/course/view.php?id=8453"
-            },
-            {
-              "label": "Google Meet",
-              "url": "https://meet.google.com/gna-hdhr-zub"
-            }
-          ],
-          "id": 846470212
-        },
-        {
-          "number": 2,
-          "start": "10:00",
-          "end": "11:20",
-          "subject": "Основи програмування",
-          "type": "lecture",
-          "type_label": "Лекц.",
-          "room": "Дистанційно 18",
-          "shelter": null,
-          "subgroup": null,
-          "groups": "ІПЗ-26-1, ІПЗ-26-2, ІПЗ-26-3, ІПЗ-26-4, ВТ-26-1",
-          "teacher": "Вакалюк Тетяна Анатоліївна",
-          "links": [
-            {
-              "label": "Moodle",
-              "url": "https://learn.ztu.edu.ua/course/view.php?id=8112"
-            }
-          ],
-          "id": 1615102028
-        },
-        {
-          "number": 3,
-          "start": "11:40",
-          "end": "13:00",
-          "subject": "Хмарні офісні пакети",
-          "type": "lecture",
-          "type_label": "Лекц.",
-          "room": "Дистанційно 22",
-          "shelter": null,
-          "subgroup": null,
-          "groups": "ІПЗ-26-1, ІПЗ-26-2, ІПЗ-26-3, ІПЗ-26-4, ВТ-26-1",
-          "teacher": "Вакалюк Тетяна Анатоліївна",
-          "links": [],
-          "id": 2014520529
-        },
-        {
-          "number": 4,
-          "start": "13:30",
-          "end": "14:50",
-          "subject": "Математичний аналіз",
-          "type": "lecture",
-          "type_label": "Лекц.",
-          "room": "Дистанційно 37",
-          "shelter": null,
-          "subgroup": null,
-          "groups": "ІПЗ-26-1, ІПЗ-26-2, ІПЗ-26-3, ІПЗ-26-4, ВТ-26-1",
-          "teacher": "Шпаківський Віталій Станіславович",
-          "links": [
-            {
-              "label": "Google Meet",
-              "url": "https://meet.google.com/ais-vrqg-gta"
-            },
-            {
-              "label": "Moodle",
-              "url": "https://learn.ztu.edu.ua/pluginfile.php/506411/mod_resource/content/1/Lektsiia_15-%D0%B4%D0%BE%D0%B4%D0%B0%D1%82%D0%BA%D0%BE%D0%B2%D0%B0.pdf"
-            }
-          ],
-          "id": 1616020344
-        }
-      ]
-    },
-    {
-      "week": 14,
-      "day": 2,
-      "date": "2026-12-08",
-      "count": 4,
-      "changed": false,
-      "error": null,
-      "fetched_at": "2026-12-20T04:30:17+00:00",
-      "source_file": "raw/schedule_page.html",
-      "lessons": [
-        {
-          "number": 3,
-          "start": "11:40",
-          "end": "13:00",
-          "subject": "Математичний аналіз",
-          "type": "lecture",
-          "type_label": "Лекц.",
-          "room": "Дистанційно 13",
-          "shelter": null,
-          "subgroup": null,
-          "groups": "ІПЗ-26-1, ІПЗ-26-2, ІПЗ-26-3, ІПЗ-26-4, ВТ-26-1",
-          "teacher": "Шпаківський Віталій Станіславович",
-          "links": [
-            {
-              "label": "Google Meet",
-              "url": "https://meet.google.com/ais-vrqg-gta"
-            },
-            {
-              "label": "Moodle",
-              "url": "https://learn.ztu.edu.ua/pluginfile.php/506436/mod_resource/content/1/Lektsiia_1_Neoznachenyi_integral.pdf"
-            }
-          ],
-          "id": 271554074
-        },
-        {
-          "number": 4,
-          "start": "13:30",
-          "end": "14:50",
-          "subject": "Лінійна алгебра та аналітична геометрія",
-          "type": "lecture",
-          "type_label": "Лекц.",
-          "room": "Дистанційно 9",
-          "shelter": null,
-          "subgroup": null,
-          "groups": "ІПЗ-26-1, ІПЗ-26-2, ІПЗ-26-3, ІПЗ-26-4, ВТ-26-1",
-          "teacher": "Шпаківський Віталій Станіславович",
-          "links": [
-            {
-              "label": "Google Meet",
-              "url": "https://meet.google.com/ais-vrqg-gta"
-            },
-            {
-              "label": "Moodle",
-              "url": "https://learn.ztu.edu.ua/pluginfile.php/503606/mod_resource/content/1/lecture7%20-%20%D0%B0%D0%BD%D0%B0%D0%BB%D1%96%D1%82-%D0%B3%D0%B5%D0%BE%D0%BC%D0%B5%D1%82%D1%80%D1%96%D1%8F%20%D1%83%20%D0%BF%D1%80%D0%BE%D1%81%D1%82%D0%BE%D1%80%D1%96.pdf"
-            }
-          ],
-          "id": 1155223794
-        },
-        {
-          "number": 5,
-          "start": "15:00",
-          "end": "16:20",
-          "subject": "Іноземна мова",
-          "type": "practical",
-          "type_label": "Практ.",
-          "room": "Дистанційно 5",
-          "shelter": null,
-          "subgroup": null,
-          "groups": "ІПЗ-26-3",
-          "teacher": "Суховецька Світлана Володимирівна",
-          "links": [
-            {
-              "label": "Google Meet",
-              "url": "https://meet.google.com/meet/pue-sewt-mdj"
-            },
-            {
-              "label": "Task",
-              "url": "https://learn.ztu.edu.ua/mod/folder/view.php?id=253932"
-            }
-          ],
-          "id": 1341795586
-        },
-        {
-          "number": 6,
-          "start": "16:30",
-          "end": "17:50",
-          "subject": "Лінійна алгебра та аналітична геометрія",
-          "type": "practical",
-          "type_label": "Практ.",
-          "room": "Дистанційно 36",
-          "shelter": null,
-          "subgroup": null,
-          "groups": "ІПЗ-26-3",
-          "teacher": "Шпаківський Віталій Станіславович",
-          "links": [
-            {
-              "label": "Google Meet",
-              "url": "https://meet.google.com/ais-vrqg-gta"
-            },
-            {
-              "label": "Moodle",
-              "url": "https://learn.ztu.edu.ua/pluginfile.php/505004/mod_resource/content/1/13-%D0%9F%D1%80%D1%8F%D0%BC%D0%B0_%D0%BD%D0%B0_%D0%BF%D0%BB%D0%BE%D1%89%D0%B8%D0%BD%D1%96.pdf"
-            }
-          ],
-          "id": 1718077362
-        }
-      ]
-    },
-    {
-      "week": 14,
-      "day": 3,
-      "date": "2026-12-09",
-      "count": 3,
-      "changed": false,
-      "error": null,
-      "fetched_at": "2026-12-20T04:30:17+00:00",
-      "source_file": "raw/schedule_page.html",
-      "lessons": [
-        {
-          "number": 3,
-          "start": "11:40",
-          "end": "13:00",
-          "subject": "Основи програмування",
-          "type": "lecture",
-          "type_label": "Лекц.",
-          "room": "Дистанційно 3",
-          "shelter": null,
-          "subgroup": null,
-          "groups": "ІПЗ-26-1, ІПЗ-26-2, ІПЗ-26-3, ІПЗ-26-4, ВТ-26-1",
-          "teacher": "Вакалюк Тетяна Анатоліївна",
-          "links": [
-            {
-              "label": "Moodle",
-              "url": "https://learn.ztu.edu.ua/course/view.php?id=8112"
-            }
-          ],
-          "id": 2134399973
-        },
-        {
-          "number": 4,
-          "start": "13:30",
-          "end": "14:50",
-          "subject": "Основи програмування",
-          "type": "lecture",
-          "type_label": "Лекц.",
-          "room": "Дистанційно 3",
-          "shelter": null,
-          "subgroup": null,
-          "groups": "ІПЗ-26-1, ІПЗ-26-2, ІПЗ-26-3, ІПЗ-26-4, ВТ-26-1",
-          "teacher": "Вакалюк Тетяна Анатоліївна",
-          "links": [
-            {
-              "label": "Moodle",
-              "url": "https://learn.ztu.edu.ua/course/view.php?id=8112"
-            }
-          ],
-          "id": 1638533082
-        },
-        {
-          "number": 5,
-          "start": "15:00",
-          "end": "16:20",
-          "subject": "Архітектура комп'ютера",
-          "type": "lecture",
-          "type_label": "Лекц.",
-          "room": "Дистанційно 18",
-          "shelter": null,
-          "subgroup": null,
-          "groups": "ІПЗ-26-1, ІПЗ-26-2, ІПЗ-26-3, ІПЗ-26-4, ВТ-26-1",
-          "teacher": "Локтікова Тамара Миколаївна",
-          "links": [
-            {
-              "label": "Moodle",
-              "url": "https://learn.ztu.edu.ua/mod/folder/view.php?id=266792"
-            },
-            {
-              "label": "Google Meet",
-              "url": "https://meet.google.com/hdw-gosw-pht"
-            }
-          ],
-          "id": 352125840
-        }
-      ]
-    },
-    {
-      "week": 14,
-      "day": 4,
-      "date": "2026-12-10",
-      "count": 4,
-      "changed": false,
-      "error": null,
-      "fetched_at": "2026-12-20T04:30:17+00:00",
-      "source_file": "raw/schedule_page.html",
-      "lessons": [
-        {
-          "number": 3,
-          "start": "11:40",
-          "end": "13:00",
-          "subject": "Розвиток комунікаційних навичок та групова динаміка",
-          "type": "lecture",
-          "type_label": "Лекц.",
-          "room": "Дистанційно 6",
-          "shelter": null,
-          "subgroup": null,
-          "groups": "ІПЗ-26-1, ІПЗ-26-2, ІПЗ-26-3, ІПЗ-26-4, ВТ-26-1",
-          "teacher": "Свінцицька Олександра Миколаївна",
-          "links": [
-            {
-              "label": "Google Meet",
-              "url": "https://meet.google.com/bvn-ojsg-hnk"
-            },
-            {
-              "label": "Лабораторна робота 5-6",
-              "url": "https://learn.ztu.edu.ua/course/view.php?id=2938"
-            }
-          ],
-          "id": 105310371
-        },
-        {
-          "number": 4,
-          "start": "13:30",
-          "end": "14:50",
-          "subject": "Українська мова, професійне та академічне письмо",
-          "type": "practical",
-          "type_label": "Практ.",
-          "room": "Дистанційно 97",
-          "shelter": null,
-          "subgroup": null,
-          "groups": "ІПЗ-26-3",
-          "teacher": "Панченко Наталія Анатоліївна",
-          "links": [
-            {
-              "label": "Google Meet",
-              "url": "https://meet.google.com/wuw-gtud-yyc"
-            },
-            {
-              "label": "Moodle",
-              "url": "https://learn.ztu.edu.ua/course/view.php?id=8359"
-            }
-          ],
-          "id": 312808458
-        },
-        {
-          "number": 5,
-          "start": "15:00",
-          "end": "16:20",
-          "subject": "Розвиток комунікаційних навичок та групова динаміка",
-          "type": "practical",
-          "type_label": "Практ.",
-          "room": "Дистанційно 68",
-          "shelter": null,
-          "subgroup": null,
-          "groups": "ІПЗ-26-3",
-          "teacher": "Венгловська Юлія Володимирівна",
-          "links": [
-            {
-              "label": "Google Meet",
-              "url": "https://meet.google.com/ifj-ogng-otd"
-            }
-          ],
-          "id": 355043543
-        },
-        {
-          "number": 6,
-          "start": "16:30",
-          "end": "17:50",
-          "subject": "Лінійна алгебра та аналітична геометрія",
-          "type": "practical",
-          "type_label": "Практ.",
-          "room": "Дистанційно 37",
-          "shelter": null,
-          "subgroup": null,
-          "groups": "ІПЗ-26-3",
-          "teacher": "Шпаківський Віталій Станіславович",
-          "links": [
-            {
-              "label": "Google Meet",
-              "url": "https://meet.google.com/ais-vrqg-gta"
-            },
-            {
-              "label": "Moodle",
-              "url": "https://learn.ztu.edu.ua/pluginfile.php/505005/mod_resource/content/1/14-%D0%BA%D1%80%D0%B8%D0%B2%D1%96%20%D0%B4%D1%80%D1%83%D0%B3%D0%BE%D0%B3%D0%BE%20%D0%BF%D0%BE%D1%80%D1%8F%D0%B4%D0%BA%D1%83.pdf"
-            }
-          ],
-          "id": 1563767466
-        }
-      ]
-    },
-    {
-      "week": 14,
-      "day": 5,
-      "date": "2026-12-11",
-      "count": 4,
-      "changed": false,
-      "error": null,
-      "fetched_at": "2026-12-20T04:30:17+00:00",
-      "source_file": "raw/schedule_page.html",
-      "lessons": [
-        {
-          "number": 1,
-          "start": "08:30",
-          "end": "09:50",
-          "subject": "Основи програмування",
-          "type": "lab",
-          "type_label": "Лаб.",
-          "room": "Дистанційно 15",
-          "shelter": null,
-          "subgroup": 1,
-          "groups": "ІПЗ-26-3 [1]",
-          "teacher": "Чижмотря Олексій Володимирович",
-          "links": [
-            {
-              "label": "Google Meet",
-              "url": "https://meet.google.com/ujy-jjxg-foc"
-            }
-          ],
-          "id": 247899987
-        },
-        {
-          "number": 2,
-          "start": "10:00",
-          "end": "11:20",
-          "subject": "Основи програмування",
-          "type": "lab",
-          "type_label": "Лаб.",
-          "room": "Дистанційно 47",
-          "shelter": null,
-          "subgroup": 1,
-          "groups": "ІПЗ-26-3 [1]",
-          "teacher": "Чижмотря Олексій Володимирович",
-          "links": [
-            {
-              "label": "Google Meet",
-              "url": "https://meet.google.com/ujy-jjxg-foc"
-            }
-          ],
-          "id": 521823138
-        },
-        {
-          "number": 3,
-          "start": "11:40",
-          "end": "13:00",
-          "subject": "Українська мова, професійне та академічне письмо",
-          "type": "practical",
-          "type_label": "Практ.",
-          "room": "Дистанційно 23",
-          "shelter": null,
-          "subgroup": null,
-          "groups": "ІПЗ-26-3",
-          "teacher": "Панченко Наталія Анатоліївна",
-          "links": [
-            {
-              "label": "Google Meet",
-              "url": "https://meet.google.com/whv-swoa-meg"
-            },
-            {
-              "label": "Moodle",
-              "url": "https://learn.ztu.edu.ua/course/view.php?id=8359"
-            }
-          ],
-          "id": 102518712
-        },
-        {
-          "number": 4,
-          "start": "13:30",
-          "end": "14:50",
-          "subject": "Розвиток комунікаційних навичок та групова динаміка",
-          "type": "practical",
-          "type_label": "Практ.",
-          "room": "Дистанційно 41",
-          "shelter": null,
-          "subgroup": null,
-          "groups": "ІПЗ-26-3",
-          "teacher": "Венгловська Юлія Володимирівна",
-          "links": [
-            {
-              "label": "Google Meet",
-              "url": "https://meet.google.com/ifj-ogng-otd"
-            }
-          ],
-          "id": 624232975
-        }
-      ]
-    },
-    {
-      "week": 14,
-      "day": 6,
-      "date": "2026-12-12",
-      "count": 0,
-      "changed": false,
-      "error": null,
-      "fetched_at": "2026-12-20T04:30:17+00:00",
-      "source_file": "raw/schedule_page.html",
-      "lessons": []
-    },
     {
       "week": 15,
       "day": 1,
@@ -502,7 +12,7 @@
       "count": 2,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-20T04:30:17+00:00",
+      "fetched_at": "2026-12-21T01:00:09+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -542,9 +52,9 @@
       "day": 2,
       "date": "2026-12-15",
       "count": 8,
-      "changed": false,
+      "changed": true,
       "error": null,
-      "fetched_at": "2026-12-20T04:30:17+00:00",
+      "fetched_at": "2026-12-21T01:00:09+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -554,7 +64,7 @@
           "subject": "Хмарні офісні пакети",
           "type": "lab",
           "type_label": "Лаб.",
-          "room": "333-a",
+          "room": "333-б",
           "shelter": "У7",
           "subgroup": 1,
           "groups": "ІПЗ-26-3 [1]",
@@ -584,7 +94,7 @@
           "subject": "Хмарні офісні пакети",
           "type": "lab",
           "type_label": "Лаб.",
-          "room": "333-a",
+          "room": "333-б",
           "shelter": "У8",
           "subgroup": 1,
           "groups": "ІПЗ-26-3 [1]",
@@ -676,7 +186,7 @@
       "count": 1,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-20T04:30:17+00:00",
+      "fetched_at": "2026-12-21T01:00:09+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -708,7 +218,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-20T04:30:17+00:00",
+      "fetched_at": "2026-12-21T01:00:09+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -780,7 +290,7 @@
       "count": 3,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-20T04:30:17+00:00",
+      "fetched_at": "2026-12-21T01:00:09+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -860,7 +370,7 @@
       "count": 0,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-20T04:30:17+00:00",
+      "fetched_at": "2026-12-21T01:00:09+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": []
     },
@@ -869,9 +379,9 @@
       "day": 1,
       "date": "2026-12-21",
       "count": 4,
-      "changed": false,
+      "changed": true,
       "error": null,
-      "fetched_at": "2026-12-20T04:30:17+00:00",
+      "fetched_at": "2026-12-21T01:00:09+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -886,7 +396,16 @@
           "subgroup": null,
           "groups": "ІПЗ-26-3",
           "teacher": "Скок Павло Павлович",
-          "links": [],
+          "links": [
+            {
+              "label": "Google Meet",
+              "url": "https://meet.google.com/gna-hdhr-zub"
+            },
+            {
+              "label": "Moodle",
+              "url": "https://learn.ztu.edu.ua/course/view.php?id=8453"
+            }
+          ],
           "id": 846470212
         },
         {
@@ -940,6 +459,14 @@
             {
               "label": "Moodle",
               "url": "https://learn.ztu.edu.ua/pluginfile.php/508735/mod_resource/content/1/%D0%9A%D0%A0-2.pdf"
+            },
+            {
+              "label": "Google Meet",
+              "url": "https://meet.google.com/ais-vrqg-gta"
+            },
+            {
+              "label": "Moodle",
+              "url": "https://learn.ztu.edu.ua/pluginfile.php/509237/mod_resource/content/1/Lektsiia_2_Integruvannia.pdf"
             }
           ],
           "id": 1616020344
@@ -951,9 +478,9 @@
       "day": 2,
       "date": "2026-12-22",
       "count": 4,
-      "changed": false,
+      "changed": true,
       "error": null,
-      "fetched_at": "2026-12-20T04:30:17+00:00",
+      "fetched_at": "2026-12-21T01:00:09+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -1031,6 +558,18 @@
             {
               "label": "Moodle",
               "url": "https://learn.ztu.edu.ua/pluginfile.php/508746/mod_resource/content/1/%D0%9A%D0%A0-2.pdf"
+            },
+            {
+              "label": "Google Meet",
+              "url": "https://meet.google.com/ais-vrqg-gta"
+            },
+            {
+              "label": "Moodle",
+              "url": "https://learn.ztu.edu.ua/pluginfile.php/508106/mod_resource/content/1/15-%D0%BF%D1%80%D1%8F%D0%BC%D0%B0%20%D1%96%20%D0%BF%D0%BB%D0%BE%D1%89%D0%B8%D0%BD%D0%B0%20%D1%96%20%D0%BF%D1%80%D0%BE%D1%81%D1%82%D0%BE%D1%80%D1%96.pdf"
+            },
+            {
+              "label": "Moodle",
+              "url": "https://learn.ztu.edu.ua/pluginfile.php/508115/mod_resource/content/1/16-%D0%BF%D0%BE%D0%B2%D0%B5%D1%80%D1%85%D0%BD%D1%96%20%D0%B4%D1%80%D1%83%D0%B3%D0%BE%D0%B3%D0%BE%20%D0%BF%D0%BE%D1%80%D1%8F%D0%B4%D0%BA%D1%83.pdf"
             }
           ],
           "id": 1718077362
@@ -1042,9 +581,9 @@
       "day": 3,
       "date": "2026-12-23",
       "count": 3,
-      "changed": false,
+      "changed": true,
       "error": null,
-      "fetched_at": "2026-12-20T04:30:17+00:00",
+      "fetched_at": "2026-12-21T01:00:09+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -1099,7 +638,15 @@
           "subgroup": null,
           "groups": "ІПЗ-26-1, ІПЗ-26-2, ІПЗ-26-3, ІПЗ-26-4, ВТ-26-1",
           "teacher": "Локтікова Тамара Миколаївна",
-          "links": [],
+          "links": [
+            {
+              "label": "Google Meet",
+              "url": "https://meet.google.com/hdw-gosw-pht"
+            }
+          ],
+          "notes": [
+            "МКР2"
+          ],
           "id": 352125840
         }
       ]
@@ -1109,9 +656,9 @@
       "day": 4,
       "date": "2026-12-24",
       "count": 4,
-      "changed": false,
+      "changed": true,
       "error": null,
-      "fetched_at": "2026-12-20T04:30:17+00:00",
+      "fetched_at": "2026-12-21T01:00:09+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -1185,7 +732,12 @@
           "subgroup": null,
           "groups": "ІПЗ-26-3",
           "teacher": "Шпаківський Віталій Станіславович",
-          "links": [],
+          "links": [
+            {
+              "label": "Google Meet",
+              "url": "https://meet.google.com/ais-vrqg-gta"
+            }
+          ],
           "id": 1563767466
         }
       ]
@@ -1195,9 +747,9 @@
       "day": 5,
       "date": "2026-12-25",
       "count": 4,
-      "changed": false,
+      "changed": true,
       "error": null,
-      "fetched_at": "2026-12-20T04:30:17+00:00",
+      "fetched_at": "2026-12-21T01:00:09+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -1212,7 +764,12 @@
           "subgroup": 1,
           "groups": "ІПЗ-26-3 [1]",
           "teacher": "Чижмотря Олексій Володимирович",
-          "links": [],
+          "links": [
+            {
+              "label": "Google Meet",
+              "url": "https://meet.google.com/ujy-jjxg-foc"
+            }
+          ],
           "id": 247899987
         },
         {
@@ -1227,7 +784,12 @@
           "subgroup": 1,
           "groups": "ІПЗ-26-3 [1]",
           "teacher": "Чижмотря Олексій Володимирович",
-          "links": [],
+          "links": [
+            {
+              "label": "Google Meet",
+              "url": "https://meet.google.com/ujy-jjxg-foc"
+            }
+          ],
           "id": 521823138
         },
         {
@@ -1274,7 +836,7 @@
       "count": 0,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-20T04:30:17+00:00",
+      "fetched_at": "2026-12-21T01:00:09+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": []
     },
@@ -1285,7 +847,7 @@
       "count": 2,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-20T04:30:17+00:00",
+      "fetched_at": "2026-12-21T01:00:09+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -1325,9 +887,9 @@
       "day": 2,
       "date": "2026-12-29",
       "count": 8,
-      "changed": false,
+      "changed": true,
       "error": null,
-      "fetched_at": "2026-12-20T04:30:17+00:00",
+      "fetched_at": "2026-12-21T01:00:09+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -1337,7 +899,7 @@
           "subject": "Хмарні офісні пакети",
           "type": "lab",
           "type_label": "Лаб.",
-          "room": "333-a",
+          "room": "333-б",
           "shelter": "У7",
           "subgroup": 1,
           "groups": "ІПЗ-26-3 [1]",
@@ -1367,7 +929,7 @@
           "subject": "Хмарні офісні пакети",
           "type": "lab",
           "type_label": "Лаб.",
-          "room": "333-a",
+          "room": "333-б",
           "shelter": "У8",
           "subgroup": 1,
           "groups": "ІПЗ-26-3 [1]",
@@ -1459,7 +1021,7 @@
       "count": 1,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-20T04:30:17+00:00",
+      "fetched_at": "2026-12-21T01:00:09+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -1486,7 +1048,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-20T04:30:17+00:00",
+      "fetched_at": "2026-12-21T01:00:09+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -1558,7 +1120,7 @@
       "count": 3,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-20T04:30:17+00:00",
+      "fetched_at": "2026-12-21T01:00:09+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -1615,7 +1177,7 @@
       "count": 0,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-20T04:30:17+00:00",
+      "fetched_at": "2026-12-21T01:00:09+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": []
     },
@@ -1626,7 +1188,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-20T04:30:17+00:00",
+      "fetched_at": "2026-12-21T01:00:09+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -1703,7 +1265,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-20T04:30:17+00:00",
+      "fetched_at": "2026-12-21T01:00:09+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -1775,7 +1337,7 @@
       "count": 3,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-20T04:30:17+00:00",
+      "fetched_at": "2026-12-21T01:00:09+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -1842,7 +1404,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-20T04:30:17+00:00",
+      "fetched_at": "2026-12-21T01:00:09+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -1914,7 +1476,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-20T04:30:17+00:00",
+      "fetched_at": "2026-12-21T01:00:09+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -1986,16 +1548,12 @@
       "count": 0,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-20T04:30:17+00:00",
+      "fetched_at": "2026-12-21T01:00:09+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": []
     }
   ],
   "next_updates": [
-    {
-      "at": "2026-12-21T03:00",
-      "scope": "full"
-    },
     {
       "at": "2026-12-21T06:30",
       "scope": "near"
@@ -2014,6 +1572,30 @@
     },
     {
       "at": "2026-12-21T13:25",
+      "scope": "today"
+    },
+    {
+      "at": "2026-12-22T03:00",
+      "scope": "full"
+    },
+    {
+      "at": "2026-12-22T06:30",
+      "scope": "near"
+    },
+    {
+      "at": "2026-12-22T11:35",
+      "scope": "today"
+    },
+    {
+      "at": "2026-12-22T13:25",
+      "scope": "today"
+    },
+    {
+      "at": "2026-12-22T14:55",
+      "scope": "today"
+    },
+    {
+      "at": "2026-12-22T16:25",
       "scope": "today"
     }
   ]
