@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T14:13:36+00:00",
+  "generated_at": "2026-12-21T14:29:54+00:00",
   "scope": "full",
   "group": "ІПЗ-26-3",
   "current_week": 16,
@@ -10,9 +10,9 @@
       "day": 1,
       "date": "2026-12-14",
       "count": 2,
-      "changed": false,
+      "changed": true,
       "error": null,
-      "fetched_at": "2026-12-21T14:13:36+00:00",
+      "fetched_at": "2026-12-21T14:29:54+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -27,7 +27,12 @@
           "subgroup": 2,
           "groups": "ІПЗ-26-3 [2]",
           "teacher": "Чижмотря Олексій Володимирович",
-          "links": [],
+          "links": [
+            {
+              "label": "Moodle",
+              "url": "https://learn.ztu.edu.ua/course/view.php?id=8112"
+            }
+          ],
           "id": 1017787420
         },
         {
@@ -42,7 +47,12 @@
           "subgroup": 2,
           "groups": "ІПЗ-26-3 [2]",
           "teacher": "Чижмотря Олексій Володимирович",
-          "links": [],
+          "links": [
+            {
+              "label": "Moodle",
+              "url": "https://learn.ztu.edu.ua/course/view.php?id=8112"
+            }
+          ],
           "id": 762769645
         }
       ]
@@ -52,9 +62,9 @@
       "day": 2,
       "date": "2026-12-15",
       "count": 8,
-      "changed": false,
+      "changed": true,
       "error": null,
-      "fetched_at": "2026-12-21T14:13:36+00:00",
+      "fetched_at": "2026-12-21T14:29:54+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -144,7 +154,12 @@
           "subgroup": 2,
           "groups": "ІПЗ-26-3 [2]",
           "teacher": "Чижмотря Олексій Володимирович",
-          "links": [],
+          "links": [
+            {
+              "label": "Moodle",
+              "url": "https://learn.ztu.edu.ua/course/view.php?id=8112"
+            }
+          ],
           "id": 1439497270
         },
         {
@@ -174,7 +189,12 @@
           "subgroup": 2,
           "groups": "ІПЗ-26-3 [2]",
           "teacher": "Чижмотря Олексій Володимирович",
-          "links": [],
+          "links": [
+            {
+              "label": "Moodle",
+              "url": "https://learn.ztu.edu.ua/course/view.php?id=8112"
+            }
+          ],
           "id": 1571827770
         }
       ]
@@ -186,7 +206,7 @@
       "count": 1,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-21T14:13:36+00:00",
+      "fetched_at": "2026-12-21T14:29:54+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -218,7 +238,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-21T14:13:36+00:00",
+      "fetched_at": "2026-12-21T14:29:54+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -288,9 +308,9 @@
       "day": 5,
       "date": "2026-12-18",
       "count": 3,
-      "changed": false,
+      "changed": true,
       "error": null,
-      "fetched_at": "2026-12-21T14:13:36+00:00",
+      "fetched_at": "2026-12-21T14:29:54+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -307,11 +327,11 @@
           "teacher": "Шпаківський Віталій Станіславович",
           "links": [
             {
-              "label": "Moodle",
+              "label": "Додаткові матеріали",
               "url": "https://learn.ztu.edu.ua/pluginfile.php/505007/mod_resource/content/1/7-%D1%87%D0%B0%D1%81%D1%82%D0%B8%D0%BD%D0%BD%D1%96%20%D0%BF%D0%BE%D1%85-%D0%B4%D0%B8%D1%84%D0%B5%D1%80%D0%B5%D0%BD%D1%86%D1%96%D0%B0%D0%BB.pdf"
             },
             {
-              "label": "Moodle",
+              "label": "Додаткові матеріали",
               "url": "https://learn.ztu.edu.ua/pluginfile.php/508735/mod_resource/content/1/%D0%9A%D0%A0-2.pdf"
             },
             {
@@ -335,6 +355,10 @@
           "teacher": "Чижмотря Олексій Володимирович",
           "links": [
             {
+              "label": "Moodle",
+              "url": "https://learn.ztu.edu.ua/course/view.php?id=8112"
+            },
+            {
               "label": "Google Meet",
               "url": "https://meet.google.com/ujy-jjxg-foc"
             }
@@ -355,6 +379,10 @@
           "teacher": "Чижмотря Олексій Володимирович",
           "links": [
             {
+              "label": "Moodle",
+              "url": "https://learn.ztu.edu.ua/course/view.php?id=8112"
+            },
+            {
               "label": "Google Meet",
               "url": "https://meet.google.com/ujy-jjxg-foc"
             }
@@ -370,7 +398,7 @@
       "count": 0,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-21T14:13:36+00:00",
+      "fetched_at": "2026-12-21T14:29:54+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": []
     },
@@ -379,9 +407,9 @@
       "day": 1,
       "date": "2026-12-21",
       "count": 4,
-      "changed": false,
+      "changed": true,
       "error": null,
-      "fetched_at": "2026-12-21T14:13:36+00:00",
+      "fetched_at": "2026-12-21T14:29:54+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -422,6 +450,14 @@
           "teacher": "Вакалюк Тетяна Анатоліївна",
           "links": [
             {
+              "label": "Google Meet",
+              "url": "https://meet.google.com/dhx-gbcx-ytg"
+            },
+            {
+              "label": "Google Meet",
+              "url": "https://meet.google.com/vmp-xtfa-opo"
+            },
+            {
               "label": "Moodle",
               "url": "https://learn.ztu.edu.ua/course/view.php?id=8112"
             }
@@ -440,7 +476,16 @@
           "subgroup": null,
           "groups": "ІПЗ-26-1, ІПЗ-26-2, ІПЗ-26-3, ІПЗ-26-4, ВТ-26-1",
           "teacher": "Вакалюк Тетяна Анатоліївна",
-          "links": [],
+          "links": [
+            {
+              "label": "Google Meet",
+              "url": "https://meet.google.com/dhx-gbcx-ytg"
+            },
+            {
+              "label": "Google Meet",
+              "url": "https://meet.google.com/vmp-xtfa-opo"
+            }
+          ],
           "id": 2014520529
         },
         {
@@ -457,7 +502,7 @@
           "teacher": "Шпаківський Віталій Станіславович",
           "links": [
             {
-              "label": "Moodle",
+              "label": "Додаткові матеріали",
               "url": "https://learn.ztu.edu.ua/pluginfile.php/508735/mod_resource/content/1/%D0%9A%D0%A0-2.pdf"
             },
             {
@@ -465,7 +510,7 @@
               "url": "https://meet.google.com/ais-vrqg-gta"
             },
             {
-              "label": "Moodle",
+              "label": "Додаткові матеріали",
               "url": "https://learn.ztu.edu.ua/pluginfile.php/509237/mod_resource/content/1/Lektsiia_2_Integruvannia.pdf"
             }
           ],
@@ -478,9 +523,9 @@
       "day": 2,
       "date": "2026-12-22",
       "count": 4,
-      "changed": false,
+      "changed": true,
       "error": null,
-      "fetched_at": "2026-12-21T14:13:36+00:00",
+      "fetched_at": "2026-12-21T14:29:54+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -512,7 +557,7 @@
           "teacher": "Шпаківський Віталій Станіславович",
           "links": [
             {
-              "label": "Moodle",
+              "label": "Додаткові матеріали",
               "url": "https://learn.ztu.edu.ua/pluginfile.php/508746/mod_resource/content/1/%D0%9A%D0%A0-2.pdf"
             }
           ],
@@ -556,7 +601,7 @@
           "teacher": "Шпаківський Віталій Станіславович",
           "links": [
             {
-              "label": "Moodle",
+              "label": "Додаткові матеріали",
               "url": "https://learn.ztu.edu.ua/pluginfile.php/508746/mod_resource/content/1/%D0%9A%D0%A0-2.pdf"
             },
             {
@@ -564,11 +609,11 @@
               "url": "https://meet.google.com/ais-vrqg-gta"
             },
             {
-              "label": "Moodle",
+              "label": "Додаткові матеріали",
               "url": "https://learn.ztu.edu.ua/pluginfile.php/508106/mod_resource/content/1/15-%D0%BF%D1%80%D1%8F%D0%BC%D0%B0%20%D1%96%20%D0%BF%D0%BB%D0%BE%D1%89%D0%B8%D0%BD%D0%B0%20%D1%96%20%D0%BF%D1%80%D0%BE%D1%81%D1%82%D0%BE%D1%80%D1%96.pdf"
             },
             {
-              "label": "Moodle",
+              "label": "Додаткові матеріали",
               "url": "https://learn.ztu.edu.ua/pluginfile.php/508115/mod_resource/content/1/16-%D0%BF%D0%BE%D0%B2%D0%B5%D1%80%D1%85%D0%BD%D1%96%20%D0%B4%D1%80%D1%83%D0%B3%D0%BE%D0%B3%D0%BE%20%D0%BF%D0%BE%D1%80%D1%8F%D0%B4%D0%BA%D1%83.pdf"
             }
           ],
@@ -581,9 +626,9 @@
       "day": 3,
       "date": "2026-12-23",
       "count": 3,
-      "changed": false,
+      "changed": true,
       "error": null,
-      "fetched_at": "2026-12-21T14:13:36+00:00",
+      "fetched_at": "2026-12-21T14:29:54+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -599,6 +644,14 @@
           "groups": "ІПЗ-26-1, ІПЗ-26-2, ІПЗ-26-3, ІПЗ-26-4, ВТ-26-1",
           "teacher": "Вакалюк Тетяна Анатоліївна",
           "links": [
+            {
+              "label": "Google Meet",
+              "url": "https://meet.google.com/dhx-gbcx-ytg"
+            },
+            {
+              "label": "Google Meet",
+              "url": "https://meet.google.com/vmp-xtfa-opo"
+            },
             {
               "label": "Moodle",
               "url": "https://learn.ztu.edu.ua/course/view.php?id=8112"
@@ -619,6 +672,14 @@
           "groups": "ІПЗ-26-1, ІПЗ-26-2, ІПЗ-26-3, ІПЗ-26-4, ВТ-26-1",
           "teacher": "Вакалюк Тетяна Анатоліївна",
           "links": [
+            {
+              "label": "Google Meet",
+              "url": "https://meet.google.com/dhx-gbcx-ytg"
+            },
+            {
+              "label": "Google Meet",
+              "url": "https://meet.google.com/vmp-xtfa-opo"
+            },
             {
               "label": "Moodle",
               "url": "https://learn.ztu.edu.ua/course/view.php?id=8112"
@@ -658,7 +719,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-21T14:13:36+00:00",
+      "fetched_at": "2026-12-21T14:29:54+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -750,9 +811,9 @@
       "day": 5,
       "date": "2026-12-25",
       "count": 4,
-      "changed": false,
+      "changed": true,
       "error": null,
-      "fetched_at": "2026-12-21T14:13:36+00:00",
+      "fetched_at": "2026-12-21T14:29:54+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -771,6 +832,10 @@
             {
               "label": "Google Meet",
               "url": "https://meet.google.com/ujy-jjxg-foc"
+            },
+            {
+              "label": "Moodle",
+              "url": "https://learn.ztu.edu.ua/course/view.php?id=8112"
             }
           ],
           "id": 247899987
@@ -791,6 +856,10 @@
             {
               "label": "Google Meet",
               "url": "https://meet.google.com/ujy-jjxg-foc"
+            },
+            {
+              "label": "Moodle",
+              "url": "https://learn.ztu.edu.ua/course/view.php?id=8112"
             }
           ],
           "id": 521823138
@@ -839,7 +908,7 @@
       "count": 0,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-21T14:13:36+00:00",
+      "fetched_at": "2026-12-21T14:29:54+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": []
     },
@@ -850,7 +919,7 @@
       "count": 2,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-21T14:13:36+00:00",
+      "fetched_at": "2026-12-21T14:29:54+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -892,7 +961,7 @@
       "count": 8,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-21T14:13:36+00:00",
+      "fetched_at": "2026-12-21T14:29:54+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -1024,7 +1093,7 @@
       "count": 1,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-21T14:13:36+00:00",
+      "fetched_at": "2026-12-21T14:29:54+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -1051,7 +1120,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-21T14:13:36+00:00",
+      "fetched_at": "2026-12-21T14:29:54+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -1123,7 +1192,7 @@
       "count": 3,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-21T14:13:36+00:00",
+      "fetched_at": "2026-12-21T14:29:54+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -1180,7 +1249,7 @@
       "count": 0,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-21T14:13:36+00:00",
+      "fetched_at": "2026-12-21T14:29:54+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": []
     },
@@ -1189,9 +1258,9 @@
       "day": 1,
       "date": "2027-01-04",
       "count": 4,
-      "changed": false,
+      "changed": true,
       "error": null,
-      "fetched_at": "2026-12-21T14:13:36+00:00",
+      "fetched_at": "2026-12-21T14:29:54+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -1223,6 +1292,14 @@
           "teacher": "Вакалюк Тетяна Анатоліївна",
           "links": [
             {
+              "label": "Google Meet",
+              "url": "https://meet.google.com/dhx-gbcx-ytg"
+            },
+            {
+              "label": "Google Meet",
+              "url": "https://meet.google.com/vmp-xtfa-opo"
+            },
+            {
               "label": "Moodle",
               "url": "https://learn.ztu.edu.ua/course/view.php?id=8112"
             }
@@ -1241,7 +1318,16 @@
           "subgroup": null,
           "groups": "ІПЗ-26-1, ІПЗ-26-2, ІПЗ-26-3, ІПЗ-26-4, ВТ-26-1",
           "teacher": "Вакалюк Тетяна Анатоліївна",
-          "links": [],
+          "links": [
+            {
+              "label": "Google Meet",
+              "url": "https://meet.google.com/dhx-gbcx-ytg"
+            },
+            {
+              "label": "Google Meet",
+              "url": "https://meet.google.com/vmp-xtfa-opo"
+            }
+          ],
           "id": 2014520529
         },
         {
@@ -1268,7 +1354,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-21T14:13:36+00:00",
+      "fetched_at": "2026-12-21T14:29:54+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -1338,9 +1424,9 @@
       "day": 3,
       "date": "2027-01-06",
       "count": 3,
-      "changed": false,
+      "changed": true,
       "error": null,
-      "fetched_at": "2026-12-21T14:13:36+00:00",
+      "fetched_at": "2026-12-21T14:29:54+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -1356,6 +1442,14 @@
           "groups": "ІПЗ-26-1, ІПЗ-26-2, ІПЗ-26-3, ІПЗ-26-4, ВТ-26-1",
           "teacher": "Вакалюк Тетяна Анатоліївна",
           "links": [
+            {
+              "label": "Google Meet",
+              "url": "https://meet.google.com/dhx-gbcx-ytg"
+            },
+            {
+              "label": "Google Meet",
+              "url": "https://meet.google.com/vmp-xtfa-opo"
+            },
             {
               "label": "Moodle",
               "url": "https://learn.ztu.edu.ua/course/view.php?id=8112"
@@ -1376,6 +1470,14 @@
           "groups": "ІПЗ-26-1, ІПЗ-26-2, ІПЗ-26-3, ІПЗ-26-4, ВТ-26-1",
           "teacher": "Вакалюк Тетяна Анатоліївна",
           "links": [
+            {
+              "label": "Google Meet",
+              "url": "https://meet.google.com/dhx-gbcx-ytg"
+            },
+            {
+              "label": "Google Meet",
+              "url": "https://meet.google.com/vmp-xtfa-opo"
+            },
             {
               "label": "Moodle",
               "url": "https://learn.ztu.edu.ua/course/view.php?id=8112"
@@ -1407,7 +1509,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-21T14:13:36+00:00",
+      "fetched_at": "2026-12-21T14:29:54+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -1479,7 +1581,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-21T14:13:36+00:00",
+      "fetched_at": "2026-12-21T14:29:54+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -1551,7 +1653,7 @@
       "count": 0,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-21T14:13:36+00:00",
+      "fetched_at": "2026-12-21T14:29:54+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": []
     }
