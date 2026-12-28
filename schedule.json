@@ -1,407 +1,10 @@
 {
-  "generated_at": "2026-12-27T04:30:22+00:00",
-  "scope": "near",
+  "generated_at": "2026-12-28T01:00:13+00:00",
+  "scope": "full",
   "group": "ІПЗ-26-3",
-  "current_week": 16,
+  "current_week": 17,
   "week_source": "site",
   "days": [
-    {
-      "week": 15,
-      "day": 1,
-      "date": "2026-12-14",
-      "count": 2,
-      "changed": false,
-      "error": null,
-      "fetched_at": "2026-12-27T04:30:22+00:00",
-      "source_file": "raw/schedule_page.html",
-      "lessons": [
-        {
-          "number": 5,
-          "start": "15:00",
-          "end": "16:20",
-          "subject": "Основи програмування",
-          "type": "lab",
-          "type_label": "Лаб.",
-          "room": "ОЦ 102",
-          "shelter": "У6",
-          "subgroup": 2,
-          "groups": "ІПЗ-26-3 [2]",
-          "teacher": "Чижмотря Олексій Володимирович",
-          "links": [
-            {
-              "label": "Moodle",
-              "url": "https://learn.ztu.edu.ua/course/view.php?id=8112"
-            }
-          ],
-          "id": 1017787420
-        },
-        {
-          "number": 6,
-          "start": "16:30",
-          "end": "17:50",
-          "subject": "Основи програмування",
-          "type": "lab",
-          "type_label": "Лаб.",
-          "room": "ОЦ 102",
-          "shelter": "У12",
-          "subgroup": 2,
-          "groups": "ІПЗ-26-3 [2]",
-          "teacher": "Чижмотря Олексій Володимирович",
-          "links": [
-            {
-              "label": "Moodle",
-              "url": "https://learn.ztu.edu.ua/course/view.php?id=8112"
-            }
-          ],
-          "id": 762769645
-        }
-      ]
-    },
-    {
-      "week": 15,
-      "day": 2,
-      "date": "2026-12-15",
-      "count": 8,
-      "changed": false,
-      "error": null,
-      "fetched_at": "2026-12-27T04:30:22+00:00",
-      "source_file": "raw/schedule_page.html",
-      "lessons": [
-        {
-          "number": 1,
-          "start": "08:30",
-          "end": "09:50",
-          "subject": "Хмарні офісні пакети",
-          "type": "lab",
-          "type_label": "Лаб.",
-          "room": "333-б",
-          "shelter": "У7",
-          "subgroup": 1,
-          "groups": "ІПЗ-26-3 [1]",
-          "teacher": "Варганова Діна Олександрівна",
-          "links": [],
-          "id": 313581717
-        },
-        {
-          "number": 1,
-          "start": "08:30",
-          "end": "09:50",
-          "subject": "Хмарні офісні пакети",
-          "type": "lab",
-          "type_label": "Лаб.",
-          "room": "ОЦ 102",
-          "shelter": "У8",
-          "subgroup": 2,
-          "groups": "ІПЗ-26-3 [2]",
-          "teacher": "Дмитренко Ірина Анатоліївна",
-          "links": [],
-          "id": 656952759
-        },
-        {
-          "number": 2,
-          "start": "10:00",
-          "end": "11:20",
-          "subject": "Хмарні офісні пакети",
-          "type": "lab",
-          "type_label": "Лаб.",
-          "room": "333-б",
-          "shelter": "У8",
-          "subgroup": 1,
-          "groups": "ІПЗ-26-3 [1]",
-          "teacher": "Варганова Діна Олександрівна",
-          "links": [],
-          "id": 1520203413
-        },
-        {
-          "number": 2,
-          "start": "10:00",
-          "end": "11:20",
-          "subject": "Хмарні офісні пакети",
-          "type": "lab",
-          "type_label": "Лаб.",
-          "room": "ОЦ 102",
-          "shelter": "У7",
-          "subgroup": 2,
-          "groups": "ІПЗ-26-3 [2]",
-          "teacher": "Дмитренко Ірина Анатоліївна",
-          "links": [],
-          "id": 1677085104
-        },
-        {
-          "number": 3,
-          "start": "11:40",
-          "end": "13:00",
-          "subject": "Архітектура комп'ютера",
-          "type": "lab",
-          "type_label": "Лаб.",
-          "room": "3003",
-          "shelter": "У6",
-          "subgroup": 1,
-          "groups": "ІПЗ-26-3 [1]",
-          "teacher": "Локтікова Тамара Миколаївна",
-          "links": [],
-          "id": 754572802
-        },
-        {
-          "number": 3,
-          "start": "11:40",
-          "end": "13:00",
-          "subject": "Основи програмування",
-          "type": "lab",
-          "type_label": "Лаб.",
-          "room": "ОЦ 102",
-          "shelter": "У7",
-          "subgroup": 2,
-          "groups": "ІПЗ-26-3 [2]",
-          "teacher": "Чижмотря Олексій Володимирович",
-          "links": [
-            {
-              "label": "Moodle",
-              "url": "https://learn.ztu.edu.ua/course/view.php?id=8112"
-            }
-          ],
-          "id": 1439497270
-        },
-        {
-          "number": 4,
-          "start": "13:30",
-          "end": "14:50",
-          "subject": "Архітектура комп'ютера",
-          "type": "lab",
-          "type_label": "Лаб.",
-          "room": "3003",
-          "shelter": "У16",
-          "subgroup": 1,
-          "groups": "ІПЗ-26-3 [1]",
-          "teacher": "Локтікова Тамара Миколаївна",
-          "links": [],
-          "id": 385546099
-        },
-        {
-          "number": 4,
-          "start": "13:30",
-          "end": "14:50",
-          "subject": "Основи програмування",
-          "type": "lab",
-          "type_label": "Лаб.",
-          "room": "ОЦ 102",
-          "shelter": "У16",
-          "subgroup": 2,
-          "groups": "ІПЗ-26-3 [2]",
-          "teacher": "Чижмотря Олексій Володимирович",
-          "links": [
-            {
-              "label": "Moodle",
-              "url": "https://learn.ztu.edu.ua/course/view.php?id=8112"
-            }
-          ],
-          "id": 1571827770
-        }
-      ]
-    },
-    {
-      "week": 15,
-      "day": 3,
-      "date": "2026-12-16",
-      "count": 1,
-      "changed": false,
-      "error": null,
-      "fetched_at": "2026-12-27T04:30:22+00:00",
-      "source_file": "raw/schedule_page.html",
-      "lessons": [
-        {
-          "number": 6,
-          "start": "16:30",
-          "end": "17:50",
-          "subject": "Іноземна мова",
-          "type": "practical",
-          "type_label": "Практ.",
-          "room": "225",
-          "shelter": "У15",
-          "subgroup": null,
-          "groups": "ІПЗ-26-3",
-          "teacher": "Суховецька Світлана Володимирівна",
-          "links": [
-            {
-              "label": "Task",
-              "url": "https://learn.ztu.edu.ua/mod/folder/view.php?id=253932"
-            }
-          ],
-          "id": 136409946
-        }
-      ]
-    },
-    {
-      "week": 15,
-      "day": 4,
-      "date": "2026-12-17",
-      "count": 4,
-      "changed": false,
-      "error": null,
-      "fetched_at": "2026-12-27T04:30:22+00:00",
-      "source_file": "raw/schedule_page.html",
-      "lessons": [
-        {
-          "number": 2,
-          "start": "10:00",
-          "end": "11:20",
-          "subject": "Архітектура комп'ютера",
-          "type": "lab",
-          "type_label": "Лаб.",
-          "room": "ОЦ 107-а",
-          "shelter": "У13",
-          "subgroup": 2,
-          "groups": "ІПЗ-26-3 [2]",
-          "teacher": "Кушнір Надія Олександрівна",
-          "links": [],
-          "id": 1608400852
-        },
-        {
-          "number": 3,
-          "start": "11:40",
-          "end": "13:00",
-          "subject": "Архітектура комп'ютера",
-          "type": "lab",
-          "type_label": "Лаб.",
-          "room": "ОЦ 107-а",
-          "shelter": "У13",
-          "subgroup": 2,
-          "groups": "ІПЗ-26-3 [2]",
-          "teacher": "Кушнір Надія Олександрівна",
-          "links": [],
-          "id": 1360351211
-        },
-        {
-          "number": 4,
-          "start": "13:30",
-          "end": "14:50",
-          "subject": "Фізичне виховання",
-          "type": "practical",
-          "type_label": "Практ.",
-          "room": "Спортзал (4)",
-          "shelter": "У24",
-          "subgroup": null,
-          "groups": "ІПЗ-26-3",
-          "teacher": "Скок Павло Павлович",
-          "links": [],
-          "id": 141702599
-        },
-        {
-          "number": 5,
-          "start": "15:00",
-          "end": "16:20",
-          "subject": "Українська мова, професійне та академічне письмо",
-          "type": "practical",
-          "type_label": "Практ.",
-          "room": "238",
-          "shelter": "У24",
-          "subgroup": null,
-          "groups": "ІПЗ-26-3",
-          "teacher": "Панченко Наталія Анатоліївна",
-          "links": [],
-          "id": 2053926113
-        }
-      ]
-    },
-    {
-      "week": 15,
-      "day": 5,
-      "date": "2026-12-18",
-      "count": 3,
-      "changed": false,
-      "error": null,
-      "fetched_at": "2026-12-27T04:30:22+00:00",
-      "source_file": "raw/schedule_page.html",
-      "lessons": [
-        {
-          "number": 4,
-          "start": "13:30",
-          "end": "14:50",
-          "subject": "Математичний аналіз",
-          "type": "practical",
-          "type_label": "Практ.",
-          "room": "315",
-          "shelter": "У24",
-          "subgroup": null,
-          "groups": "ІПЗ-26-3",
-          "teacher": "Шпаківський Віталій Станіславович",
-          "links": [
-            {
-              "label": "Додаткові матеріали",
-              "url": "https://learn.ztu.edu.ua/pluginfile.php/505007/mod_resource/content/1/7-%D1%87%D0%B0%D1%81%D1%82%D0%B8%D0%BD%D0%BD%D1%96%20%D0%BF%D0%BE%D1%85-%D0%B4%D0%B8%D1%84%D0%B5%D1%80%D0%B5%D0%BD%D1%86%D1%96%D0%B0%D0%BB.pdf"
-            },
-            {
-              "label": "Додаткові матеріали",
-              "url": "https://learn.ztu.edu.ua/pluginfile.php/508735/mod_resource/content/1/%D0%9A%D0%A0-2.pdf"
-            },
-            {
-              "label": "Google Meet",
-              "url": "https://meet.google.com/ais-vrqg-gta"
-            }
-          ],
-          "id": 356351940
-        },
-        {
-          "number": 5,
-          "start": "15:00",
-          "end": "16:20",
-          "subject": "Основи програмування",
-          "type": "lab",
-          "type_label": "Лаб.",
-          "room": "ОЦ 107",
-          "shelter": "У5",
-          "subgroup": 1,
-          "groups": "ІПЗ-26-3 [1]",
-          "teacher": "Чижмотря Олексій Володимирович",
-          "links": [
-            {
-              "label": "Moodle",
-              "url": "https://learn.ztu.edu.ua/course/view.php?id=8112"
-            },
-            {
-              "label": "Google Meet",
-              "url": "https://meet.google.com/ujy-jjxg-foc"
-            }
-          ],
-          "id": 392605614
-        },
-        {
-          "number": 6,
-          "start": "16:30",
-          "end": "17:50",
-          "subject": "Основи програмування",
-          "type": "lab",
-          "type_label": "Лаб.",
-          "room": "ОЦ 107",
-          "shelter": "У5",
-          "subgroup": 1,
-          "groups": "ІПЗ-26-3 [1]",
-          "teacher": "Чижмотря Олексій Володимирович",
-          "links": [
-            {
-              "label": "Moodle",
-              "url": "https://learn.ztu.edu.ua/course/view.php?id=8112"
-            },
-            {
-              "label": "Google Meet",
-              "url": "https://meet.google.com/ujy-jjxg-foc"
-            }
-          ],
-          "id": 112880479
-        }
-      ]
-    },
-    {
-      "week": 15,
-      "day": 6,
-      "date": "2026-12-19",
-      "count": 0,
-      "changed": false,
-      "error": null,
-      "fetched_at": "2026-12-27T04:30:22+00:00",
-      "source_file": "raw/schedule_page.html",
-      "lessons": []
-    },
     {
       "week": 16,
       "day": 1,
@@ -409,7 +12,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-27T04:30:22+00:00",
+      "fetched_at": "2026-12-28T01:00:13+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -525,7 +128,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-27T04:30:22+00:00",
+      "fetched_at": "2026-12-28T01:00:13+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -628,7 +231,7 @@
       "count": 3,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-27T04:30:22+00:00",
+      "fetched_at": "2026-12-28T01:00:13+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -723,7 +326,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-27T04:30:22+00:00",
+      "fetched_at": "2026-12-28T01:00:13+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -822,7 +425,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-27T04:30:22+00:00",
+      "fetched_at": "2026-12-28T01:00:13+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -922,7 +525,7 @@
       "count": 0,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-27T04:30:22+00:00",
+      "fetched_at": "2026-12-28T01:00:13+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": []
     },
@@ -933,7 +536,7 @@
       "count": 2,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-27T04:30:22+00:00",
+      "fetched_at": "2026-12-28T01:00:13+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -975,7 +578,7 @@
       "count": 8,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-27T04:30:22+00:00",
+      "fetched_at": "2026-12-28T01:00:13+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -1107,7 +710,7 @@
       "count": 1,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-27T04:30:22+00:00",
+      "fetched_at": "2026-12-28T01:00:13+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -1134,7 +737,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-27T04:30:22+00:00",
+      "fetched_at": "2026-12-28T01:00:13+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -1206,7 +809,7 @@
       "count": 3,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-27T04:30:22+00:00",
+      "fetched_at": "2026-12-28T01:00:13+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -1263,7 +866,7 @@
       "count": 0,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-27T04:30:22+00:00",
+      "fetched_at": "2026-12-28T01:00:13+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": []
     },
@@ -1274,7 +877,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-27T04:30:22+00:00",
+      "fetched_at": "2026-12-28T01:00:13+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -1368,7 +971,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-27T04:30:22+00:00",
+      "fetched_at": "2026-12-28T01:00:13+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -1440,7 +1043,7 @@
       "count": 3,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-27T04:30:22+00:00",
+      "fetched_at": "2026-12-28T01:00:13+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -1523,7 +1126,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-27T04:30:22+00:00",
+      "fetched_at": "2026-12-28T01:00:13+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -1595,7 +1198,7 @@
       "count": 4,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-27T04:30:22+00:00",
+      "fetched_at": "2026-12-28T01:00:13+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": [
         {
@@ -1667,16 +1270,12 @@
       "count": 0,
       "changed": false,
       "error": null,
-      "fetched_at": "2026-12-27T04:30:22+00:00",
+      "fetched_at": "2026-12-28T01:00:13+00:00",
       "source_file": "raw/schedule_page.html",
       "lessons": []
     }
   ],
   "next_updates": [
-    {
-      "at": "2026-12-28T03:00",
-      "scope": "full"
-    },
     {
       "at": "2026-12-28T06:30",
       "scope": "near"
@@ -1687,6 +1286,30 @@
     },
     {
       "at": "2026-12-28T16:25",
+      "scope": "today"
+    },
+    {
+      "at": "2026-12-29T03:00",
+      "scope": "full"
+    },
+    {
+      "at": "2026-12-29T06:30",
+      "scope": "near"
+    },
+    {
+      "at": "2026-12-29T08:25",
+      "scope": "today"
+    },
+    {
+      "at": "2026-12-29T09:55",
+      "scope": "today"
+    },
+    {
+      "at": "2026-12-29T11:35",
+      "scope": "today"
+    },
+    {
+      "at": "2026-12-29T13:25",
       "scope": "today"
     }
   ]
